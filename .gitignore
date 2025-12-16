@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+.fable/
+
+# Build outputs
+bin/
+obj/
+dist/
+*.js
+*.js.map
+!bun.lockb
+
+# Bun
+.bun/
+
+# Beads (local database, not source of truth)
+.beads/beads.db
+.beads/beads.db-*
+.beads/bd.sock
+.beads/bd.pipe
+.beads/.exclusive-lock
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
