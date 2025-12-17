@@ -27,6 +27,9 @@
     <!-- Generated Ionicons (Phase 1) -->
     <Compile Include="src/Ionicons.g.fs" />
 
+    <!-- Generated Component Builders (from TypeScript API) -->
+    <Compile Include="src/Components/Generated/*.g.fs" />
+
     <!-- Component Modules (will be added incrementally) -->
     <!-- Phase 1 Components -->
     <Compile Include="src/Components/App.fs" />

@@ -80,6 +80,9 @@ type IonBuilder<'T>(tagName: string) =
 
         state
 
+/// Alias for generated code - non-generic base builder
+type IonBuilderBase = IonBuilder<unit>
+
 // ============================================================================
 // COMMON CUSTOM OPERATIONS
 // ============================================================================
