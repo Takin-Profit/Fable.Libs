@@ -1,0 +1,414 @@
+{
+  "tag": "ion-action-sheet",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the action sheet will animate.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "backdropDismiss",
+      "type": "boolean",
+      "description": "If `true`, the action sheet will be dismissed when the backdrop is clicked.",
+      "default": "true",
+      "required": false,
+      "attribute": "backdrop-dismiss"
+    },
+    {
+      "name": "buttons",
+      "type": "(string | ActionSheetButton<any>)[]",
+      "description": "An array of buttons for the action sheet.",
+      "default": "[]",
+      "required": false
+    },
+    {
+      "name": "cssClass",
+      "type": "string | string[] | undefined",
+      "description": "Additional classes to apply for custom CSS. If multiple classes are\nprovided they should be separated by spaces.",
+      "required": false,
+      "attribute": "css-class"
+    },
+    {
+      "name": "enterAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the action sheet is presented.",
+      "required": false
+    },
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "Title for the action sheet.",
+      "required": false,
+      "attribute": "header"
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Additional attributes to pass to the action sheet.",
+      "required": false
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean",
+      "description": "If `true`, the action sheet will open. If `false`, the action sheet will close.\nUse this if you need finer grained control over presentation, otherwise\njust use the actionSheetController or the `trigger` property.\nNote: `isOpen` will not automatically be set back to `false` when\nthe action sheet dismisses. You will need to do that in your code.",
+      "default": "false",
+      "required": false,
+      "attribute": "is-open"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "true",
+      "required": false,
+      "attribute": "keyboard-close"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the action sheet is dismissed.",
+      "required": false
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "subHeader",
+      "type": "string | undefined",
+      "description": "Subtitle for the action sheet.",
+      "required": false,
+      "attribute": "sub-header"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the action sheet will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined",
+      "description": "An ID corresponding to the trigger element that\ncauses the action sheet to open when clicked.",
+      "required": false,
+      "attribute": "trigger"
+    }
+  ],
+  "events": [
+    {
+      "name": "didDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the action sheet has dismissed.\nShorthand for ionActionSheetDidDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "didPresent",
+      "detail": "void",
+      "description": "Emitted after the action sheet has presented.\nShorthand for ionActionSheetWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionActionSheetDidDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the action sheet has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionActionSheetDidPresent",
+      "detail": "void",
+      "description": "Emitted after the action sheet has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionActionSheetWillDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the action sheet has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionActionSheetWillPresent",
+      "detail": "void",
+      "description": "Emitted before the action sheet has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the action sheet has dismissed.\nShorthand for ionActionSheetWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willPresent",
+      "detail": "void",
+      "description": "Emitted before the action sheet has presented.\nShorthand for ionActionSheetWillPresent.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "dismiss",
+      "signature": "dismiss(data?: any, role?: string) => Promise<boolean>",
+      "description": "Dismiss the action sheet overlay after it has been presented.\nThis is a no-op if the overlay has not been presented yet. If you want\nto remove an overlay from the DOM that was never presented, use the\n[remove](https://developer.mozilla.org/en-US/docs/Web/API/Element/remove) method.",
+      "parameters": [
+        {
+          "name": "data",
+          "type": "any",
+          "description": "Any data to emit in the dismiss events."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is dismissing the action sheet.\nThis can be useful in a button handler for determining which button was\nclicked to dismiss the action sheet. Some examples include:\n`\"cancel\"`, `\"destructive\"`, `\"selected\"`, and `\"backdrop\"`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onDidDismiss",
+      "signature": "onDidDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the action sheet did dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onWillDismiss",
+      "signature": "onWillDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the action sheet will dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "present",
+      "signature": "present() => Promise<void>",
+      "description": "Present the action sheet overlay after it has been created.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the action sheet group"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the action sheet group"
+    },
+    {
+      "name": "--button-background",
+      "description": "Background of the action sheet button"
+    },
+    {
+      "name": "--button-background",
+      "description": "Background of the action sheet button"
+    },
+    {
+      "name": "--button-background-activated",
+      "description": "Background of the action sheet button when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--button-background-activated",
+      "description": "Background of the action sheet button when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--button-background-activated-opacity",
+      "description": "Opacity of the action sheet button background when pressed"
+    },
+    {
+      "name": "--button-background-activated-opacity",
+      "description": "Opacity of the action sheet button background when pressed"
+    },
+    {
+      "name": "--button-background-focused",
+      "description": "Background of the action sheet button when tabbed to"
+    },
+    {
+      "name": "--button-background-focused",
+      "description": "Background of the action sheet button when tabbed to"
+    },
+    {
+      "name": "--button-background-focused-opacity",
+      "description": "Opacity of the action sheet button background when tabbed to"
+    },
+    {
+      "name": "--button-background-focused-opacity",
+      "description": "Opacity of the action sheet button background when tabbed to"
+    },
+    {
+      "name": "--button-background-hover",
+      "description": "Background of the action sheet button on hover"
+    },
+    {
+      "name": "--button-background-hover",
+      "description": "Background of the action sheet button on hover"
+    },
+    {
+      "name": "--button-background-hover-opacity",
+      "description": "Opacity of the action sheet button background on hover"
+    },
+    {
+      "name": "--button-background-hover-opacity",
+      "description": "Opacity of the action sheet button background on hover"
+    },
+    {
+      "name": "--button-background-selected",
+      "description": "Background of the selected action sheet button"
+    },
+    {
+      "name": "--button-background-selected",
+      "description": "Background of the selected action sheet button"
+    },
+    {
+      "name": "--button-background-selected-opacity",
+      "description": "Opacity of the selected action sheet button background"
+    },
+    {
+      "name": "--button-background-selected-opacity",
+      "description": "Opacity of the selected action sheet button background"
+    },
+    {
+      "name": "--button-color",
+      "description": "Color of the action sheet button"
+    },
+    {
+      "name": "--button-color",
+      "description": "Color of the action sheet button"
+    },
+    {
+      "name": "--button-color-activated",
+      "description": "Color of the action sheet button when pressed"
+    },
+    {
+      "name": "--button-color-activated",
+      "description": "Color of the action sheet button when pressed"
+    },
+    {
+      "name": "--button-color-disabled",
+      "description": "Color of the selected action sheet button when disabled"
+    },
+    {
+      "name": "--button-color-disabled",
+      "description": "Color of the selected action sheet button when disabled"
+    },
+    {
+      "name": "--button-color-focused",
+      "description": "Color of the action sheet button when tabbed to"
+    },
+    {
+      "name": "--button-color-focused",
+      "description": "Color of the action sheet button when tabbed to"
+    },
+    {
+      "name": "--button-color-hover",
+      "description": "Color of the action sheet button on hover"
+    },
+    {
+      "name": "--button-color-hover",
+      "description": "Color of the action sheet button on hover"
+    },
+    {
+      "name": "--button-color-selected",
+      "description": "Color of the selected action sheet button"
+    },
+    {
+      "name": "--button-color-selected",
+      "description": "Color of the selected action sheet button"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the action sheet text"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the action sheet text"
+    },
+    {
+      "name": "--height",
+      "description": "height of the action sheet"
+    },
+    {
+      "name": "--height",
+      "description": "height of the action sheet"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the action sheet"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the action sheet"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the action sheet"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the action sheet"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the action sheet"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the action sheet"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the action sheet"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the action sheet"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the action sheet"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the action sheet"
+    }
+  ]
+}

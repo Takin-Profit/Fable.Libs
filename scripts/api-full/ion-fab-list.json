@@ -1,0 +1,28 @@
+{
+  "tag": "ion-fab-list",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "activated",
+      "type": "boolean",
+      "description": "If `true`, the fab list will show all fab buttons in the list.",
+      "default": "false",
+      "required": false,
+      "attribute": "activated"
+    },
+    {
+      "name": "side",
+      "type": "\"bottom\" | \"end\" | \"start\" | \"top\"",
+      "description": "The side the fab list will show on relative to the main fab button.",
+      "default": "'bottom'",
+      "required": false,
+      "attribute": "side"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

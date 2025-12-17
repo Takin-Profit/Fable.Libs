@@ -1,0 +1,42 @@
+{
+  "tag": "ion-label",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "position",
+      "type": "\"fixed\" | \"floating\" | \"stacked\" | undefined",
+      "description": "The position determines where and how the label behaves inside an item.",
+      "required": false,
+      "attribute": "position"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--color",
+      "description": "Color of the label. This property is only available when using `ion-label` inside of an `ion-item`."
+    },
+    {
+      "name": "--color",
+      "description": "Color of the label. This property is only available when using `ion-label` inside of an `ion-item`."
+    }
+  ]
+}

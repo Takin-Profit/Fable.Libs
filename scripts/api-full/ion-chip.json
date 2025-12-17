@@ -1,0 +1,59 @@
+{
+  "tag": "ion-chip",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the chip.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "outline",
+      "type": "boolean",
+      "description": "Display an outline style button.",
+      "default": "false",
+      "required": false,
+      "attribute": "outline"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the chip"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the chip"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the chip"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the chip"
+    }
+  ]
+}

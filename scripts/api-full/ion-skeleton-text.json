@@ -1,0 +1,33 @@
+{
+  "tag": "ion-skeleton-text",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the skeleton text will animate.",
+      "default": "false",
+      "required": false,
+      "attribute": "animated"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the skeleton text"
+    },
+    {
+      "name": "--background-rgb",
+      "description": "Background of the skeleton text in rgb format"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the skeleton text"
+    }
+  ]
+}

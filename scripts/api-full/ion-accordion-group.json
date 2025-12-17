@@ -1,0 +1,73 @@
+{
+  "tag": "ion-accordion-group",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, all accordions inside of the\naccordion group will animate when expanding\nor collapsing.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the accordion group cannot be interacted with.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "expand",
+      "type": "\"compact\" | \"inset\"",
+      "description": "Describes the expansion behavior for each accordion.\nPossible values are `\"compact\"` and `\"inset\"`.\nDefaults to `\"compact\"`.",
+      "default": "'compact'",
+      "required": false,
+      "attribute": "expand"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean | undefined",
+      "description": "If `true`, the accordion group can have multiple\naccordion components expanded at the same time.",
+      "required": false,
+      "attribute": "multiple"
+    },
+    {
+      "name": "readonly",
+      "type": "boolean",
+      "description": "If `true`, the accordion group cannot be interacted with,\nbut does not alter the opacity.",
+      "default": "false",
+      "required": false,
+      "attribute": "readonly"
+    },
+    {
+      "name": "value",
+      "type": "null | string | string[] | undefined",
+      "description": "The value of the accordion group. This controls which\naccordions are expanded.\nThis should be an array of strings only when `multiple=\"true\"`",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionChange",
+      "detail": "AccordionGroupChangeEventDetail<any>",
+      "description": "Emitted when the value property has changed as a result of a user action such as a click.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

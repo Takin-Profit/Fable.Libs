@@ -239,7 +239,138 @@ module BuilderState =
         state2
 
 // ============================================================================
-// EVENT TYPES
+// EVENT DETAIL TYPES (from @ionic/core)
+// ============================================================================
+
+/// Custom event wrapper for typed event details
+type CustomEvent<'T> =
+    abstract detail: 'T
+    abstract target: Browser.Types.EventTarget
+
+/// Overlay event detail (for modals, alerts, toasts, etc.)
+type OverlayEventDetail<'T> =
+    { data: 'T option; role: string option }
+
+/// Modal breakpoint change event detail
+type ModalBreakpointChangeEventDetail = { breakpoint: float }
+
+/// Checkbox change event detail
+type CheckboxChangeEventDetail =
+    { value: string option
+      ``checked``: bool }
+
+/// Input change event detail
+type InputChangeEventDetail = { value: string option }
+
+/// Input input event detail
+type InputInputEventDetail =
+    { value: string option
+      event: Browser.Types.Event option }
+
+/// Toggle change event detail
+type ToggleChangeEventDetail =
+    { value: string option
+      ``checked``: bool }
+
+/// Radio group change event detail
+type RadioGroupChangeEventDetail = { value: obj option }
+
+/// Range change event detail
+type RangeChangeEventDetail = { value: float }
+
+/// Range knob move start event detail
+type RangeKnobMoveStartEventDetail = { value: float }
+
+/// Range knob move end event detail
+type RangeKnobMoveEndEventDetail = { value: float }
+
+/// Searchbar change event detail
+type SearchbarChangeEventDetail = { value: string option }
+
+/// Searchbar input event detail
+type SearchbarInputEventDetail = { value: string option }
+
+/// Segment change event detail
+type SegmentChangeEventDetail = { value: string option }
+
+/// Select change event detail
+type SelectChangeEventDetail<'T> = { value: 'T option }
+
+/// Textarea change event detail
+type TextareaChangeEventDetail = { value: string option }
+
+/// Textarea input event detail
+type TextareaInputEventDetail = { value: string option }
+
+/// Datetime change event detail
+type DatetimeChangeEventDetail = { value: string option }
+
+/// Accordion group change event detail
+type AccordionGroupChangeEventDetail = { value: string option }
+
+/// Refresher event detail
+type RefresherEventDetail = { complete: unit -> unit }
+
+/// Item reorder event detail
+type ItemReorderEventDetail =
+    { from: int
+      ``to``: int
+      complete: obj array -> obj array }
+
+/// Scroll event detail (for content scroll events)
+type ScrollEventDetail =
+    { scrollTop: float
+      scrollLeft: float
+      scrollHeight: float
+      scrollWidth: float
+      isScrolling: bool }
+
+/// Breadcrumb collapsed click event detail
+type BreadcrumbCollapsedClickEventDetail = { collapsedBreadcrumbs: obj array }
+
+/// Tab bar changed event detail
+type TabBarChangedEventDetail = { tab: string }
+
+/// Tab button click event detail
+type TabButtonClickEventDetail = { tab: string; selected: bool }
+
+/// Menu change event detail
+type MenuChangeEventDetail = { ``open``: bool }
+
+/// Picker change event detail
+type PickerChangeEventDetail = { useInputMode: bool }
+
+/// Picker column change event detail
+type PickerColumnChangeEventDetail = { value: obj }
+
+/// Router event detail
+type RouterEventDetail =
+    { from: string option
+      redirectedFrom: string option
+      ``to``: string }
+
+/// Segment view scroll event
+type SegmentViewScrollEvent = { scrollRatio: float }
+
+/// Input OTP change event detail
+type InputOtpChangeEventDetail = { value: string }
+
+/// Input OTP complete event detail
+type InputOtpCompleteEventDetail = { value: string }
+
+/// Input OTP input event detail
+type InputOtpInputEventDetail =
+    { value: string
+      event: Browser.Types.Event option }
+
+/// Reorder move event detail
+type ReorderMoveEventDetail = { from: int; ``to``: int }
+
+/// Reorder end event detail
+type ReorderEndEventDetail = { from: int; ``to``: int }
+
+// ============================================================================
+// LEGACY EVENT TYPES (keep for backwards compatibility)
 // ============================================================================
 
 /// Ionic lifecycle event detail

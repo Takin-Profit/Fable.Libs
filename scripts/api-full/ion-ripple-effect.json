@@ -1,0 +1,42 @@
+{
+  "tag": "ion-ripple-effect",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "type",
+      "type": "\"bounded\" | \"unbounded\"",
+      "description": "Sets the type of ripple-effect:\n\n- `bounded`: the ripple effect expands from the user's click position\n- `unbounded`: the ripple effect expands from the center of the button and overflows the container.\n\nNOTE: Surfaces for bounded ripples should have the overflow property set to hidden,\nwhile surfaces for unbounded ripples should have it set to visible.",
+      "default": "'bounded'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [],
+  "methods": [
+    {
+      "name": "addRipple",
+      "signature": "addRipple(x: number, y: number) => Promise<() => void>",
+      "description": "Adds the ripple effect to the parent element.",
+      "parameters": [
+        {
+          "name": "x",
+          "type": "number",
+          "description": "The horizontal coordinate of where the ripple should start."
+        },
+        {
+          "name": "y",
+          "type": "number",
+          "description": "The vertical coordinate of where the ripple should start."
+        }
+      ],
+      "returns": {
+        "type": "Promise<() => void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

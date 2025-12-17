@@ -1,0 +1,46 @@
+{
+  "tag": "ion-spinner",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "duration",
+      "type": "number | undefined",
+      "description": "Duration of the spinner animation in milliseconds. The default varies based on the spinner.",
+      "required": false,
+      "attribute": "duration"
+    },
+    {
+      "name": "name",
+      "type": "\"bubbles\" | \"circles\" | \"circular\" | \"crescent\" | \"dots\" | \"lines\" | \"lines-sharp\" | \"lines-sharp-small\" | \"lines-small\" | undefined",
+      "description": "The name of the SVG spinner to use. If a name is not provided, the platform's default\nspinner will be used.",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "paused",
+      "type": "boolean",
+      "description": "If `true`, the spinner's animation will be paused.",
+      "default": "false",
+      "required": false,
+      "attribute": "paused"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--color",
+      "description": "Color of the spinner"
+    }
+  ]
+}

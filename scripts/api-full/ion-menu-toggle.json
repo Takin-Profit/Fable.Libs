@@ -1,0 +1,32 @@
+{
+  "tag": "ion-menu-toggle",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "autoHide",
+      "type": "boolean",
+      "description": "Automatically hides the content when the corresponding menu is not active.\n\nBy default, it's `true`. Change it to `false` in order to\nkeep `ion-menu-toggle` always visible regardless the state of the menu.",
+      "default": "true",
+      "required": false,
+      "attribute": "auto-hide"
+    },
+    {
+      "name": "menu",
+      "type": "string | undefined",
+      "description": "Optional property that maps to a Menu's `menuId` prop.\nCan also be `start` or `end` for the menu side.\nThis is used to find the correct menu to toggle.\n\nIf this property is not used, `ion-menu-toggle` will toggle the\nfirst menu that is active.",
+      "required": false,
+      "attribute": "menu"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "Content is placed inside the toggle to act as the click target."
+    }
+  ],
+  "cssParts": [],
+  "cssVars": []
+}

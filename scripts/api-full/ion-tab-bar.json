@@ -1,0 +1,66 @@
+{
+  "tag": "ion-tab-bar",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "selectedTab",
+      "type": "string | undefined",
+      "description": "The selected tab component",
+      "required": false,
+      "attribute": "selected-tab"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the tab bar will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the tab bar"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the tab bar"
+    },
+    {
+      "name": "--border",
+      "description": "Border of the tab bar"
+    },
+    {
+      "name": "--border",
+      "description": "Border of the tab bar"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the tab bar"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the tab bar"
+    }
+  ]
+}

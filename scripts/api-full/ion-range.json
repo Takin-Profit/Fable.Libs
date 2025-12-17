@@ -1,0 +1,316 @@
+{
+  "tag": "ion-range",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "activeBarStart",
+      "type": "number | undefined",
+      "description": "The start position of the range active bar. This feature is only available with a single knob (dualKnobs=\"false\").\nValid values are greater than or equal to the min value and less than or equal to the max value.",
+      "required": false,
+      "attribute": "active-bar-start"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "debounce",
+      "type": "number | undefined",
+      "description": "How long, in milliseconds, to wait to trigger the\n`ionInput` event after each change in the range value.",
+      "required": false,
+      "attribute": "debounce"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the range.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "dualKnobs",
+      "type": "boolean",
+      "description": "Show two knobs.",
+      "default": "false",
+      "required": false,
+      "attribute": "dual-knobs"
+    },
+    {
+      "name": "label",
+      "type": "string | undefined",
+      "description": "The text to display as the control's label. Use this over the `label` slot if\nyou only need plain text. The `label` property will take priority over the\n`label` slot if both are used.",
+      "required": false,
+      "attribute": "label"
+    },
+    {
+      "name": "labelPlacement",
+      "type": "\"end\" | \"fixed\" | \"stacked\" | \"start\"",
+      "description": "Where to place the label relative to the range.\n`\"start\"`: The label will appear to the left of the range in LTR and to the right in RTL.\n`\"end\"`: The label will appear to the right of the range in LTR and to the left in RTL.\n`\"fixed\"`: The label has the same behavior as `\"start\"` except it also has a fixed width. Long text will be truncated with ellipses (\"...\").\n`\"stacked\"`: The label will appear above the range regardless of the direction.",
+      "default": "'start'",
+      "required": false,
+      "attribute": "label-placement"
+    },
+    {
+      "name": "max",
+      "type": "number",
+      "description": "Maximum integer value of the range.",
+      "default": "100",
+      "required": false,
+      "attribute": "max"
+    },
+    {
+      "name": "min",
+      "type": "number",
+      "description": "Minimum integer value of the range.",
+      "default": "0",
+      "required": false,
+      "attribute": "min"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.rangeId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "pin",
+      "type": "boolean",
+      "description": "If `true`, a pin with integer value is shown when the knob\nis pressed.",
+      "default": "false",
+      "required": false,
+      "attribute": "pin"
+    },
+    {
+      "name": "pinFormatter",
+      "type": "(value: number) => string | number",
+      "description": "A callback used to format the pin text.\nBy default the pin text is set to `Math.round(value)`.\n\nSee https://ionicframework.com/docs/troubleshooting/runtime#accessing-this\nif you need to access `this` from within the callback.",
+      "default": "(value: number): number => Math.round(value)",
+      "required": false
+    },
+    {
+      "name": "snaps",
+      "type": "boolean",
+      "description": "If `true`, the knob snaps to tick marks evenly spaced based\non the step property value.",
+      "default": "false",
+      "required": false,
+      "attribute": "snaps"
+    },
+    {
+      "name": "step",
+      "type": "number",
+      "description": "Specifies the value granularity.",
+      "default": "1",
+      "required": false,
+      "attribute": "step"
+    },
+    {
+      "name": "ticks",
+      "type": "boolean",
+      "description": "If `true`, tick marks are displayed based on the step value.\nOnly applies when `snaps` is `true`.",
+      "default": "true",
+      "required": false,
+      "attribute": "ticks"
+    },
+    {
+      "name": "value",
+      "type": "number | { lower: number; upper: number; }",
+      "description": "the value of the range.",
+      "default": "0",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the range loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "RangeChangeEventDetail",
+      "description": "The `ionChange` event is fired for `<ion-range>` elements when the user\nmodifies the element's value:\n- When the user releases the knob after dragging;\n- When the user moves the knob with keyboard arrows\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the range has focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionInput",
+      "detail": "RangeChangeEventDetail",
+      "description": "The `ionInput` event is fired for `<ion-range>` elements when the value\nis modified. Unlike `ionChange`, `ionInput` is fired continuously\nwhile the user is dragging the knob.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionKnobMoveEnd",
+      "detail": "RangeKnobMoveEndEventDetail",
+      "description": "Emitted when the user finishes moving the range knob, whether through\nmouse drag, touch gesture, or keyboard interaction.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionKnobMoveStart",
+      "detail": "RangeKnobMoveStartEventDetail",
+      "description": "Emitted when the user starts moving the range knob, whether through\nmouse drag, touch gesture, or keyboard interaction.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [
+    {
+      "name": "end",
+      "description": "Content is placed to the right of the range slider in LTR, and to the left in RTL."
+    },
+    {
+      "name": "label",
+      "description": "The label text to associate with the range. Use the \"labelPlacement\" property to control where the label is placed relative to the range."
+    },
+    {
+      "name": "start",
+      "description": "Content is placed to the left of the range slider in LTR, and to the right in RTL."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "bar",
+      "description": "The inactive part of the bar."
+    },
+    {
+      "name": "bar-active",
+      "description": "The active part of the bar."
+    },
+    {
+      "name": "knob",
+      "description": "The handle that is used to drag the range."
+    },
+    {
+      "name": "label",
+      "description": "The label text describing the range."
+    },
+    {
+      "name": "pin",
+      "description": "The counter that appears above a knob."
+    },
+    {
+      "name": "tick",
+      "description": "An inactive tick mark."
+    },
+    {
+      "name": "tick-active",
+      "description": "An active tick mark."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--bar-background",
+      "description": "Background of the range bar"
+    },
+    {
+      "name": "--bar-background",
+      "description": "Background of the range bar"
+    },
+    {
+      "name": "--bar-background-active",
+      "description": "Background of the active range bar"
+    },
+    {
+      "name": "--bar-background-active",
+      "description": "Background of the active range bar"
+    },
+    {
+      "name": "--bar-border-radius",
+      "description": "Border radius of the range bar"
+    },
+    {
+      "name": "--bar-border-radius",
+      "description": "Border radius of the range bar"
+    },
+    {
+      "name": "--bar-height",
+      "description": "Height of the range bar"
+    },
+    {
+      "name": "--bar-height",
+      "description": "Height of the range bar"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the range"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the range"
+    },
+    {
+      "name": "--knob-background",
+      "description": "Background of the range knob"
+    },
+    {
+      "name": "--knob-background",
+      "description": "Background of the range knob"
+    },
+    {
+      "name": "--knob-border-radius",
+      "description": "Border radius of the range knob"
+    },
+    {
+      "name": "--knob-border-radius",
+      "description": "Border radius of the range knob"
+    },
+    {
+      "name": "--knob-box-shadow",
+      "description": "Box shadow of the range knob"
+    },
+    {
+      "name": "--knob-box-shadow",
+      "description": "Box shadow of the range knob"
+    },
+    {
+      "name": "--knob-size",
+      "description": "Size of the range knob"
+    },
+    {
+      "name": "--knob-size",
+      "description": "Size of the range knob"
+    },
+    {
+      "name": "--pin-background",
+      "description": "Background of the range pin (only available in MD mode)"
+    },
+    {
+      "name": "--pin-background",
+      "description": "Background of the range pin (only available in MD mode)"
+    },
+    {
+      "name": "--pin-color",
+      "description": "Color of the range pin (only available in MD mode)"
+    },
+    {
+      "name": "--pin-color",
+      "description": "Color of the range pin (only available in MD mode)"
+    }
+  ]
+}

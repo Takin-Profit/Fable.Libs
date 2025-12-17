@@ -1,0 +1,88 @@
+{
+  "tag": "ion-progress-bar",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "buffer",
+      "type": "number",
+      "description": "If the buffer and value are smaller than 1, the buffer circles will show.\nThe buffer should be between [0, 1].",
+      "default": "1",
+      "required": false,
+      "attribute": "buffer"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "reversed",
+      "type": "boolean",
+      "description": "If true, reverse the progress bar direction.",
+      "default": "false",
+      "required": false,
+      "attribute": "reversed"
+    },
+    {
+      "name": "type",
+      "type": "\"determinate\" | \"indeterminate\"",
+      "description": "The state of the progress bar, based on if the time the process takes is known or not.\nDefault options are: `\"determinate\"` (no animation), `\"indeterminate\"` (animate from left to right).",
+      "default": "'determinate'",
+      "required": false,
+      "attribute": "type"
+    },
+    {
+      "name": "value",
+      "type": "number",
+      "description": "The value determines how much of the active bar should display when the\n`type` is `\"determinate\"`.\nThe value should be between [0, 1].",
+      "default": "0",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "progress",
+      "description": "The progress bar that shows the current value when `type` is `\"determinate\"` and slides back and forth when `type` is `\"indeterminate\"`."
+    },
+    {
+      "name": "stream",
+      "description": "The animated circles that appear while buffering. This only shows when `buffer` is set and `type` is `\"determinate\"`."
+    },
+    {
+      "name": "track",
+      "description": "The track bar behind the progress bar. If the `buffer` property is set and `type` is `\"determinate\"` the track will be the\nwidth of the `buffer` value."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the progress track, or the buffer bar if `buffer` is set"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the progress track, or the buffer bar if `buffer` is set"
+    },
+    {
+      "name": "--progress-background",
+      "description": "Background of the progress bar representing the current value"
+    },
+    {
+      "name": "--progress-background",
+      "description": "Background of the progress bar representing the current value"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "tag": "ion-list-header",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "lines",
+      "type": "\"full\" | \"inset\" | \"none\" | undefined",
+      "description": "How the bottom border should be displayed on the list header.",
+      "required": false,
+      "attribute": "lines"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the list header"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the list header"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the list header border"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the list header border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the list header border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the list header border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the list header border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the list header border"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the list header text"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the list header text"
+    },
+    {
+      "name": "--inner-border-width",
+      "description": "Width of the inner list header border"
+    },
+    {
+      "name": "--inner-border-width",
+      "description": "Width of the inner list header border"
+    }
+  ]
+}

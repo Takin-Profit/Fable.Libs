@@ -1,0 +1,137 @@
+{
+  "tag": "ion-radio",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "alignment",
+      "type": "\"center\" | \"start\" | undefined",
+      "description": "How to control the alignment of the radio and label on the cross axis.\n`\"start\"`: The label and control will appear on the left of the cross axis in LTR, and on the right side in RTL.\n`\"center\"`: The label and control will appear at the center of the cross axis in both LTR and RTL.\nSetting this property will change the radio `display` to `block`.",
+      "required": false,
+      "attribute": "alignment"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the radio.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "justify",
+      "type": "\"end\" | \"space-between\" | \"start\" | undefined",
+      "description": "How to pack the label and radio within a line.\n`\"start\"`: The label and radio will appear on the left in LTR and\non the right in RTL.\n`\"end\"`: The label and radio will appear on the right in LTR and\non the left in RTL.\n`\"space-between\"`: The label and radio will appear on opposite\nends of the line with space between the two elements.\nSetting this property will change the radio `display` to `block`.",
+      "required": false,
+      "attribute": "justify"
+    },
+    {
+      "name": "labelPlacement",
+      "type": "\"end\" | \"fixed\" | \"stacked\" | \"start\"",
+      "description": "Where to place the label relative to the radio.\n`\"start\"`: The label will appear to the left of the radio in LTR and to the right in RTL.\n`\"end\"`: The label will appear to the right of the radio in LTR and to the left in RTL.\n`\"fixed\"`: The label has the same behavior as `\"start\"` except it also has a fixed width. Long text will be truncated with ellipses (\"...\").\n`\"stacked\"`: The label will appear above the radio regardless of the direction. The alignment of the label can be controlled with the `alignment` property.",
+      "default": "'start'",
+      "required": false,
+      "attribute": "label-placement"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "value",
+      "type": "any",
+      "description": "the value of the radio.",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the radio button loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the radio button has focus.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "The label text to associate with the radio. Use the \"labelPlacement\" property to control where the label is placed relative to the radio."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "container",
+      "description": "The container for the radio mark."
+    },
+    {
+      "name": "label",
+      "description": "The label text describing the radio."
+    },
+    {
+      "name": "mark",
+      "description": "The checkmark or dot used to indicate the checked state."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the radio"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the radio"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the radio"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the radio"
+    },
+    {
+      "name": "--color-checked",
+      "description": "Color of the checked radio"
+    },
+    {
+      "name": "--color-checked",
+      "description": "Color of the checked radio"
+    },
+    {
+      "name": "--inner-border-radius",
+      "description": "Border radius of the inner checked radio"
+    },
+    {
+      "name": "--inner-border-radius",
+      "description": "Border radius of the inner checked radio"
+    }
+  ]
+}

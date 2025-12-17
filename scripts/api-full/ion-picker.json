@@ -1,0 +1,44 @@
+{
+  "tag": "ion-picker",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--fade-background-rgb",
+      "description": "Background of the gradient covering non-selected items in rgb format"
+    },
+    {
+      "name": "--fade-background-rgb",
+      "description": "Background of the gradient covering non-selected items in rgb format"
+    },
+    {
+      "name": "--highlight-background",
+      "description": "Background of the picker highlight for the selected item"
+    },
+    {
+      "name": "--highlight-background",
+      "description": "Background of the picker highlight for the selected item"
+    },
+    {
+      "name": "--highlight-border-radius",
+      "description": "Border radius of the picker highlight for the selected item"
+    },
+    {
+      "name": "--highlight-border-radius",
+      "description": "Border radius of the picker highlight for the selected item"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "tag": "ion-infinite-scroll-content",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "loadingSpinner",
+      "type": "\"bubbles\" | \"circles\" | \"circular\" | \"crescent\" | \"dots\" | \"lines\" | \"lines-sharp\" | \"lines-sharp-small\" | \"lines-small\" | null | undefined",
+      "description": "An animated SVG spinner that shows while loading.",
+      "required": false,
+      "attribute": "loading-spinner"
+    },
+    {
+      "name": "loadingText",
+      "type": "IonicSafeString | string | undefined",
+      "description": "Optional text to display while loading.\n`loadingText` can accept either plaintext or HTML as a string.\nTo display characters normally reserved for HTML, they\nmust be escaped. For example `<Ionic>` would become\n`&lt;Ionic&gt;`\n\nFor more information: [Security Documentation](https://ionicframework.com/docs/faq/security)\n\nThis property accepts custom HTML as a string.\nContent is parsed as plaintext by default.\n`innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config\nbefore custom HTML can be used.",
+      "required": false,
+      "attribute": "loading-text"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

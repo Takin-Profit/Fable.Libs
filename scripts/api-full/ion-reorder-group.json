@@ -1,0 +1,66 @@
+{
+  "tag": "ion-reorder-group",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the reorder will be hidden.",
+      "default": "true",
+      "required": false,
+      "attribute": "disabled"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionItemReorder",
+      "detail": "ItemReorderEventDetail",
+      "description": "Event that needs to be listened to in order to complete the reorder action.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionReorderEnd",
+      "detail": "ReorderEndEventDetail",
+      "description": "Event that is emitted when the reorder gesture ends.\nThe from and to properties are always available, regardless of\nif the reorder gesture moved the item. If the item did not change\nfrom its start position, the from and to properties will be the same.\nOnce the event has been emitted, the `complete()` method then needs\nto be called in order to finalize the reorder action.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionReorderMove",
+      "detail": "ReorderMoveEventDetail",
+      "description": "Event that is emitted as the reorder gesture moves.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionReorderStart",
+      "detail": "void",
+      "description": "Event that is emitted when the reorder gesture starts.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "complete",
+      "signature": "complete(listOrReorder?: boolean | any[]) => Promise<any>",
+      "description": "Completes the reorder operation. Must be called by the `ionReorderEnd` event.\n\nIf a list of items is passed, the list will be reordered and returned in the\nproper order.\n\nIf no parameters are passed or if `true` is passed in, the reorder will complete\nand the item will remain in the position it was dragged to. If `false` is passed,\nthe reorder will complete and the item will bounce back to its original position.",
+      "parameters": [
+        {
+          "name": "listOrReorder",
+          "type": "boolean | any[] | undefined",
+          "description": "A list of items to be sorted and returned in the new order or a\nboolean of whether or not the reorder should reposition the item."
+        }
+      ],
+      "returns": {
+        "type": "Promise<any>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

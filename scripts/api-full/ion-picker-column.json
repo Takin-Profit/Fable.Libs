@@ -1,0 +1,70 @@
+{
+  "tag": "ion-picker-column",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "default": "'primary'",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the picker.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "value",
+      "type": "number | string | undefined",
+      "description": "The selected option in the picker.",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionChange",
+      "detail": "PickerColumnChangeEventDetail",
+      "description": "Emitted when the value has changed.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "setFocus",
+      "signature": "setFocus() => Promise<void>",
+      "description": "Sets focus on the scrollable container within the picker column.\nUse this method instead of the global `pickerColumn.focus()`.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "prefix",
+      "description": "Content to show on the left side of the picker options."
+    },
+    {
+      "name": "suffix",
+      "description": "Content to show on the right side of the picker options."
+    }
+  ],
+  "cssParts": [],
+  "cssVars": []
+}

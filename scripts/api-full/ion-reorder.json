@@ -1,0 +1,16 @@
+{
+  "tag": "ion-reorder",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "icon",
+      "description": "The icon of the reorder handle (uses ion-icon)."
+    }
+  ],
+  "cssVars": []
+}

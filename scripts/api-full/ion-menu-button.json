@@ -1,0 +1,171 @@
+{
+  "tag": "ion-menu-button",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "autoHide",
+      "type": "boolean",
+      "description": "Automatically hides the menu button when the corresponding menu is not active",
+      "default": "true",
+      "required": false,
+      "attribute": "auto-hide"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the menu button.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "menu",
+      "type": "string | undefined",
+      "description": "Optional property that maps to a Menu's `menuId` prop. Can also be `start` or `end` for the menu side. This is used to find the correct menu to toggle",
+      "required": false,
+      "attribute": "menu"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "icon",
+      "description": "The menu button icon (uses ion-icon)."
+    },
+    {
+      "name": "native",
+      "description": "The native HTML button element that wraps all child elements."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the menu button"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the menu button"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the menu button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the menu button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the menu button background when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the menu button background when focused with the tab key"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the menu button on hover"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the menu button on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background on hover"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the menu button"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the menu button"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the menu button"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the menu button"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the menu button when focused with the tab key"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the menu button when focused with the tab key"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the menu button on hover"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the menu button on hover"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    }
+  ]
+}

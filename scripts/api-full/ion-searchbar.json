@@ -1,0 +1,340 @@
+{
+  "tag": "ion-searchbar",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, enable searchbar animation.",
+      "default": "false",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "autocapitalize",
+      "type": "string",
+      "description": "Indicates whether and how the text value should be automatically capitalized as it is entered/edited by the user.\nAvailable options: `\"off\"`, `\"none\"`, `\"on\"`, `\"sentences\"`, `\"words\"`, `\"characters\"`.",
+      "default": "'off'",
+      "required": false,
+      "attribute": "autocapitalize"
+    },
+    {
+      "name": "autocomplete",
+      "type": "\"name\" | \"email\" | \"tel\" | \"url\" | \"on\" | \"off\" | \"honorific-prefix\" | \"given-name\" | \"additional-name\" | \"family-name\" | \"honorific-suffix\" | \"nickname\" | \"username\" | \"new-password\" | \"current-password\" | \"one-time-code\" | \"organization-title\" | \"organization\" | \"street-address\" | \"address-line1\" | \"address-line2\" | \"address-line3\" | \"address-level4\" | \"address-level3\" | \"address-level2\" | \"address-level1\" | \"country\" | \"country-name\" | \"postal-code\" | \"cc-name\" | \"cc-given-name\" | \"cc-additional-name\" | \"cc-family-name\" | \"cc-number\" | \"cc-exp\" | \"cc-exp-month\" | \"cc-exp-year\" | \"cc-csc\" | \"cc-type\" | \"transaction-currency\" | \"transaction-amount\" | \"language\" | \"bday\" | \"bday-day\" | \"bday-month\" | \"bday-year\" | \"sex\" | \"tel-country-code\" | \"tel-national\" | \"tel-area-code\" | \"tel-local\" | \"tel-extension\" | \"impp\" | \"photo\"",
+      "description": "Set the input's autocomplete property.",
+      "default": "'off'",
+      "required": false,
+      "attribute": "autocomplete"
+    },
+    {
+      "name": "autocorrect",
+      "type": "\"off\" | \"on\"",
+      "description": "Set the input's autocorrect property.",
+      "default": "'off'",
+      "required": false,
+      "attribute": "autocorrect"
+    },
+    {
+      "name": "cancelButtonIcon",
+      "type": "string",
+      "description": "Set the cancel button icon. Only applies to `md` mode.\nDefaults to `arrow-back-sharp`.",
+      "default": "config.get('backButtonIcon', arrowBackSharp) as string",
+      "required": false,
+      "attribute": "cancel-button-icon"
+    },
+    {
+      "name": "cancelButtonText",
+      "type": "string",
+      "description": "Set the cancel button text. Only applies to `ios` mode.",
+      "default": "'Cancel'",
+      "required": false,
+      "attribute": "cancel-button-text"
+    },
+    {
+      "name": "clearIcon",
+      "type": "string | undefined",
+      "description": "Set the clear icon. Defaults to `close-circle` for `ios` and `close-sharp` for `md`.",
+      "required": false,
+      "attribute": "clear-icon"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "debounce",
+      "type": "number | undefined",
+      "description": "Set the amount of time, in milliseconds, to wait to trigger the `ionInput` event after each keystroke.",
+      "required": false,
+      "attribute": "debounce"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the input.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "enterkeyhint",
+      "type": "\"done\" | \"enter\" | \"go\" | \"next\" | \"previous\" | \"search\" | \"send\" | undefined",
+      "description": "A hint to the browser for which enter key to display.\nPossible values: `\"enter\"`, `\"done\"`, `\"go\"`, `\"next\"`,\n`\"previous\"`, `\"search\"`, and `\"send\"`.",
+      "required": false,
+      "attribute": "enterkeyhint"
+    },
+    {
+      "name": "inputmode",
+      "type": "\"decimal\" | \"email\" | \"none\" | \"numeric\" | \"search\" | \"tel\" | \"text\" | \"url\" | undefined",
+      "description": "A hint to the browser for which keyboard to display.\nPossible values: `\"none\"`, `\"text\"`, `\"tel\"`, `\"url\"`,\n`\"email\"`, `\"numeric\"`, `\"decimal\"`, and `\"search\"`.",
+      "required": false,
+      "attribute": "inputmode"
+    },
+    {
+      "name": "maxlength",
+      "type": "number | undefined",
+      "description": "This attribute specifies the maximum number of characters that the user can enter.",
+      "required": false,
+      "attribute": "maxlength"
+    },
+    {
+      "name": "minlength",
+      "type": "number | undefined",
+      "description": "This attribute specifies the minimum number of characters that the user can enter.",
+      "required": false,
+      "attribute": "minlength"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "If used in a form, set the name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "placeholder",
+      "type": "string",
+      "description": "Set the input's placeholder.\n`placeholder` can accept either plaintext or HTML as a string.\nTo display characters normally reserved for HTML, they\nmust be escaped. For example `<Ionic>` would become\n`&lt;Ionic&gt;`\n\nFor more information: [Security Documentation](https://ionicframework.com/docs/faq/security)",
+      "default": "'Search'",
+      "required": false,
+      "attribute": "placeholder"
+    },
+    {
+      "name": "searchIcon",
+      "type": "string | undefined",
+      "description": "The icon to use as the search icon. Defaults to `search-outline` in\n`ios` mode and `search-sharp` in `md` mode.",
+      "required": false,
+      "attribute": "search-icon"
+    },
+    {
+      "name": "showCancelButton",
+      "type": "\"always\" | \"focus\" | \"never\"",
+      "description": "Sets the behavior for the cancel button. Defaults to `\"never\"`.\nSetting to `\"focus\"` shows the cancel button on focus.\nSetting to `\"never\"` hides the cancel button.\nSetting to `\"always\"` shows the cancel button regardless\nof focus state.",
+      "default": "'never'",
+      "required": false,
+      "attribute": "show-cancel-button"
+    },
+    {
+      "name": "showClearButton",
+      "type": "\"always\" | \"focus\" | \"never\"",
+      "description": "Sets the behavior for the clear button. Defaults to `\"focus\"`.\nSetting to `\"focus\"` shows the clear button on focus if the\ninput is not empty.\nSetting to `\"never\"` hides the clear button.\nSetting to `\"always\"` shows the clear button regardless\nof focus state, but only if the input is not empty.",
+      "default": "'always'",
+      "required": false,
+      "attribute": "show-clear-button"
+    },
+    {
+      "name": "spellcheck",
+      "type": "boolean",
+      "description": "If `true`, enable spellcheck on the input.",
+      "default": "false",
+      "required": false,
+      "attribute": "spellcheck"
+    },
+    {
+      "name": "type",
+      "type": "\"email\" | \"number\" | \"password\" | \"search\" | \"tel\" | \"text\" | \"url\"",
+      "description": "Set the type of the input.",
+      "default": "'search'",
+      "required": false,
+      "attribute": "type"
+    },
+    {
+      "name": "value",
+      "type": "null | string | undefined",
+      "description": "the value of the searchbar.",
+      "default": "''",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the input loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionCancel",
+      "detail": "void",
+      "description": "Emitted when the cancel button is clicked.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "SearchbarChangeEventDetail",
+      "description": "The `ionChange` event is fired for `<ion-searchbar>` elements when the user\nmodifies the element's value. Unlike the `ionInput` event, the `ionChange`\nevent is not necessarily fired for each alteration to an element's value.\n\nThe `ionChange` event is fired when the value has been committed\nby the user. This can happen when the element loses focus or\nwhen the \"Enter\" key is pressed. `ionChange` can also fire\nwhen clicking the clear or cancel buttons.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionClear",
+      "detail": "void",
+      "description": "Emitted when the clear input button is clicked.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the input has focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionInput",
+      "detail": "SearchbarInputEventDetail",
+      "description": "Emitted when the `value` of the `ion-searchbar` element has changed.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "getInputElement",
+      "signature": "getInputElement() => Promise<HTMLInputElement>",
+      "description": "Returns the native `<input>` element used under the hood.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<HTMLInputElement>",
+        "description": ""
+      }
+    },
+    {
+      "name": "setFocus",
+      "signature": "setFocus() => Promise<void>",
+      "description": "Sets focus on the native `input` in `ion-searchbar`. Use this method instead of the global\n`input.focus()`.\nDevelopers who wish to focus an input when a page enters\nshould call `setFocus()` in the `ionViewDidEnter()` lifecycle method.\nDevelopers who wish to focus an input when an overlay is presented\nshould call `setFocus` after `didPresent` has resolved.\n\nSee [managing focus](/docs/developing/managing-focus) for more information.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the searchbar input"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the searchbar input"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the searchbar input"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the searchbar input"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the searchbar input"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the searchbar input"
+    },
+    {
+      "name": "--cancel-button-color",
+      "description": "Color of the searchbar cancel button"
+    },
+    {
+      "name": "--cancel-button-color",
+      "description": "Color of the searchbar cancel button"
+    },
+    {
+      "name": "--clear-button-color",
+      "description": "Color of the searchbar clear button"
+    },
+    {
+      "name": "--clear-button-color",
+      "description": "Color of the searchbar clear button"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the searchbar text"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the searchbar text"
+    },
+    {
+      "name": "--icon-color",
+      "description": "Color of the searchbar icon"
+    },
+    {
+      "name": "--icon-color",
+      "description": "Color of the searchbar icon"
+    },
+    {
+      "name": "--placeholder-color",
+      "description": "Color of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-color",
+      "description": "Color of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-font-style",
+      "description": "Font style of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-font-style",
+      "description": "Font style of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-font-weight",
+      "description": "Font weight of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-font-weight",
+      "description": "Font weight of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-opacity",
+      "description": "Opacity of the searchbar placeholder"
+    },
+    {
+      "name": "--placeholder-opacity",
+      "description": "Opacity of the searchbar placeholder"
+    }
+  ]
+}

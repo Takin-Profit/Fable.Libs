@@ -1,0 +1,427 @@
+{
+  "tag": "ion-datetime",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "cancelText",
+      "type": "string",
+      "description": "The text to display on the picker's cancel button.",
+      "default": "'Cancel'",
+      "required": false,
+      "attribute": "cancel-text"
+    },
+    {
+      "name": "clearText",
+      "type": "string",
+      "description": "The text to display on the picker's \"Clear\" button.",
+      "default": "'Clear'",
+      "required": false,
+      "attribute": "clear-text"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "default": "'primary'",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "dayValues",
+      "type": "number | number[] | string | undefined",
+      "description": "Values used to create the list of selectable days. By default\nevery day is shown for the given month. However, to control exactly which days of\nthe month to display, the `dayValues` input can take a number, an array of numbers, or\na string of comma separated numbers. Note that even if the array days have an invalid\nnumber for the selected month, like `31` in February, it will correctly not show\ndays which are not valid for the selected month.",
+      "required": false,
+      "attribute": "day-values"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the datetime.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "doneText",
+      "type": "string",
+      "description": "The text to display on the picker's \"Done\" button.",
+      "default": "'Done'",
+      "required": false,
+      "attribute": "done-text"
+    },
+    {
+      "name": "firstDayOfWeek",
+      "type": "number",
+      "description": "The first day of the week to use for `ion-datetime`. The\ndefault value is `0` and represents Sunday.",
+      "default": "0",
+      "required": false,
+      "attribute": "first-day-of-week"
+    },
+    {
+      "name": "formatOptions",
+      "type": "undefined | { date: DateTimeFormatOptions; time?: DateTimeFormatOptions | undefined; } | { date?: DateTimeFormatOptions | undefined; time: DateTimeFormatOptions; }",
+      "description": "Formatting options for dates and times.\nShould include a 'date' and/or 'time' object, each of which is of type [Intl.DateTimeFormatOptions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options).",
+      "required": false
+    },
+    {
+      "name": "highlightedDates",
+      "type": "((dateIsoString: string) => DatetimeHighlightStyle | undefined) | DatetimeHighlight[] | undefined",
+      "description": "Used to apply custom text and background colors to specific dates.\n\nCan be either an array of objects containing ISO strings and colors,\nor a callback that receives an ISO string and returns the colors.\n\nOnly applies to the `date`, `date-time`, and `time-date` presentations,\nwith `preferWheel=\"false\"`.",
+      "required": false
+    },
+    {
+      "name": "hourCycle",
+      "type": "\"h11\" | \"h12\" | \"h23\" | \"h24\" | undefined",
+      "description": "The hour cycle of the `ion-datetime`. If no value is set, this is\nspecified by the current locale.",
+      "required": false,
+      "attribute": "hour-cycle"
+    },
+    {
+      "name": "hourValues",
+      "type": "number | number[] | string | undefined",
+      "description": "Values used to create the list of selectable hours. By default\nthe hour values range from `0` to `23` for 24-hour, or `1` to `12` for 12-hour. However,\nto control exactly which hours to display, the `hourValues` input can take a number, an\narray of numbers, or a string of comma separated numbers.",
+      "required": false,
+      "attribute": "hour-values"
+    },
+    {
+      "name": "isDateEnabled",
+      "type": "((dateIsoString: string) => boolean) | undefined",
+      "description": "Returns if an individual date (calendar day) is enabled or disabled.\n\nIf `true`, the day will be enabled/interactive.\nIf `false`, the day will be disabled/non-interactive.\n\nThe function accepts an ISO 8601 date string of a given day.\nBy default, all days are enabled. Developers can use this function\nto write custom logic to disable certain days.\n\nThe function is called for each rendered calendar day, for the previous, current and next month.\nCustom implementations should be optimized for performance to avoid jank.",
+      "required": false
+    },
+    {
+      "name": "locale",
+      "type": "string",
+      "description": "The locale to use for `ion-datetime`. This\nimpacts month and day name formatting.\nThe `\"default\"` value refers to the default\nlocale set by your device.",
+      "default": "'default'",
+      "required": false,
+      "attribute": "locale"
+    },
+    {
+      "name": "max",
+      "type": "string | undefined",
+      "description": "The maximum datetime allowed. Value must be a date string\nfollowing the\n[ISO 8601 datetime format standard](https://www.w3.org/TR/NOTE-datetime),\n`1996-12-19`. The format does not have to be specific to an exact\ndatetime. For example, the maximum could just be the year, such as `1994`.\nDefaults to the end of this year.",
+      "required": false,
+      "attribute": "max"
+    },
+    {
+      "name": "min",
+      "type": "string | undefined",
+      "description": "The minimum datetime allowed. Value must be a date string\nfollowing the\n[ISO 8601 datetime format standard](https://www.w3.org/TR/NOTE-datetime),\nsuch as `1996-12-19`. The format does not have to be specific to an exact\ndatetime. For example, the minimum could just be the year, such as `1994`.\nDefaults to the beginning of the year, 100 years ago from today.",
+      "required": false,
+      "attribute": "min"
+    },
+    {
+      "name": "minuteValues",
+      "type": "number | number[] | string | undefined",
+      "description": "Values used to create the list of selectable minutes. By default\nthe minutes range from `0` to `59`. However, to control exactly which minutes to display,\nthe `minuteValues` input can take a number, an array of numbers, or a string of comma\nseparated numbers. For example, if the minute selections should only be every 15 minutes,\nthen this input value would be `minuteValues=\"0,15,30,45\"`.",
+      "required": false,
+      "attribute": "minute-values"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "monthValues",
+      "type": "number | number[] | string | undefined",
+      "description": "Values used to create the list of selectable months. By default\nthe month values range from `1` to `12`. However, to control exactly which months to\ndisplay, the `monthValues` input can take a number, an array of numbers, or a string of\ncomma separated numbers. For example, if only summer months should be shown, then this\ninput value would be `monthValues=\"6,7,8\"`. Note that month numbers do *not* have a\nzero-based index, meaning January's value is `1`, and December's is `12`.",
+      "required": false,
+      "attribute": "month-values"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean",
+      "description": "If `true`, multiple dates can be selected at once. Only\napplies to `presentation=\"date\"` and `preferWheel=\"false\"`.",
+      "default": "false",
+      "required": false,
+      "attribute": "multiple"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "preferWheel",
+      "type": "boolean",
+      "description": "If `true`, a wheel picker will be rendered instead of a calendar grid\nwhere possible. If `false`, a calendar grid will be rendered instead of\na wheel picker where possible.\n\nA wheel picker can be rendered instead of a grid when `presentation` is\none of the following values: `\"date\"`, `\"date-time\"`, or `\"time-date\"`.\n\nA wheel picker will always be rendered regardless of\nthe `preferWheel` value when `presentation` is one of the following values:\n`\"time\"`, `\"month\"`, `\"month-year\"`, or `\"year\"`.",
+      "default": "false",
+      "required": false,
+      "attribute": "prefer-wheel"
+    },
+    {
+      "name": "presentation",
+      "type": "\"date\" | \"date-time\" | \"month\" | \"month-year\" | \"time\" | \"time-date\" | \"year\"",
+      "description": "Which values you want to select. `\"date\"` will show\na calendar picker to select the month, day, and year. `\"time\"`\nwill show a time picker to select the hour, minute, and (optionally)\nAM/PM. `\"date-time\"` will show the date picker first and time picker second.\n`\"time-date\"` will show the time picker first and date picker second.",
+      "default": "'date-time'",
+      "required": false,
+      "attribute": "presentation"
+    },
+    {
+      "name": "readonly",
+      "type": "boolean",
+      "description": "If `true`, the datetime appears normal but the selected date cannot be changed.",
+      "default": "false",
+      "required": false,
+      "attribute": "readonly"
+    },
+    {
+      "name": "showAdjacentDays",
+      "type": "boolean",
+      "description": "If `true`, the datetime calendar displays a six-week (42-day) layout,\nincluding days from the previous and next months to fill the grid.\nThese adjacent days are selectable unless disabled.",
+      "default": "false",
+      "required": false,
+      "attribute": "show-adjacent-days"
+    },
+    {
+      "name": "showClearButton",
+      "type": "boolean",
+      "description": "If `true`, a \"Clear\" button will be rendered alongside\nthe default \"Cancel\" and \"OK\" buttons at the bottom of the `ion-datetime`\ncomponent. Developers can also use the `button` slot\nif they want to customize these buttons. If custom\nbuttons are set in the `button` slot then the\ndefault buttons will not be rendered.",
+      "default": "false",
+      "required": false,
+      "attribute": "show-clear-button"
+    },
+    {
+      "name": "showDefaultButtons",
+      "type": "boolean",
+      "description": "If `true`, the default \"Cancel\" and \"OK\" buttons\nwill be rendered at the bottom of the `ion-datetime`\ncomponent. Developers can also use the `button` slot\nif they want to customize these buttons. If custom\nbuttons are set in the `button` slot then the\ndefault buttons will not be rendered.",
+      "default": "false",
+      "required": false,
+      "attribute": "show-default-buttons"
+    },
+    {
+      "name": "showDefaultTimeLabel",
+      "type": "boolean",
+      "description": "If `true`, the default \"Time\" label will be rendered\nfor the time selector of the `ion-datetime` component.\nDevelopers can also use the `time-label` slot\nif they want to customize this label. If a custom\nlabel is set in the `time-label` slot then the\ndefault label will not be rendered.",
+      "default": "true",
+      "required": false,
+      "attribute": "show-default-time-label"
+    },
+    {
+      "name": "showDefaultTitle",
+      "type": "boolean",
+      "description": "If `true`, a header will be shown above the calendar\npicker. This will include both the slotted title, and\nthe selected date.",
+      "default": "false",
+      "required": false,
+      "attribute": "show-default-title"
+    },
+    {
+      "name": "size",
+      "type": "\"cover\" | \"fixed\"",
+      "description": "If `cover`, the `ion-datetime` will expand to cover the full width of its container.\nIf `fixed`, the `ion-datetime` will have a fixed width.",
+      "default": "'fixed'",
+      "required": false,
+      "attribute": "size"
+    },
+    {
+      "name": "titleSelectedDatesFormatter",
+      "type": "((selectedDates: string[]) => string) | undefined",
+      "description": "A callback used to format the header text that shows how many\ndates are selected. Only used if there are 0 or more than 1\nselected (i.e. unused for exactly 1). By default, the header\ntext is set to \"numberOfDates days\".\n\nSee https://ionicframework.com/docs/troubleshooting/runtime#accessing-this\nif you need to access `this` from within the callback.",
+      "required": false
+    },
+    {
+      "name": "value",
+      "type": "null | string | string[] | undefined",
+      "description": "The value of the datetime as a valid ISO 8601 datetime string.\nThis should be an array of strings only when `multiple=\"true\"`.",
+      "required": false,
+      "attribute": "value"
+    },
+    {
+      "name": "yearValues",
+      "type": "number | number[] | string | undefined",
+      "description": "Values used to create the list of selectable years. By default\nthe year values range between the `min` and `max` datetime inputs. However, to\ncontrol exactly which years to display, the `yearValues` input can take a number, an array\nof numbers, or string of comma separated numbers. For example, to show upcoming and\nrecent leap years, then this input's value would be `yearValues=\"2008,2012,2016,2020,2024\"`.",
+      "required": false,
+      "attribute": "year-values"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the datetime loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionCancel",
+      "detail": "void",
+      "description": "Emitted when the datetime selection was cancelled.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "DatetimeChangeEventDetail",
+      "description": "Emitted when the value (selected date) has changed.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the datetime has focus.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "cancel",
+      "signature": "cancel(closeOverlay?: boolean) => Promise<void>",
+      "description": "Emits the ionCancel event and\noptionally closes the popover\nor modal that the datetime was\npresented in.",
+      "parameters": [
+        {
+          "name": "closeOverlay",
+          "type": "boolean",
+          "description": "If `true`, closes the parent overlay. Defaults to `false`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    },
+    {
+      "name": "confirm",
+      "signature": "confirm(closeOverlay?: boolean) => Promise<void>",
+      "description": "Confirms the selected datetime value, updates the\n`value` property, and optionally closes the popover\nor modal that the datetime was presented in.",
+      "parameters": [
+        {
+          "name": "closeOverlay",
+          "type": "boolean",
+          "description": "If `true`, closes the parent overlay. Defaults to `false`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    },
+    {
+      "name": "reset",
+      "signature": "reset(startDate?: string) => Promise<void>",
+      "description": "Resets the internal state of the datetime but does not update the value.\nPassing a valid ISO-8601 string will reset the state of the component to the provided date.\nIf no value is provided, the internal state will be reset to the clamped value of the min, max and today.",
+      "parameters": [
+        {
+          "name": "startDate",
+          "type": "string | undefined",
+          "description": "A valid [ISO-8601 string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date#date_time_string_format) to reset the datetime state to."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "buttons",
+      "description": "The buttons in the datetime."
+    },
+    {
+      "name": "time-label",
+      "description": "The label for the time selector in the datetime."
+    },
+    {
+      "name": "title",
+      "description": "The title of the datetime."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "calendar-day",
+      "description": "The individual buttons that display a day inside of the datetime\ncalendar."
+    },
+    {
+      "name": "calendar-day active",
+      "description": "The currently selected calendar day."
+    },
+    {
+      "name": "calendar-day disabled",
+      "description": "The calendar day that is disabled."
+    },
+    {
+      "name": "calendar-day today",
+      "description": "The calendar day that contains the current day."
+    },
+    {
+      "name": "month-year-button",
+      "description": "The button that opens the month/year picker when\nusing a grid style layout."
+    },
+    {
+      "name": "time-button",
+      "description": "The button that opens the time picker when using a grid style\nlayout with `presentation=\"date-time\"` or `\"time-date\"`."
+    },
+    {
+      "name": "time-button active",
+      "description": "The time picker button when the picker is open."
+    },
+    {
+      "name": "wheel-item",
+      "description": "The individual items when using a wheel style layout, or in the\nmonth/year picker when using a grid style layout."
+    },
+    {
+      "name": "wheel-item active",
+      "description": "The currently selected wheel-item."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "The primary background of the datetime component."
+    },
+    {
+      "name": "--background",
+      "description": "The primary background of the datetime component."
+    },
+    {
+      "name": "--background-rgb",
+      "description": "The primary background of the datetime component in RGB format."
+    },
+    {
+      "name": "--background-rgb",
+      "description": "The primary background of the datetime component in RGB format."
+    },
+    {
+      "name": "--title-color",
+      "description": "The text color of the title."
+    },
+    {
+      "name": "--title-color",
+      "description": "The text color of the title."
+    },
+    {
+      "name": "--wheel-fade-background-rgb",
+      "description": "The color of the gradient covering non-selected items when using a wheel style layout, or in the month/year picker for grid style layouts. Must be in RGB format, e.g. `255, 255, 255`."
+    },
+    {
+      "name": "--wheel-fade-background-rgb",
+      "description": "The color of the gradient covering non-selected items when using a wheel style layout, or in the month/year picker for grid style layouts. Must be in RGB format, e.g. `255, 255, 255`."
+    },
+    {
+      "name": "--wheel-highlight-background",
+      "description": "The background of the highlight under the selected item when using a wheel style layout, or in the month/year picker for grid style layouts."
+    },
+    {
+      "name": "--wheel-highlight-background",
+      "description": "The background of the highlight under the selected item when using a wheel style layout, or in the month/year picker for grid style layouts."
+    },
+    {
+      "name": "--wheel-highlight-border-radius",
+      "description": "The border radius of the highlight under the selected item when using a wheel style layout, or in the month/year picker for grid style layouts."
+    },
+    {
+      "name": "--wheel-highlight-border-radius",
+      "description": "The border radius of the highlight under the selected item when using a wheel style layout, or in the month/year picker for grid style layouts."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "tag": "ion-refresher-content",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "pullingIcon",
+      "type": "null | string | undefined",
+      "description": "A static icon or a spinner to display when you begin to pull down.\nA spinner name can be provided to gradually show tick marks\nwhen pulling down on iOS devices.",
+      "required": false,
+      "attribute": "pulling-icon"
+    },
+    {
+      "name": "pullingText",
+      "type": "IonicSafeString | string | undefined",
+      "description": "The text you want to display when you begin to pull down.\n`pullingText` can accept either plaintext or HTML as a string.\nTo display characters normally reserved for HTML, they\nmust be escaped. For example `<Ionic>` would become\n`&lt;Ionic&gt;`\n\nFor more information: [Security Documentation](https://ionicframework.com/docs/faq/security)\n\nContent is parsed as plaintext by default.\n`innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config\nbefore custom HTML can be used.",
+      "required": false,
+      "attribute": "pulling-text"
+    },
+    {
+      "name": "refreshingSpinner",
+      "type": "\"bubbles\" | \"circles\" | \"circular\" | \"crescent\" | \"dots\" | \"lines\" | \"lines-sharp\" | \"lines-sharp-small\" | \"lines-small\" | null | undefined",
+      "description": "An animated SVG spinner that shows when refreshing begins",
+      "required": false,
+      "attribute": "refreshing-spinner"
+    },
+    {
+      "name": "refreshingText",
+      "type": "IonicSafeString | string | undefined",
+      "description": "The text you want to display when performing a refresh.\n`refreshingText` can accept either plaintext or HTML as a string.\nTo display characters normally reserved for HTML, they\nmust be escaped. For example `<Ionic>` would become\n`&lt;Ionic&gt;`\n\nFor more information: [Security Documentation](https://ionicframework.com/docs/faq/security)\n\nContent is parsed as plaintext by default.\n`innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config\nbefore custom HTML can be used.",
+      "required": false,
+      "attribute": "refreshing-text"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

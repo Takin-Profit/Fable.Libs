@@ -1,0 +1,350 @@
+{
+  "tag": "ion-input-otp",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "autocapitalize",
+      "type": "string",
+      "description": "Indicates whether and how the text value should be automatically capitalized as it is entered/edited by the user.\nAvailable options: `\"off\"`, `\"none\"`, `\"on\"`, `\"sentences\"`, `\"words\"`, `\"characters\"`.",
+      "default": "'off'",
+      "required": false,
+      "attribute": "autocapitalize"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the input.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "fill",
+      "type": "\"outline\" | \"solid\" | undefined",
+      "description": "The fill for the input boxes. If `\"solid\"` the input boxes will have a background. If\n`\"outline\"` the input boxes will be transparent with a border.",
+      "default": "'outline'",
+      "required": false,
+      "attribute": "fill"
+    },
+    {
+      "name": "inputmode",
+      "type": "\"decimal\" | \"email\" | \"none\" | \"numeric\" | \"search\" | \"tel\" | \"text\" | \"url\" | undefined",
+      "description": "A hint to the browser for which keyboard to display.\nPossible values: `\"none\"`, `\"text\"`, `\"tel\"`, `\"url\"`,\n`\"email\"`, `\"numeric\"`, `\"decimal\"`, and `\"search\"`.\n\nFor numbers (type=\"number\"): \"numeric\"\nFor text (type=\"text\"): \"text\"",
+      "required": false,
+      "attribute": "inputmode"
+    },
+    {
+      "name": "length",
+      "type": "number",
+      "description": "The number of input boxes to display.",
+      "default": "4",
+      "required": false,
+      "attribute": "length"
+    },
+    {
+      "name": "pattern",
+      "type": "string | undefined",
+      "description": "A regex pattern string for allowed characters. Defaults based on type.\n\nFor numbers (`type=\"number\"`): `\"[\\p{N}]\"`\nFor text (`type=\"text\"`): `\"[\\p{L}\\p{N}]\"`",
+      "required": false,
+      "attribute": "pattern"
+    },
+    {
+      "name": "readonly",
+      "type": "boolean",
+      "description": "If `true`, the user cannot modify the value.",
+      "default": "false",
+      "required": false,
+      "attribute": "readonly"
+    },
+    {
+      "name": "separators",
+      "type": "number[] | string | undefined",
+      "description": "Where separators should be shown between input boxes.\nCan be a comma-separated string or an array of numbers.\n\nFor example:\n`\"3\"` will show a separator after the 3rd input box.\n`[1,4]` will show a separator after the 1st and 4th input boxes.\n`\"all\"` will show a separator between every input box.",
+      "required": false,
+      "attribute": "separators"
+    },
+    {
+      "name": "shape",
+      "type": "\"rectangular\" | \"round\" | \"soft\"",
+      "description": "The shape of the input boxes.\nIf \"round\" they will have an increased border radius.\nIf \"rectangular\" they will have no border radius.\nIf \"soft\" they will have a soft border radius.",
+      "default": "'round'",
+      "required": false,
+      "attribute": "shape"
+    },
+    {
+      "name": "size",
+      "type": "\"large\" | \"medium\" | \"small\"",
+      "description": "The size of the input boxes.",
+      "default": "'medium'",
+      "required": false,
+      "attribute": "size"
+    },
+    {
+      "name": "type",
+      "type": "\"number\" | \"text\"",
+      "description": "The type of input allowed in the input boxes.",
+      "default": "'number'",
+      "required": false,
+      "attribute": "type"
+    },
+    {
+      "name": "value",
+      "type": "null | number | string | undefined",
+      "description": "The value of the input group.",
+      "default": "''",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "FocusEvent",
+      "description": "Emitted when the input group loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "InputOtpChangeEventDetail",
+      "description": "The `ionChange` event is fired when the user modifies the input's value.\nUnlike the `ionInput` event, the `ionChange` event is only fired when changes\nare committed, not as the user types.\n\nThe `ionChange` event fires when the `<ion-input-otp>` component loses\nfocus after its value has changed.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionComplete",
+      "detail": "InputOtpCompleteEventDetail",
+      "description": "Emitted when all input boxes have been filled with valid values.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "FocusEvent",
+      "description": "Emitted when the input group has focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionInput",
+      "detail": "InputOtpInputEventDetail",
+      "description": "The `ionInput` event is fired each time the user modifies the input's value.\nUnlike the `ionChange` event, the `ionInput` event is fired for each alteration\nto the input's value. This typically happens for each keystroke as the user types.\n\nFor elements that accept text input (`type=text`, `type=tel`, etc.), the interface\nis [`InputEvent`](https://developer.mozilla.org/en-US/docs/Web/API/InputEvent); for others,\nthe interface is [`Event`](https://developer.mozilla.org/en-US/docs/Web/API/Event). If\nthe input is cleared on edit, the type is `null`.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "setFocus",
+      "signature": "setFocus(index?: number) => Promise<void>",
+      "description": "Sets focus to an input box.",
+      "parameters": [
+        {
+          "name": "index",
+          "type": "number | undefined",
+          "description": "- The index of the input box to focus (0-based).\nIf provided and the input box has a value, the input box at that index will be focused.\nOtherwise, the first empty input box or the last input if all are filled will be focused."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background color of the input boxes"
+    },
+    {
+      "name": "--background",
+      "description": "Background color of the input boxes"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the input boxes"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the input boxes"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the input boxes"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the input boxes"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the input boxes"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the input boxes"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the input"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the input"
+    },
+    {
+      "name": "--height",
+      "description": "Height of input boxes"
+    },
+    {
+      "name": "--height",
+      "description": "Height of input boxes"
+    },
+    {
+      "name": "--highlight-color-focused",
+      "description": "The color of the highlight on the input when focused"
+    },
+    {
+      "name": "--highlight-color-focused",
+      "description": "The color of the highlight on the input when focused"
+    },
+    {
+      "name": "--highlight-color-invalid",
+      "description": "The color of the highlight on the input when invalid"
+    },
+    {
+      "name": "--highlight-color-invalid",
+      "description": "The color of the highlight on the input when invalid"
+    },
+    {
+      "name": "--highlight-color-valid",
+      "description": "The color of the highlight on the input when valid"
+    },
+    {
+      "name": "--highlight-color-valid",
+      "description": "The color of the highlight on the input when valid"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the input group"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the input group"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the input group"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the input group"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of input boxes"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of input boxes"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the input group"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the input group"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the input group"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the input group"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the input group"
+    },
+    {
+      "name": "--separator-border-radius",
+      "description": "Border radius of the separator between boxes"
+    },
+    {
+      "name": "--separator-border-radius",
+      "description": "Border radius of the separator between boxes"
+    },
+    {
+      "name": "--separator-color",
+      "description": "Color of the separator between boxes"
+    },
+    {
+      "name": "--separator-color",
+      "description": "Color of the separator between boxes"
+    },
+    {
+      "name": "--separator-height",
+      "description": "Height of the separator between boxes"
+    },
+    {
+      "name": "--separator-height",
+      "description": "Height of the separator between boxes"
+    },
+    {
+      "name": "--separator-width",
+      "description": "Width of the separator between boxes"
+    },
+    {
+      "name": "--separator-width",
+      "description": "Width of the separator between boxes"
+    },
+    {
+      "name": "--width",
+      "description": "Width of input boxes"
+    },
+    {
+      "name": "--width",
+      "description": "Width of input boxes"
+    }
+  ]
+}

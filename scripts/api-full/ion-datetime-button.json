@@ -1,0 +1,56 @@
+{
+  "tag": "ion-datetime-button",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "default": "'primary'",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "datetime",
+      "type": "string | undefined",
+      "description": "The ID of the `ion-datetime` instance\nassociated with the datetime button.",
+      "required": false,
+      "attribute": "datetime"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the button.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [
+    {
+      "name": "date-target",
+      "description": "Content displayed inside of the date button."
+    },
+    {
+      "name": "time-target",
+      "description": "Content displayed inside of the time button."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "native",
+      "description": "The native HTML button that wraps the slotted text."
+    }
+  ],
+  "cssVars": []
+}

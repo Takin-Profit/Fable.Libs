@@ -1,0 +1,410 @@
+{
+  "tag": "ion-popover",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "alignment",
+      "type": "\"center\" | \"end\" | \"start\" | undefined",
+      "description": "Describes how to align the popover content with the `reference` point.\nDefaults to `\"center\"` for `ios` mode, and `\"start\"` for `md` mode.",
+      "required": false,
+      "attribute": "alignment"
+    },
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the popover will animate.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "arrow",
+      "type": "boolean",
+      "description": "If `true`, the popover will display an arrow that points at the\n`reference` when running in `ios` mode. Does not apply in `md` mode.",
+      "default": "true",
+      "required": false,
+      "attribute": "arrow"
+    },
+    {
+      "name": "backdropDismiss",
+      "type": "boolean",
+      "description": "If `true`, the popover will be dismissed when the backdrop is clicked.",
+      "default": "true",
+      "required": false,
+      "attribute": "backdrop-dismiss"
+    },
+    {
+      "name": "component",
+      "type": "Function | HTMLElement | null | string | undefined",
+      "description": "The component to display inside of the popover.\nYou only need to use this if you are not using\na JavaScript framework. Otherwise, you can just\nslot your component inside of `ion-popover`.",
+      "required": false,
+      "attribute": "component"
+    },
+    {
+      "name": "componentProps",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "The data to pass to the popover component.\nYou only need to use this if you are not using\na JavaScript framework. Otherwise, you can just\nset the props directly on your component.",
+      "required": false
+    },
+    {
+      "name": "dismissOnSelect",
+      "type": "boolean",
+      "description": "If `true`, the popover will be automatically\ndismissed when the content has been clicked.",
+      "default": "false",
+      "required": false,
+      "attribute": "dismiss-on-select"
+    },
+    {
+      "name": "enterAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the popover is presented.",
+      "required": false
+    },
+    {
+      "name": "event",
+      "type": "any",
+      "description": "The event to pass to the popover animation.",
+      "required": false,
+      "attribute": "event"
+    },
+    {
+      "name": "focusTrap",
+      "type": "boolean",
+      "description": "If `true`, focus will not be allowed to move outside of this overlay.\nIf `false`, focus will be allowed to move outside of the overlay.\n\nIn most scenarios this property should remain set to `true`. Setting\nthis property to `false` can cause severe accessibility issues as users\nrelying on assistive technologies may be able to move focus into\na confusing state. We recommend only setting this to `false` when\nabsolutely necessary.\n\nDevelopers may want to consider disabling focus trapping if this\noverlay presents a non-Ionic overlay from a 3rd party library.\nDevelopers would disable focus trapping on the Ionic overlay\nwhen presenting the 3rd party overlay and then re-enable\nfocus trapping when dismissing the 3rd party overlay and moving\nfocus back to the Ionic overlay.",
+      "default": "true",
+      "required": false,
+      "attribute": "focus-trap"
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Additional attributes to pass to the popover.",
+      "required": false
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean",
+      "description": "If `true`, the popover will open. If `false`, the popover will close.\nUse this if you need finer grained control over presentation, otherwise\njust use the popoverController or the `trigger` property.\nNote: `isOpen` will not automatically be set back to `false` when\nthe popover dismisses. You will need to do that in your code.",
+      "default": "false",
+      "required": false,
+      "attribute": "is-open"
+    },
+    {
+      "name": "keepContentsMounted",
+      "type": "boolean",
+      "description": "If `true`, the component passed into `ion-popover` will\nautomatically be mounted when the popover is created. The\ncomponent will remain mounted even when the popover is dismissed.\nHowever, the component will be destroyed when the popover is\ndestroyed. This property is not reactive and should only be\nused when initially creating a popover.\n\nNote: This feature only applies to inline popovers in JavaScript\nframeworks such as Angular, React, and Vue.",
+      "default": "false",
+      "required": false,
+      "attribute": "keep-contents-mounted"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "true",
+      "required": false,
+      "attribute": "keyboard-close"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the popover is dismissed.",
+      "required": false
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "reference",
+      "type": "\"event\" | \"trigger\"",
+      "description": "Describes what to position the popover relative to.\nIf `\"trigger\"`, the popover will be positioned relative\nto the trigger button. If passing in an event, this is\ndetermined via event.target.\nIf `\"event\"`, the popover will be positioned relative\nto the x/y coordinates of the trigger action. If passing\nin an event, this is determined via event.clientX and event.clientY.",
+      "default": "'trigger'",
+      "required": false,
+      "attribute": "reference"
+    },
+    {
+      "name": "showBackdrop",
+      "type": "boolean",
+      "description": "If `true`, a backdrop will be displayed behind the popover.\nThis property controls whether or not the backdrop\ndarkens the screen when the popover is presented.\nIt does not control whether or not the backdrop\nis active or present in the DOM.",
+      "default": "true",
+      "required": false,
+      "attribute": "show-backdrop"
+    },
+    {
+      "name": "side",
+      "type": "\"bottom\" | \"end\" | \"left\" | \"right\" | \"start\" | \"top\"",
+      "description": "Describes which side of the `reference` point to position\nthe popover on. The `\"start\"` and `\"end\"` values are RTL-aware,\nand the `\"left\"` and `\"right\"` values are not.",
+      "default": "'bottom'",
+      "required": false,
+      "attribute": "side"
+    },
+    {
+      "name": "size",
+      "type": "\"auto\" | \"cover\"",
+      "description": "Describes how to calculate the popover width.\nIf `\"cover\"`, the popover width will match the width of the trigger.\nIf `\"auto\"`, the popover width will be set to a static default value.",
+      "default": "'auto'",
+      "required": false,
+      "attribute": "size"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the popover will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined",
+      "description": "An ID corresponding to the trigger element that\ncauses the popover to open. Use the `trigger-action`\nproperty to customize the interaction that results in\nthe popover opening.",
+      "required": false,
+      "attribute": "trigger"
+    },
+    {
+      "name": "triggerAction",
+      "type": "\"click\" | \"context-menu\" | \"hover\"",
+      "description": "Describes what kind of interaction with the trigger that\nshould cause the popover to open. Does not apply when the `trigger`\nproperty is `undefined`.\nIf `\"click\"`, the popover will be presented when the trigger is left clicked.\nIf `\"hover\"`, the popover will be presented when a pointer hovers over the trigger.\nIf `\"context-menu\"`, the popover will be presented when the trigger is right\nclicked on desktop and long pressed on mobile. This will also prevent your\ndevice's normal context menu from appearing.",
+      "default": "'click'",
+      "required": false,
+      "attribute": "trigger-action"
+    }
+  ],
+  "events": [
+    {
+      "name": "didDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the popover has dismissed.\nShorthand for ionPopoverDidDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "didPresent",
+      "detail": "void",
+      "description": "Emitted after the popover has presented.\nShorthand for ionPopoverWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionPopoverDidDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the popover has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionPopoverDidPresent",
+      "detail": "void",
+      "description": "Emitted after the popover has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionPopoverWillDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the popover has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionPopoverWillPresent",
+      "detail": "void",
+      "description": "Emitted before the popover has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the popover has dismissed.\nShorthand for ionPopoverWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willPresent",
+      "detail": "void",
+      "description": "Emitted before the popover has presented.\nShorthand for ionPopoverWillPresent.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "dismiss",
+      "signature": "dismiss(data?: any, role?: string, dismissParentPopover?: boolean) => Promise<boolean>",
+      "description": "Dismiss the popover overlay after it has been presented.\nThis is a no-op if the overlay has not been presented yet. If you want\nto remove an overlay from the DOM that was never presented, use the\n[remove](https://developer.mozilla.org/en-US/docs/Web/API/Element/remove) method.",
+      "parameters": [
+        {
+          "name": "data",
+          "type": "any",
+          "description": "Any data to emit in the dismiss events."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is dismissing the popover. For example, `cancel` or `backdrop`."
+        },
+        {
+          "name": "dismissParentPopover",
+          "type": "boolean",
+          "description": "If `true`, dismissing this popover will also dismiss\na parent popover if this popover is nested. Defaults to `true`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onDidDismiss",
+      "signature": "onDidDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the popover did dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onWillDismiss",
+      "signature": "onWillDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the popover will dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "present",
+      "signature": "present(event?: MouseEvent | TouchEvent | PointerEvent | CustomEvent) => Promise<void>",
+      "description": "Present the popover overlay after it has been created.\nDevelopers can pass a mouse, touch, or pointer event\nto position the popover relative to where that event\nwas dispatched.",
+      "parameters": [
+        {
+          "name": "event",
+          "type": "MouseEvent | PointerEvent | TouchEvent | CustomEvent<any> | undefined",
+          "description": "The event to position the popover relative to."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [
+    {
+      "name": "",
+      "description": "Content is placed inside of the `.popover-content` element."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "arrow",
+      "description": "The arrow that points to the reference element. Only applies on `ios` mode."
+    },
+    {
+      "name": "backdrop",
+      "description": "The `ion-backdrop` element."
+    },
+    {
+      "name": "content",
+      "description": "The wrapper element for the default slot."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the popover"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the popover"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the popover"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the popover"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the popover"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the popover"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the popover"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the popover"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the popover"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the popover"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the popover"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the popover"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the popover"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the popover"
+    },
+    {
+      "name": "--offset-x",
+      "description": "The amount to move the popover by on the x-axis"
+    },
+    {
+      "name": "--offset-x",
+      "description": "The amount to move the popover by on the x-axis"
+    },
+    {
+      "name": "--offset-y",
+      "description": "The amount to move the popover by on the y-axis"
+    },
+    {
+      "name": "--offset-y",
+      "description": "The amount to move the popover by on the y-axis"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the popover"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the popover"
+    }
+  ]
+}

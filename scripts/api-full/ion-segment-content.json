@@ -1,0 +1,11 @@
+{
+  "tag": "ion-segment-content",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

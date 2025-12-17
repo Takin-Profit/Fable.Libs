@@ -1,0 +1,11 @@
+{
+  "tag": "ion-row",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

@@ -1,0 +1,339 @@
+{
+  "tag": "ion-back-button",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "defaultHref",
+      "type": "string | undefined",
+      "description": "The url to navigate back to by default when there is no history.",
+      "required": false,
+      "attribute": "default-href"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the button.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "icon",
+      "type": "null | string | undefined",
+      "description": "The built-in named SVG icon name or the exact `src` of an SVG file\nto use for the back button.",
+      "required": false,
+      "attribute": "icon"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "routerAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "When using a router, it specifies the transition animation when navigating to\nanother page.",
+      "required": false
+    },
+    {
+      "name": "text",
+      "type": "null | string | undefined",
+      "description": "The text to display in the back button.",
+      "required": false,
+      "attribute": "text"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "icon",
+      "description": "The back button icon (uses ion-icon)."
+    },
+    {
+      "name": "native",
+      "description": "The native HTML button element that wraps all child elements."
+    },
+    {
+      "name": "text",
+      "description": "The back button text."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the button"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the button"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the button background when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the button background when focused with the tab key"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the button on hover"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the button on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background on hover"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the button"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the button"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the button"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the button"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Text color of the button when focused with the tab key"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Text color of the button when focused with the tab key"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Text color of the button on hover"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Text color of the button on hover"
+    },
+    {
+      "name": "--icon-font-size",
+      "description": "Font size of the button icon"
+    },
+    {
+      "name": "--icon-font-size",
+      "description": "Font size of the button icon"
+    },
+    {
+      "name": "--icon-font-weight",
+      "description": "Font weight of the button icon"
+    },
+    {
+      "name": "--icon-font-weight",
+      "description": "Font weight of the button icon"
+    },
+    {
+      "name": "--icon-margin-bottom",
+      "description": "Bottom margin of the button icon"
+    },
+    {
+      "name": "--icon-margin-bottom",
+      "description": "Bottom margin of the button icon"
+    },
+    {
+      "name": "--icon-margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-margin-top",
+      "description": "Top margin of the button icon"
+    },
+    {
+      "name": "--icon-margin-top",
+      "description": "Top margin of the button icon"
+    },
+    {
+      "name": "--icon-padding-bottom",
+      "description": "Bottom padding of the button icon"
+    },
+    {
+      "name": "--icon-padding-bottom",
+      "description": "Bottom padding of the button icon"
+    },
+    {
+      "name": "--icon-padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button icon"
+    },
+    {
+      "name": "--icon-padding-top",
+      "description": "Top padding of the button icon"
+    },
+    {
+      "name": "--icon-padding-top",
+      "description": "Top padding of the button icon"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the button"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the button"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the button"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the button"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the button"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the button"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the button"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the button"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the button"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the button"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the button"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the button"
+    },
+    {
+      "name": "--opacity",
+      "description": "Opacity of the button"
+    },
+    {
+      "name": "--opacity",
+      "description": "Opacity of the button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the button ripple effect"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the button ripple effect"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the button"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the button"
+    }
+  ]
+}

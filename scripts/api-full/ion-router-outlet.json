@@ -1,0 +1,34 @@
+{
+  "tag": "ion-router-outlet",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the router-outlet should animate the transition of components.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "animation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "This property allows to create custom transition using AnimationBuilder functions.",
+      "required": false
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "default": "getIonMode(this)",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

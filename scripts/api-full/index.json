@@ -1,0 +1,862 @@
+{
+  "generated": "2025-12-17T01:00:51.929Z",
+  "source": "node_modules/@ionic/core/dist/docs.json",
+  "componentCount": 95,
+  "components": [
+    {
+      "tag": "ion-accordion",
+      "props": 6,
+      "events": 0,
+      "methods": 0,
+      "slots": 2,
+      "cssParts": 3,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-accordion-group",
+      "props": 7,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-action-sheet",
+      "props": 14,
+      "events": 8,
+      "methods": 4,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 48
+    },
+    {
+      "tag": "ion-alert",
+      "props": 16,
+      "events": 8,
+      "methods": 4,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 16
+    },
+    {
+      "tag": "ion-app",
+      "props": 0,
+      "events": 0,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-avatar",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-back-button",
+      "props": 8,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 3,
+      "cssVars": 64
+    },
+    {
+      "tag": "ion-backdrop",
+      "props": 3,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-badge",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 12
+    },
+    {
+      "tag": "ion-breadcrumb",
+      "props": 11,
+      "events": 2,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 3,
+      "cssVars": 10
+    },
+    {
+      "tag": "ion-breadcrumbs",
+      "props": 5,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-button",
+      "props": 17,
+      "events": 2,
+      "methods": 0,
+      "slots": 4,
+      "cssParts": 1,
+      "cssVars": 46
+    },
+    {
+      "tag": "ion-buttons",
+      "props": 1,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-card",
+      "props": 11,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 1,
+      "cssVars": 4
+    },
+    {
+      "tag": "ion-card-content",
+      "props": 1,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-card-header",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-card-subtitle",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-card-title",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-checkbox",
+      "props": 13,
+      "events": 3,
+      "methods": 0,
+      "slots": 1,
+      "cssParts": 6,
+      "cssVars": 22
+    },
+    {
+      "tag": "ion-chip",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 4
+    },
+    {
+      "tag": "ion-col",
+      "props": 24,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 7
+    },
+    {
+      "tag": "ion-content",
+      "props": 7,
+      "events": 3,
+      "methods": 5,
+      "slots": 2,
+      "cssParts": 2,
+      "cssVars": 9
+    },
+    {
+      "tag": "ion-datetime",
+      "props": 32,
+      "events": 4,
+      "methods": 3,
+      "slots": 3,
+      "cssParts": 9,
+      "cssVars": 12
+    },
+    {
+      "tag": "ion-datetime-button",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 2,
+      "cssParts": 1,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-fab",
+      "props": 4,
+      "events": 0,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-fab-button",
+      "props": 15,
+      "events": 2,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 2,
+      "cssVars": 46
+    },
+    {
+      "tag": "ion-fab-list",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-footer",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-grid",
+      "props": 1,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 12
+    },
+    {
+      "tag": "ion-header",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-img",
+      "props": 2,
+      "events": 3,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 1,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-infinite-scroll",
+      "props": 3,
+      "events": 1,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-infinite-scroll-content",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-input",
+      "props": 35,
+      "events": 4,
+      "methods": 2,
+      "slots": 3,
+      "cssParts": 0,
+      "cssVars": 36
+    },
+    {
+      "tag": "ion-input-otp",
+      "props": 13,
+      "events": 5,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 46
+    },
+    {
+      "tag": "ion-input-password-toggle",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-item",
+      "props": 14,
+      "events": 0,
+      "methods": 0,
+      "slots": 3,
+      "cssParts": 2,
+      "cssVars": 62
+    },
+    {
+      "tag": "ion-item-divider",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 3,
+      "cssParts": 0,
+      "cssVars": 20
+    },
+    {
+      "tag": "ion-item-group",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-item-option",
+      "props": 9,
+      "events": 0,
+      "methods": 0,
+      "slots": 6,
+      "cssParts": 1,
+      "cssVars": 4
+    },
+    {
+      "tag": "ion-item-options",
+      "props": 1,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-item-sliding",
+      "props": 1,
+      "events": 1,
+      "methods": 5,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-label",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-list",
+      "props": 3,
+      "events": 0,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-list-header",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 12
+    },
+    {
+      "tag": "ion-loading",
+      "props": 15,
+      "events": 8,
+      "methods": 4,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 18
+    },
+    {
+      "tag": "ion-menu",
+      "props": 7,
+      "events": 4,
+      "methods": 6,
+      "slots": 0,
+      "cssParts": 2,
+      "cssVars": 14
+    },
+    {
+      "tag": "ion-menu-button",
+      "props": 6,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 2,
+      "cssVars": 26
+    },
+    {
+      "tag": "ion-menu-toggle",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 1,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-modal",
+      "props": 20,
+      "events": 9,
+      "methods": 6,
+      "slots": 1,
+      "cssParts": 3,
+      "cssVars": 24
+    },
+    {
+      "tag": "ion-nav",
+      "props": 5,
+      "events": 2,
+      "methods": 14,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-nav-link",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-note",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-picker",
+      "props": 1,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 6
+    },
+    {
+      "tag": "ion-picker-column",
+      "props": 4,
+      "events": 1,
+      "methods": 1,
+      "slots": 2,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-picker-column-option",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-picker-legacy",
+      "props": 14,
+      "events": 8,
+      "methods": 5,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 26
+    },
+    {
+      "tag": "ion-popover",
+      "props": 23,
+      "events": 8,
+      "methods": 4,
+      "slots": 1,
+      "cssParts": 3,
+      "cssVars": 22
+    },
+    {
+      "tag": "ion-progress-bar",
+      "props": 6,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 3,
+      "cssVars": 4
+    },
+    {
+      "tag": "ion-radio",
+      "props": 8,
+      "events": 2,
+      "methods": 0,
+      "slots": 1,
+      "cssParts": 3,
+      "cssVars": 8
+    },
+    {
+      "tag": "ion-radio-group",
+      "props": 6,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-range",
+      "props": 17,
+      "events": 6,
+      "methods": 0,
+      "slots": 3,
+      "cssParts": 7,
+      "cssVars": 22
+    },
+    {
+      "tag": "ion-refresher",
+      "props": 7,
+      "events": 3,
+      "methods": 3,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-refresher-content",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-reorder",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 1,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-reorder-group",
+      "props": 1,
+      "events": 4,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-ripple-effect",
+      "props": 1,
+      "events": 0,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-route",
+      "props": 5,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-route-redirect",
+      "props": 2,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-router",
+      "props": 2,
+      "events": 2,
+      "methods": 2,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-router-link",
+      "props": 6,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-router-outlet",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-row",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-searchbar",
+      "props": 23,
+      "events": 6,
+      "methods": 2,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 22
+    },
+    {
+      "tag": "ion-segment",
+      "props": 7,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-segment-button",
+      "props": 6,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 3,
+      "cssVars": 56
+    },
+    {
+      "tag": "ion-segment-content",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-segment-view",
+      "props": 1,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-select",
+      "props": 23,
+      "events": 5,
+      "methods": 1,
+      "slots": 3,
+      "cssParts": 8,
+      "cssVars": 32
+    },
+    {
+      "tag": "ion-select-modal",
+      "props": 3,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-select-option",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-skeleton-text",
+      "props": 1,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 3
+    },
+    {
+      "tag": "ion-spinner",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 1
+    },
+    {
+      "tag": "ion-split-pane",
+      "props": 3,
+      "events": 1,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 8
+    },
+    {
+      "tag": "ion-tab",
+      "props": 2,
+      "events": 0,
+      "methods": 1,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-tab-bar",
+      "props": 4,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 6
+    },
+    {
+      "tag": "ion-tab-button",
+      "props": 9,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 1,
+      "cssVars": 22
+    },
+    {
+      "tag": "ion-tabs",
+      "props": 0,
+      "events": 2,
+      "methods": 3,
+      "slots": 3,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-text",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 0
+    },
+    {
+      "tag": "ion-textarea",
+      "props": 29,
+      "events": 4,
+      "methods": 2,
+      "slots": 3,
+      "cssParts": 0,
+      "cssVars": 36
+    },
+    {
+      "tag": "ion-thumbnail",
+      "props": 0,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-title",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 0,
+      "cssParts": 0,
+      "cssVars": 2
+    },
+    {
+      "tag": "ion-toast",
+      "props": 20,
+      "events": 8,
+      "methods": 4,
+      "slots": 0,
+      "cssParts": 6,
+      "cssVars": 34
+    },
+    {
+      "tag": "ion-toggle",
+      "props": 13,
+      "events": 3,
+      "methods": 0,
+      "slots": 1,
+      "cssParts": 6,
+      "cssVars": 24
+    },
+    {
+      "tag": "ion-toolbar",
+      "props": 2,
+      "events": 0,
+      "methods": 0,
+      "slots": 5,
+      "cssParts": 3,
+      "cssVars": 22
+    }
+  ]
+}

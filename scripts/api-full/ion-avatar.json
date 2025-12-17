@@ -1,0 +1,20 @@
+{
+  "tag": "ion-avatar",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the avatar and inner image"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the avatar and inner image"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "tag": "ion-tab",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "component",
+      "type": "Function | HTMLElement | null | string | undefined",
+      "description": "The component to display inside of the tab.",
+      "required": false,
+      "attribute": "component"
+    },
+    {
+      "name": "tab",
+      "type": "string",
+      "description": "A tab id must be provided for each `ion-tab`. It's used internally to reference\nthe selected tab or by the router to switch between them.",
+      "required": true,
+      "attribute": "tab"
+    }
+  ],
+  "events": [],
+  "methods": [
+    {
+      "name": "setActive",
+      "signature": "setActive() => Promise<void>",
+      "description": "Set the active component for the tab",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

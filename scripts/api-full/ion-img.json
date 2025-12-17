@@ -1,0 +1,53 @@
+{
+  "tag": "ion-img",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "alt",
+      "type": "string | undefined",
+      "description": "This attribute defines the alternative text describing the image.\nUsers will see this text displayed if the image URL is wrong,\nthe image is not in one of the supported formats, or if the image is not yet downloaded.",
+      "required": false,
+      "attribute": "alt"
+    },
+    {
+      "name": "src",
+      "type": "string | undefined",
+      "description": "The image URL. This attribute is mandatory for the `<img>` element.",
+      "required": false,
+      "attribute": "src"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionError",
+      "detail": "void",
+      "description": "Emitted when the img fails to load",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionImgDidLoad",
+      "detail": "void",
+      "description": "Emitted when the image has finished loading",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionImgWillLoad",
+      "detail": "void",
+      "description": "Emitted when the img src has been set",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "image",
+      "description": "The inner `img` element."
+    }
+  ],
+  "cssVars": []
+}

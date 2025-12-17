@@ -1,0 +1,300 @@
+{
+  "tag": "ion-alert",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the alert will animate.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "backdropDismiss",
+      "type": "boolean",
+      "description": "If `true`, the alert will be dismissed when the backdrop is clicked.",
+      "default": "true",
+      "required": false,
+      "attribute": "backdrop-dismiss"
+    },
+    {
+      "name": "buttons",
+      "type": "(string | AlertButton)[]",
+      "description": "Array of buttons to be added to the alert.",
+      "default": "[]",
+      "required": false
+    },
+    {
+      "name": "cssClass",
+      "type": "string | string[] | undefined",
+      "description": "Additional classes to apply for custom CSS. If multiple classes are\nprovided they should be separated by spaces.",
+      "required": false,
+      "attribute": "css-class"
+    },
+    {
+      "name": "enterAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the alert is presented.",
+      "required": false
+    },
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "The main title in the heading of the alert.",
+      "required": false,
+      "attribute": "header"
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Additional attributes to pass to the alert.",
+      "required": false
+    },
+    {
+      "name": "inputs",
+      "type": "AlertInput[]",
+      "description": "Array of input to show in the alert.",
+      "default": "[]",
+      "required": false
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean",
+      "description": "If `true`, the alert will open. If `false`, the alert will close.\nUse this if you need finer grained control over presentation, otherwise\njust use the alertController or the `trigger` property.\nNote: `isOpen` will not automatically be set back to `false` when\nthe alert dismisses. You will need to do that in your code.",
+      "default": "false",
+      "required": false,
+      "attribute": "is-open"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "true",
+      "required": false,
+      "attribute": "keyboard-close"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the alert is dismissed.",
+      "required": false
+    },
+    {
+      "name": "message",
+      "type": "IonicSafeString | string | undefined",
+      "description": "The main message to be displayed in the alert.\n`message` can accept either plaintext or HTML as a string.\nTo display characters normally reserved for HTML, they\nmust be escaped. For example `<Ionic>` would become\n`&lt;Ionic&gt;`\n\nFor more information: [Security Documentation](https://ionicframework.com/docs/faq/security)\n\nThis property accepts custom HTML as a string.\nContent is parsed as plaintext by default.\n`innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config\nbefore custom HTML can be used.",
+      "required": false,
+      "attribute": "message"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "subHeader",
+      "type": "string | undefined",
+      "description": "The subtitle in the heading of the alert. Displayed under the title.",
+      "required": false,
+      "attribute": "sub-header"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the alert will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined",
+      "description": "An ID corresponding to the trigger element that\ncauses the alert to open when clicked.",
+      "required": false,
+      "attribute": "trigger"
+    }
+  ],
+  "events": [
+    {
+      "name": "didDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the alert has dismissed.\nShorthand for ionAlertDidDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "didPresent",
+      "detail": "void",
+      "description": "Emitted after the alert has presented.\nShorthand for ionAlertWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionAlertDidDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the alert has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionAlertDidPresent",
+      "detail": "void",
+      "description": "Emitted after the alert has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionAlertWillDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the alert has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionAlertWillPresent",
+      "detail": "void",
+      "description": "Emitted before the alert has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the alert has dismissed.\nShorthand for ionAlertWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willPresent",
+      "detail": "void",
+      "description": "Emitted before the alert has presented.\nShorthand for ionAlertWillPresent.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "dismiss",
+      "signature": "dismiss(data?: any, role?: string) => Promise<boolean>",
+      "description": "Dismiss the alert overlay after it has been presented.\nThis is a no-op if the overlay has not been presented yet. If you want\nto remove an overlay from the DOM that was never presented, use the\n[remove](https://developer.mozilla.org/en-US/docs/Web/API/Element/remove) method.",
+      "parameters": [
+        {
+          "name": "data",
+          "type": "any",
+          "description": "Any data to emit in the dismiss events."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is dismissing the alert.\nThis can be useful in a button handler for determining which button was\nclicked to dismiss the alert. Some examples include:\n`\"cancel\"`, `\"destructive\"`, `\"selected\"`, and `\"backdrop\"`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onDidDismiss",
+      "signature": "onDidDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the alert did dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onWillDismiss",
+      "signature": "onWillDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the alert will dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "present",
+      "signature": "present() => Promise<void>",
+      "description": "Present the alert overlay after it has been created.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--backdrop-opacity",
+      "description": "Opacity of the backdrop"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the alert"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the alert"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the alert"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the alert"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the alert"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the alert"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the alert"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the alert"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the alert"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the alert"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the alert"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the alert"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the alert"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the alert"
+    }
+  ]
+}

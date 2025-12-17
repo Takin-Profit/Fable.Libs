@@ -1,0 +1,44 @@
+{
+  "tag": "ion-backdrop",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "stopPropagation",
+      "type": "boolean",
+      "description": "If `true`, the backdrop will stop propagation on tap.",
+      "default": "true",
+      "required": false,
+      "attribute": "stop-propagation"
+    },
+    {
+      "name": "tappable",
+      "type": "boolean",
+      "description": "If `true`, the backdrop will can be clicked and will emit the `ionBackdropTap` event.",
+      "default": "true",
+      "required": false,
+      "attribute": "tappable"
+    },
+    {
+      "name": "visible",
+      "type": "boolean",
+      "description": "If `true`, the backdrop will be visible.",
+      "default": "true",
+      "required": false,
+      "attribute": "visible"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBackdropTap",
+      "detail": "void",
+      "description": "Emitted when the backdrop is tapped.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

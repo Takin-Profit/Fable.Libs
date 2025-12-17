@@ -1,0 +1,33 @@
+{
+  "tag": "ion-select-modal",
+  "description": "",
+  "encapsulation": "scoped",
+  "props": [
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "",
+      "required": false,
+      "attribute": "header"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean | undefined",
+      "description": "",
+      "required": false,
+      "attribute": "multiple"
+    },
+    {
+      "name": "options",
+      "type": "SelectModalOption[]",
+      "description": "",
+      "default": "[]",
+      "required": false
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

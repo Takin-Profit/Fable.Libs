@@ -1,0 +1,384 @@
+{
+  "tag": "ion-nav",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the nav should animate the transition of components.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "animation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "By default `ion-nav` animates transition between pages based in the mode (ios or material design).\nHowever, this property allows to create custom transition using `AnimationBuilder` functions.",
+      "required": false
+    },
+    {
+      "name": "root",
+      "type": "Function | HTMLElement | ViewController | null | string | undefined",
+      "description": "Root NavComponent to load",
+      "required": false,
+      "attribute": "root"
+    },
+    {
+      "name": "rootParams",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Any parameters for the root component",
+      "required": false
+    },
+    {
+      "name": "swipeGesture",
+      "type": "boolean | undefined",
+      "description": "If the nav component should allow for swipe-to-go-back.",
+      "required": false,
+      "attribute": "swipe-gesture"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionNavDidChange",
+      "detail": "void",
+      "description": "Event fired when the nav has changed components",
+      "bubbles": false,
+      "cancelable": true
+    },
+    {
+      "name": "ionNavWillChange",
+      "detail": "void",
+      "description": "Event fired when the nav will change components",
+      "bubbles": false,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "canGoBack",
+      "signature": "canGoBack(view?: ViewController) => Promise<boolean>",
+      "description": "Returns `true` if the current view can go back.",
+      "parameters": [
+        {
+          "name": "view",
+          "type": "ViewController | undefined",
+          "description": "The view to check."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "getActive",
+      "signature": "getActive() => Promise<ViewController | undefined>",
+      "description": "Get the active view.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<ViewController | undefined>",
+        "description": ""
+      }
+    },
+    {
+      "name": "getByIndex",
+      "signature": "getByIndex(index: number) => Promise<ViewController | undefined>",
+      "description": "Get the view at the specified index.",
+      "parameters": [
+        {
+          "name": "index",
+          "type": "number",
+          "description": "The index of the view."
+        }
+      ],
+      "returns": {
+        "type": "Promise<ViewController | undefined>",
+        "description": ""
+      }
+    },
+    {
+      "name": "getLength",
+      "signature": "getLength() => Promise<number>",
+      "description": "Returns the number of views in the stack.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<number>",
+        "description": ""
+      }
+    },
+    {
+      "name": "getPrevious",
+      "signature": "getPrevious(view?: ViewController) => Promise<ViewController | undefined>",
+      "description": "Get the previous view.",
+      "parameters": [
+        {
+          "name": "view",
+          "type": "ViewController | undefined",
+          "description": "The view to get."
+        }
+      ],
+      "returns": {
+        "type": "Promise<ViewController | undefined>",
+        "description": ""
+      }
+    },
+    {
+      "name": "insert",
+      "signature": "insert<T extends NavComponent>(insertIndex: number, component: T, componentProps?: ComponentProps<T> | null, opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Inserts a component into the navigation stack at the specified index.\nThis is useful to add a component at any point in the navigation stack.",
+      "parameters": [
+        {
+          "name": "insertIndex",
+          "type": "number",
+          "description": "The index to insert the component at in the stack."
+        },
+        {
+          "name": "component",
+          "type": "T",
+          "description": "The component to insert into the navigation stack."
+        },
+        {
+          "name": "componentProps",
+          "type": "ComponentProps<T> | null | undefined",
+          "description": "Any properties of the component."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "insertPages",
+      "signature": "insertPages(insertIndex: number, insertComponents: NavComponent[] | NavComponentWithProps[], opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Inserts an array of components into the navigation stack at the specified index.\nThe last component in the array will become instantiated as a view, and animate\nin to become the active view.",
+      "parameters": [
+        {
+          "name": "insertIndex",
+          "type": "number",
+          "description": "The index to insert the components at in the stack."
+        },
+        {
+          "name": "insertComponents",
+          "type": "NavComponentWithProps<any>[] | NavComponent[]",
+          "description": "The components to insert into the navigation stack."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "pop",
+      "signature": "pop(opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Pop a component off of the navigation stack. Navigates back from the current\ncomponent.",
+      "parameters": [
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "popTo",
+      "signature": "popTo(indexOrViewCtrl: number | ViewController, opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Pop to a specific index in the navigation stack.",
+      "parameters": [
+        {
+          "name": "indexOrViewCtrl",
+          "type": "number | ViewController",
+          "description": "The index or view controller to pop to."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "popToRoot",
+      "signature": "popToRoot(opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Navigate back to the root of the stack, no matter how far back that is.",
+      "parameters": [
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "push",
+      "signature": "push<T extends NavComponent>(component: T, componentProps?: ComponentProps<T> | null, opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Push a new component onto the current navigation stack. Pass any additional\ninformation along as an object. This additional information is accessible\nthrough NavParams.",
+      "parameters": [
+        {
+          "name": "component",
+          "type": "T",
+          "description": "The component to push onto the navigation stack."
+        },
+        {
+          "name": "componentProps",
+          "type": "ComponentProps<T> | null | undefined",
+          "description": "Any properties of the component."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "removeIndex",
+      "signature": "removeIndex(startIndex: number, removeCount?: number, opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Removes a component from the navigation stack at the specified index.",
+      "parameters": [
+        {
+          "name": "startIndex",
+          "type": "number",
+          "description": "The number to begin removal at."
+        },
+        {
+          "name": "removeCount",
+          "type": "number",
+          "description": "The number of components to remove."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "setPages",
+      "signature": "setPages(views: NavComponent[] | NavComponentWithProps[], opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Set the views of the current navigation stack and navigate to the last view.\nBy default animations are disabled, but they can be enabled by passing options\nto the navigation controller. Navigation parameters can also be passed to the\nindividual pages in the array.",
+      "parameters": [
+        {
+          "name": "views",
+          "type": "NavComponentWithProps<any>[] | NavComponent[]",
+          "description": "The list of views to set as the navigation stack."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "setRoot",
+      "signature": "setRoot<T extends NavComponent>(component: T, componentProps?: ComponentProps<T> | null, opts?: NavOptions | null, done?: TransitionDoneFn) => Promise<boolean>",
+      "description": "Set the root for the current navigation stack to a component.",
+      "parameters": [
+        {
+          "name": "component",
+          "type": "T",
+          "description": "The component to set as the root of the navigation stack."
+        },
+        {
+          "name": "componentProps",
+          "type": "ComponentProps<T> | null | undefined",
+          "description": "Any properties of the component."
+        },
+        {
+          "name": "opts",
+          "type": "NavOptions | null | undefined",
+          "description": "The navigation options."
+        },
+        {
+          "name": "done",
+          "type": "TransitionDoneFn | undefined",
+          "description": "The transition complete function."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

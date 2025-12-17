@@ -1,0 +1,385 @@
+{
+  "tag": "ion-item",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "button",
+      "type": "boolean",
+      "description": "If `true`, a button tag will be rendered and the item will be tappable.",
+      "default": "false",
+      "required": false,
+      "attribute": "button"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "detail",
+      "type": "boolean | undefined",
+      "description": "If `true`, a detail arrow will appear on the item. Defaults to `false` unless the `mode`\nis `ios` and an `href` or `button` property is present.",
+      "required": false,
+      "attribute": "detail"
+    },
+    {
+      "name": "detailIcon",
+      "type": "string",
+      "description": "The icon to use when `detail` is set to `true`.",
+      "default": "chevronForward",
+      "required": false,
+      "attribute": "detail-icon"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the item.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "download",
+      "type": "string | undefined",
+      "description": "This attribute instructs browsers to download a URL instead of navigating to\nit, so the user will be prompted to save it as a local file. If the attribute\nhas a value, it is used as the pre-filled file name in the Save prompt\n(the user can still change the file name if they want).",
+      "required": false,
+      "attribute": "download"
+    },
+    {
+      "name": "href",
+      "type": "string | undefined",
+      "description": "Contains a URL or a URL fragment that the hyperlink points to.\nIf this property is set, an anchor tag will be rendered.",
+      "required": false,
+      "attribute": "href"
+    },
+    {
+      "name": "lines",
+      "type": "\"full\" | \"inset\" | \"none\" | undefined",
+      "description": "How the bottom border should be displayed on the item.",
+      "required": false,
+      "attribute": "lines"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "rel",
+      "type": "string | undefined",
+      "description": "Specifies the relationship of the target object to the link object.\nThe value is a space-separated list of [link types](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types).",
+      "required": false,
+      "attribute": "rel"
+    },
+    {
+      "name": "routerAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "When using a router, it specifies the transition animation when navigating to\nanother page using `href`.",
+      "required": false
+    },
+    {
+      "name": "routerDirection",
+      "type": "\"back\" | \"forward\" | \"root\"",
+      "description": "When using a router, it specifies the transition direction when navigating to\nanother page using `href`.",
+      "default": "'forward'",
+      "required": false,
+      "attribute": "router-direction"
+    },
+    {
+      "name": "target",
+      "type": "string | undefined",
+      "description": "Specifies where to display the linked URL.\nOnly applies when an `href` is provided.\nSpecial keywords: `\"_blank\"`, `\"_self\"`, `\"_parent\"`, `\"_top\"`.",
+      "required": false,
+      "attribute": "target"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button. Only used when an `onclick` or `button` property is present.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "Content is placed between the named slots if provided without a slot."
+    },
+    {
+      "name": "end",
+      "description": "Content is placed to the right of the item text in LTR, and to the left in RTL."
+    },
+    {
+      "name": "start",
+      "description": "Content is placed to the left of the item text in LTR, and to the right in RTL."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "detail-icon",
+      "description": "The chevron icon for the item. Only applies when `detail=\"true\"`."
+    },
+    {
+      "name": "native",
+      "description": "The native HTML button, anchor or div element that wraps all child elements."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the item"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the item"
+    },
+    {
+      "name": "--background-activated",
+      "description": "Background of the item when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--background-activated",
+      "description": "Background of the item when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--background-activated-opacity",
+      "description": "Opacity of the item background when pressed"
+    },
+    {
+      "name": "--background-activated-opacity",
+      "description": "Opacity of the item background when pressed"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the item when focused with the tab key"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the item when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the item background when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the item background when focused with the tab key"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the item on hover"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the item on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background of the item on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the background of the item on hover"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the item border"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the item border"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Radius of the item border"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Radius of the item border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the item border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the item border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the item border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the item border"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the item"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the item"
+    },
+    {
+      "name": "--color-activated",
+      "description": "Color of the item when pressed"
+    },
+    {
+      "name": "--color-activated",
+      "description": "Color of the item when pressed"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the item when focused with the tab key"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the item when focused with the tab key"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the item on hover"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the item on hover"
+    },
+    {
+      "name": "--detail-icon-color",
+      "description": "Color of the item detail icon"
+    },
+    {
+      "name": "--detail-icon-color",
+      "description": "Color of the item detail icon"
+    },
+    {
+      "name": "--detail-icon-font-size",
+      "description": "Font size of the item detail icon"
+    },
+    {
+      "name": "--detail-icon-font-size",
+      "description": "Font size of the item detail icon"
+    },
+    {
+      "name": "--detail-icon-opacity",
+      "description": "Opacity of the item detail icon"
+    },
+    {
+      "name": "--detail-icon-opacity",
+      "description": "Opacity of the item detail icon"
+    },
+    {
+      "name": "--inner-border-width",
+      "description": "Width of the item inner border"
+    },
+    {
+      "name": "--inner-border-width",
+      "description": "Width of the item inner border"
+    },
+    {
+      "name": "--inner-box-shadow",
+      "description": "Box shadow of the item inner"
+    },
+    {
+      "name": "--inner-box-shadow",
+      "description": "Box shadow of the item inner"
+    },
+    {
+      "name": "--inner-padding-bottom",
+      "description": "Bottom padding of the item inner"
+    },
+    {
+      "name": "--inner-padding-bottom",
+      "description": "Bottom padding of the item inner"
+    },
+    {
+      "name": "--inner-padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item inner"
+    },
+    {
+      "name": "--inner-padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item inner"
+    },
+    {
+      "name": "--inner-padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item inner"
+    },
+    {
+      "name": "--inner-padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item inner"
+    },
+    {
+      "name": "--inner-padding-top",
+      "description": "Top padding of the item inner"
+    },
+    {
+      "name": "--inner-padding-top",
+      "description": "Top padding of the item inner"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the item"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the item"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the item"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the item"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the item"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the item"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the item ripple effect"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the item ripple effect"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the item"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the item"
+    }
+  ]
+}

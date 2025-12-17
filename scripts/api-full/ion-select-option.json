@@ -1,0 +1,27 @@
+{
+  "tag": "ion-select-option",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the select option. This property does not apply when `interface=\"action-sheet\"` as `ion-action-sheet` does not allow for disabled buttons.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "value",
+      "type": "any",
+      "description": "The text value of the option.",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

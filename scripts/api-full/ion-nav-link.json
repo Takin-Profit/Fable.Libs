@@ -1,0 +1,39 @@
+{
+  "tag": "ion-nav-link",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "component",
+      "type": "Function | HTMLElement | ViewController | null | string | undefined",
+      "description": "Component to navigate to. Only used if the `routerDirection` is `\"forward\"` or `\"root\"`.",
+      "required": false,
+      "attribute": "component"
+    },
+    {
+      "name": "componentProps",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Data you want to pass to the component as props. Only used if the `\"routerDirection\"` is `\"forward\"` or `\"root\"`.",
+      "required": false
+    },
+    {
+      "name": "routerAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "The transition animation when navigating to another page.",
+      "required": false
+    },
+    {
+      "name": "routerDirection",
+      "type": "\"back\" | \"forward\" | \"root\"",
+      "description": "The transition direction when navigating to another page.",
+      "default": "'forward'",
+      "required": false,
+      "attribute": "router-direction"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

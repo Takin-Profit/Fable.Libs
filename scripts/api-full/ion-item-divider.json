@@ -1,0 +1,128 @@
+{
+  "tag": "ion-item-divider",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "sticky",
+      "type": "boolean",
+      "description": "When it's set to `true`, the item-divider will stay visible when it reaches the top\nof the viewport until the next `ion-item-divider` replaces it.\n\nThis feature relies in `position:sticky`:\nhttps://caniuse.com/#feat=css-sticky",
+      "default": "false",
+      "required": false,
+      "attribute": "sticky"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "Content is placed between the named slots if provided without a slot."
+    },
+    {
+      "name": "end",
+      "description": "Content is placed to the right of the divider text in LTR, and to the left in RTL."
+    },
+    {
+      "name": "start",
+      "description": "Content is placed to the left of the divider text in LTR, and to the right in RTL."
+    }
+  ],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the item divider"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the item divider"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the item divider"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the item divider"
+    },
+    {
+      "name": "--inner-padding-bottom",
+      "description": "Bottom inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-bottom",
+      "description": "Bottom inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-end",
+      "description": "End inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-end",
+      "description": "End inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-start",
+      "description": "Start inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-start",
+      "description": "Start inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-top",
+      "description": "Top inner padding of the item divider"
+    },
+    {
+      "name": "--inner-padding-top",
+      "description": "Top inner padding of the item divider"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the item divider"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the item divider"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item divider"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the item divider"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item divider"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the item divider"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the item divider"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the item divider"
+    }
+  ]
+}

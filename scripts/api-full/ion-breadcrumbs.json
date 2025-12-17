@@ -1,0 +1,57 @@
+{
+  "tag": "ion-breadcrumbs",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "itemsAfterCollapse",
+      "type": "number",
+      "description": "The number of breadcrumbs to show after the collapsed indicator.\nIf `itemsBeforeCollapse` + `itemsAfterCollapse` is greater than `maxItems`,\nthe breadcrumbs will not be collapsed.",
+      "default": "1",
+      "required": false,
+      "attribute": "items-after-collapse"
+    },
+    {
+      "name": "itemsBeforeCollapse",
+      "type": "number",
+      "description": "The number of breadcrumbs to show before the collapsed indicator.\nIf `itemsBeforeCollapse` + `itemsAfterCollapse` is greater than `maxItems`,\nthe breadcrumbs will not be collapsed.",
+      "default": "1",
+      "required": false,
+      "attribute": "items-before-collapse"
+    },
+    {
+      "name": "maxItems",
+      "type": "number | undefined",
+      "description": "The maximum number of breadcrumbs to show before collapsing.",
+      "required": false,
+      "attribute": "max-items"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionCollapsedClick",
+      "detail": "BreadcrumbCollapsedClickEventDetail",
+      "description": "Emitted when the collapsed indicator is clicked on.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

@@ -1,0 +1,209 @@
+{
+  "tag": "ion-col",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "offset",
+      "type": "string | undefined",
+      "description": "The amount to offset the column, in terms of how many columns it should shift to the end\nof the total available.",
+      "required": false,
+      "attribute": "offset"
+    },
+    {
+      "name": "offsetLg",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for lg screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "offset-lg"
+    },
+    {
+      "name": "offsetMd",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for md screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "offset-md"
+    },
+    {
+      "name": "offsetSm",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for sm screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "offset-sm"
+    },
+    {
+      "name": "offsetXl",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for xl screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "offset-xl"
+    },
+    {
+      "name": "offsetXs",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for xs screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "offset-xs"
+    },
+    {
+      "name": "pull",
+      "type": "string | undefined",
+      "description": "The amount to pull the column, in terms of how many columns it should shift to the start of\nthe total available.",
+      "required": false,
+      "attribute": "pull"
+    },
+    {
+      "name": "pullLg",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for lg screens, in terms of how many columns it should shift\nto the start of the total available.",
+      "required": false,
+      "attribute": "pull-lg"
+    },
+    {
+      "name": "pullMd",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for md screens, in terms of how many columns it should shift\nto the start of the total available.",
+      "required": false,
+      "attribute": "pull-md"
+    },
+    {
+      "name": "pullSm",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for sm screens, in terms of how many columns it should shift\nto the start of the total available.",
+      "required": false,
+      "attribute": "pull-sm"
+    },
+    {
+      "name": "pullXl",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for xl screens, in terms of how many columns it should shift\nto the start of the total available.",
+      "required": false,
+      "attribute": "pull-xl"
+    },
+    {
+      "name": "pullXs",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for xs screens, in terms of how many columns it should shift\nto the start of the total available.",
+      "required": false,
+      "attribute": "pull-xs"
+    },
+    {
+      "name": "push",
+      "type": "string | undefined",
+      "description": "The amount to push the column, in terms of how many columns it should shift to the end\nof the total available.",
+      "required": false,
+      "attribute": "push"
+    },
+    {
+      "name": "pushLg",
+      "type": "string | undefined",
+      "description": "The amount to push the column for lg screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "push-lg"
+    },
+    {
+      "name": "pushMd",
+      "type": "string | undefined",
+      "description": "The amount to push the column for md screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "push-md"
+    },
+    {
+      "name": "pushSm",
+      "type": "string | undefined",
+      "description": "The amount to push the column for sm screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "push-sm"
+    },
+    {
+      "name": "pushXl",
+      "type": "string | undefined",
+      "description": "The amount to push the column for xl screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "push-xl"
+    },
+    {
+      "name": "pushXs",
+      "type": "string | undefined",
+      "description": "The amount to push the column for xs screens, in terms of how many columns it should shift\nto the end of the total available.",
+      "required": false,
+      "attribute": "push-xs"
+    },
+    {
+      "name": "size",
+      "type": "string | undefined",
+      "description": "The size of the column, in terms of how many columns it should take up out of the total\navailable. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size"
+    },
+    {
+      "name": "sizeLg",
+      "type": "string | undefined",
+      "description": "The size of the column for lg screens, in terms of how many columns it should take up out\nof the total available. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size-lg"
+    },
+    {
+      "name": "sizeMd",
+      "type": "string | undefined",
+      "description": "The size of the column for md screens, in terms of how many columns it should take up out\nof the total available. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size-md"
+    },
+    {
+      "name": "sizeSm",
+      "type": "string | undefined",
+      "description": "The size of the column for sm screens, in terms of how many columns it should take up out\nof the total available. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size-sm"
+    },
+    {
+      "name": "sizeXl",
+      "type": "string | undefined",
+      "description": "The size of the column for xl screens, in terms of how many columns it should take up out\nof the total available. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size-xl"
+    },
+    {
+      "name": "sizeXs",
+      "type": "string | undefined",
+      "description": "The size of the column for xs screens, in terms of how many columns it should take up out\nof the total available. If `\"auto\"` is passed, the column will be the size of its content.",
+      "required": false,
+      "attribute": "size-xs"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--ion-grid-column-padding",
+      "description": "Padding for the Column"
+    },
+    {
+      "name": "--ion-grid-column-padding-lg",
+      "description": "Padding for the Column on lg screens and up"
+    },
+    {
+      "name": "--ion-grid-column-padding-md",
+      "description": "Padding for the Column on md screens and up"
+    },
+    {
+      "name": "--ion-grid-column-padding-sm",
+      "description": "Padding for the Column on sm screens and up"
+    },
+    {
+      "name": "--ion-grid-column-padding-xl",
+      "description": "Padding for the Column on xl screens and up"
+    },
+    {
+      "name": "--ion-grid-column-padding-xs",
+      "description": "Padding for the Column on xs screens and up"
+    },
+    {
+      "name": "--ion-grid-columns",
+      "description": "The number of total Columns in the Grid"
+    }
+  ]
+}

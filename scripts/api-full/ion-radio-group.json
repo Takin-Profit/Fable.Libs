@@ -1,0 +1,64 @@
+{
+  "tag": "ion-radio-group",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "allowEmptySelection",
+      "type": "boolean",
+      "description": "If `true`, the radios can be deselected.",
+      "default": "false",
+      "required": false,
+      "attribute": "allow-empty-selection"
+    },
+    {
+      "name": "compareWith",
+      "type": "((currentValue: any, compareValue: any) => boolean) | null | string | undefined",
+      "description": "This property allows developers to specify a custom function or property\nname for comparing objects when determining the selected option in the\nion-radio-group. When not specified, the default behavior will use strict\nequality (===) for comparison.",
+      "required": false,
+      "attribute": "compare-with"
+    },
+    {
+      "name": "errorText",
+      "type": "string | undefined",
+      "description": "The error text to display at the top of the radio group.",
+      "required": false,
+      "attribute": "error-text"
+    },
+    {
+      "name": "helperText",
+      "type": "string | undefined",
+      "description": "The helper text to display at the top of the radio group.",
+      "required": false,
+      "attribute": "helper-text"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "value",
+      "type": "any",
+      "description": "the value of the radio group.",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionChange",
+      "detail": "RadioGroupChangeEventDetail<any>",
+      "description": "Emitted when the value has changed.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

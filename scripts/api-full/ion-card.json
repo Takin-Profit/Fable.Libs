@@ -1,0 +1,114 @@
+{
+  "tag": "ion-card",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "button",
+      "type": "boolean",
+      "description": "If `true`, a button tag will be rendered and the card will be tappable.",
+      "default": "false",
+      "required": false,
+      "attribute": "button"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the card.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "download",
+      "type": "string | undefined",
+      "description": "This attribute instructs browsers to download a URL instead of navigating to\nit, so the user will be prompted to save it as a local file. If the attribute\nhas a value, it is used as the pre-filled file name in the Save prompt\n(the user can still change the file name if they want).",
+      "required": false,
+      "attribute": "download"
+    },
+    {
+      "name": "href",
+      "type": "string | undefined",
+      "description": "Contains a URL or a URL fragment that the hyperlink points to.\nIf this property is set, an anchor tag will be rendered.",
+      "required": false,
+      "attribute": "href"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "rel",
+      "type": "string | undefined",
+      "description": "Specifies the relationship of the target object to the link object.\nThe value is a space-separated list of [link types](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types).",
+      "required": false,
+      "attribute": "rel"
+    },
+    {
+      "name": "routerAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "When using a router, it specifies the transition animation when navigating to\nanother page using `href`.",
+      "required": false
+    },
+    {
+      "name": "routerDirection",
+      "type": "\"back\" | \"forward\" | \"root\"",
+      "description": "When using a router, it specifies the transition direction when navigating to\nanother page using `href`.",
+      "default": "'forward'",
+      "required": false,
+      "attribute": "router-direction"
+    },
+    {
+      "name": "target",
+      "type": "string | undefined",
+      "description": "Specifies where to display the linked URL.\nOnly applies when an `href` is provided.\nSpecial keywords: `\"_blank\"`, `\"_self\"`, `\"_parent\"`, `\"_top\"`.",
+      "required": false,
+      "attribute": "target"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button. Only used when an `onclick` or `button` property is present.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "native",
+      "description": "The native HTML button, anchor, or div element that wraps all child elements."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the card"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the card"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the card"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the card"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "tag": "ion-item-options",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "side",
+      "type": "\"end\" | \"start\"",
+      "description": "The side the option button should be on. Possible values: `\"start\"` and `\"end\"`. If you have multiple `ion-item-options`, a side must be provided for each.",
+      "default": "'end'",
+      "required": false,
+      "attribute": "side"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionSwipe",
+      "detail": "any",
+      "description": "Emitted when the item has been fully swiped.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

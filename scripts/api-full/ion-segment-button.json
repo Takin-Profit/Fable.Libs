@@ -1,0 +1,296 @@
+{
+  "tag": "ion-segment-button",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "contentId",
+      "type": "string | undefined",
+      "description": "The `id` of the segment content.",
+      "required": false,
+      "attribute": "content-id"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the segment button.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "layout",
+      "type": "\"icon-bottom\" | \"icon-end\" | \"icon-hide\" | \"icon-start\" | \"icon-top\" | \"label-hide\" | undefined",
+      "description": "Set the layout of the text and icon in the segment.",
+      "default": "'icon-top'",
+      "required": false,
+      "attribute": "layout"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    },
+    {
+      "name": "value",
+      "type": "number | string",
+      "description": "The value of the segment button.",
+      "default": "'ion-sb-' + ids++",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "indicator",
+      "description": "The indicator displayed on the checked segment button."
+    },
+    {
+      "name": "indicator-background",
+      "description": "The background element for the indicator displayed on the checked segment button."
+    },
+    {
+      "name": "native",
+      "description": "The native HTML button element that wraps all child elements."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the segment button"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the segment button"
+    },
+    {
+      "name": "--background-checked",
+      "description": "Background of the checked segment button"
+    },
+    {
+      "name": "--background-checked",
+      "description": "Background of the checked segment button"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the segment button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the segment button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the segment button background when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the segment button background when focused with the tab key"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the segment button on hover"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the segment button on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the segment button background on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the segment button background on hover"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the segment button border"
+    },
+    {
+      "name": "--border-color",
+      "description": "Color of the segment button border"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Radius of the segment button border"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Radius of the segment button border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the segment button border"
+    },
+    {
+      "name": "--border-style",
+      "description": "Style of the segment button border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the segment button border"
+    },
+    {
+      "name": "--border-width",
+      "description": "Width of the segment button border"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the segment button"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the segment button"
+    },
+    {
+      "name": "--color-checked",
+      "description": "Color of the checked segment button"
+    },
+    {
+      "name": "--color-checked",
+      "description": "Color of the checked segment button"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the segment button when focused with the tab key"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Color of the segment button when focused with the tab key"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the segment button on hover"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Color of the segment button on hover"
+    },
+    {
+      "name": "--indicator-box-shadow",
+      "description": "Box shadow on the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-box-shadow",
+      "description": "Box shadow on the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-color",
+      "description": "Color of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-color",
+      "description": "Color of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-height",
+      "description": "Height of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-height",
+      "description": "Height of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-transform",
+      "description": "Transform of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-transform",
+      "description": "Transform of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-transition",
+      "description": "Transition of the indicator for the checked segment button"
+    },
+    {
+      "name": "--indicator-transition",
+      "description": "Transition of the indicator for the checked segment button"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the segment button"
+    },
+    {
+      "name": "--margin-bottom",
+      "description": "Bottom margin of the segment button"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--margin-end",
+      "description": "Right margin if direction is left-to-right, and left margin if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--margin-start",
+      "description": "Left margin if direction is left-to-right, and right margin if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the segment button"
+    },
+    {
+      "name": "--margin-top",
+      "description": "Top margin of the segment button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the segment button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the segment button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the segment button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the segment button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the segment button"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the segment button"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the segment button"
+    }
+  ]
+}

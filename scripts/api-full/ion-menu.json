@@ -1,0 +1,260 @@
+{
+  "tag": "ion-menu",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "contentId",
+      "type": "string | undefined",
+      "description": "The `id` of the main content. When using\na router this is typically `ion-router-outlet`.\nWhen not using a router, this is typically\nyour main view's `ion-content`. This is not the\nid of the `ion-content` inside of your `ion-menu`.",
+      "required": false,
+      "attribute": "content-id"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the menu is disabled.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "maxEdgeStart",
+      "type": "number",
+      "description": "The edge threshold for dragging the menu open.\nIf a drag/swipe happens over this value, the menu is not triggered.",
+      "default": "50",
+      "required": false,
+      "attribute": "max-edge-start"
+    },
+    {
+      "name": "menuId",
+      "type": "string | undefined",
+      "description": "An id for the menu.",
+      "required": false,
+      "attribute": "menu-id"
+    },
+    {
+      "name": "side",
+      "type": "\"end\" | \"start\"",
+      "description": "Which side of the view the menu should be placed.",
+      "default": "'start'",
+      "required": false,
+      "attribute": "side"
+    },
+    {
+      "name": "swipeGesture",
+      "type": "boolean",
+      "description": "If `true`, swiping the menu is enabled.",
+      "default": "true",
+      "required": false,
+      "attribute": "swipe-gesture"
+    },
+    {
+      "name": "type",
+      "type": "\"overlay\" | \"push\" | \"reveal\" | undefined",
+      "description": "The display type of the menu.\nAvailable options: `\"overlay\"`, `\"reveal\"`, `\"push\"`.",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionDidClose",
+      "detail": "MenuCloseEventDetail",
+      "description": "Emitted when the menu is closed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionDidOpen",
+      "detail": "void",
+      "description": "Emitted when the menu is open.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionWillClose",
+      "detail": "MenuCloseEventDetail",
+      "description": "Emitted when the menu is about to be closed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionWillOpen",
+      "detail": "void",
+      "description": "Emitted when the menu is about to be opened.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "close",
+      "signature": "close(animated?: boolean, role?: string) => Promise<boolean>",
+      "description": "Closes the menu. If the menu is already closed or it can't be closed,\nit returns `false`.",
+      "parameters": [
+        {
+          "name": "animated",
+          "type": "boolean",
+          "description": "If `true`, the menu will animate when closing. If `false`,\nthe menu will close instantly without animation. Defaults to `true`."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is closing the menu.\nThis can be useful in a button handler for determining which button was\nclicked to close the menu. Some examples include:\n`\"cancel\"`, `\"destructive\"`, `\"selected\"`, and `\"backdrop\"`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "isActive",
+      "signature": "isActive() => Promise<boolean>",
+      "description": "Returns `true` if the menu is active.\n\nA menu is active when it can be opened or closed, meaning it's enabled\nand it's not part of a `ion-split-pane`.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "isOpen",
+      "signature": "isOpen() => Promise<boolean>",
+      "description": "Returns `true` is the menu is open.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "open",
+      "signature": "open(animated?: boolean) => Promise<boolean>",
+      "description": "Opens the menu. If the menu is already open or it can't be opened,\nit returns `false`.",
+      "parameters": [
+        {
+          "name": "animated",
+          "type": "boolean",
+          "description": "If `true`, the menu will animate when opening.\nIf `false`, the menu will open instantly without animation.\nDefaults to `true`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "setOpen",
+      "signature": "setOpen(shouldOpen: boolean, animated?: boolean, role?: string) => Promise<boolean>",
+      "description": "Opens or closes the menu.\nIf the operation can't be completed successfully, it returns `false`.",
+      "parameters": [
+        {
+          "name": "shouldOpen",
+          "type": "boolean",
+          "description": "If `true`, the menu will open. If `false`, the menu\nwill close."
+        },
+        {
+          "name": "animated",
+          "type": "boolean",
+          "description": "If `true`, the menu will animate when opening/closing.\nIf `false`, the menu will open/close instantly without animation."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is closing the menu."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "toggle",
+      "signature": "toggle(animated?: boolean) => Promise<boolean>",
+      "description": "Toggles the menu. If the menu is already open, it will try to close,\notherwise it will try to open it.\nIf the operation can't be completed successfully, it returns `false`.",
+      "parameters": [
+        {
+          "name": "animated",
+          "type": "boolean",
+          "description": "If `true`, the menu will animate when opening/closing.\nIf `false`, the menu will open/close instantly without animation.\nDefaults to `true`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "backdrop",
+      "description": "The backdrop that appears over the main content when the menu is open."
+    },
+    {
+      "name": "container",
+      "description": "The container for the menu content."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the menu"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the menu"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the menu"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the menu"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the menu"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the menu"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the menu"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the menu"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the menu"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the menu"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the menu"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the menu"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the menu"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the menu"
+    }
+  ]
+}

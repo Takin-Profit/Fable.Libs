@@ -1,0 +1,251 @@
+{
+  "tag": "ion-checkbox",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "alignment",
+      "type": "\"center\" | \"start\" | undefined",
+      "description": "How to control the alignment of the checkbox and label on the cross axis.\n`\"start\"`: The label and control will appear on the left of the cross axis in LTR, and on the right side in RTL.\n`\"center\"`: The label and control will appear at the center of the cross axis in both LTR and RTL.\nSetting this property will change the checkbox `display` to `block`.",
+      "required": false,
+      "attribute": "alignment"
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "description": "If `true`, the checkbox is selected.",
+      "default": "false",
+      "required": false,
+      "attribute": "checked"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the checkbox.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "errorText",
+      "type": "string | undefined",
+      "description": "Text that is placed under the checkbox label and displayed when an error is detected.",
+      "required": false,
+      "attribute": "error-text"
+    },
+    {
+      "name": "helperText",
+      "type": "string | undefined",
+      "description": "Text that is placed under the checkbox label and displayed when no error is detected.",
+      "required": false,
+      "attribute": "helper-text"
+    },
+    {
+      "name": "indeterminate",
+      "type": "boolean",
+      "description": "If `true`, the checkbox will visually appear as indeterminate.",
+      "default": "false",
+      "required": false,
+      "attribute": "indeterminate"
+    },
+    {
+      "name": "justify",
+      "type": "\"end\" | \"space-between\" | \"start\" | undefined",
+      "description": "How to pack the label and checkbox within a line.\n`\"start\"`: The label and checkbox will appear on the left in LTR and\non the right in RTL.\n`\"end\"`: The label and checkbox will appear on the right in LTR and\non the left in RTL.\n`\"space-between\"`: The label and checkbox will appear on opposite\nends of the line with space between the two elements.\nSetting this property will change the checkbox `display` to `block`.",
+      "required": false,
+      "attribute": "justify"
+    },
+    {
+      "name": "labelPlacement",
+      "type": "\"end\" | \"fixed\" | \"stacked\" | \"start\"",
+      "description": "Where to place the label relative to the checkbox.\n`\"start\"`: The label will appear to the left of the checkbox in LTR and to the right in RTL.\n`\"end\"`: The label will appear to the right of the checkbox in LTR and to the left in RTL.\n`\"fixed\"`: The label has the same behavior as `\"start\"` except it also has a fixed width. Long text will be truncated with ellipses (\"...\").\n`\"stacked\"`: The label will appear above the checkbox regardless of the direction. The alignment of the label can be controlled with the `alignment` property.",
+      "default": "'start'",
+      "required": false,
+      "attribute": "label-placement"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "required",
+      "type": "boolean",
+      "description": "If true, screen readers will announce it as a required field. This property\nworks only for accessibility purposes, it will not prevent the form from\nsubmitting if the value is invalid.",
+      "default": "false",
+      "required": false,
+      "attribute": "required"
+    },
+    {
+      "name": "value",
+      "type": "any",
+      "description": "The value of the checkbox does not mean if it's checked or not, use the `checked`\nproperty for that.\n\nThe value of a checkbox is analogous to the value of an `<input type=\"checkbox\">`,\nit's only used when the checkbox participates in a native `<form>`.",
+      "default": "'on'",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the checkbox loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "CheckboxChangeEventDetail<any>",
+      "description": "Emitted when the checked property has changed as a result of a user action such as a click.\n\nThis event will not emit when programmatically setting the `checked` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the checkbox has focus.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "The label text to associate with the checkbox. Use the \"labelPlacement\" property to control where the label is placed relative to the checkbox."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "container",
+      "description": "The container for the checkbox mark."
+    },
+    {
+      "name": "error-text",
+      "description": "Supporting text displayed beneath the checkbox label when the checkbox is invalid and touched."
+    },
+    {
+      "name": "helper-text",
+      "description": "Supporting text displayed beneath the checkbox label when the checkbox is valid."
+    },
+    {
+      "name": "label",
+      "description": "The label text describing the checkbox."
+    },
+    {
+      "name": "mark",
+      "description": "The checkmark used to indicate the checked state."
+    },
+    {
+      "name": "supporting-text",
+      "description": "Supporting text displayed beneath the checkbox label."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--border-color",
+      "description": "Border color of the checkbox icon"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the checkbox icon"
+    },
+    {
+      "name": "--border-color-checked",
+      "description": "Border color of the checkbox icon when checked"
+    },
+    {
+      "name": "--border-color-checked",
+      "description": "Border color of the checkbox icon when checked"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the checkbox icon"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the checkbox icon"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the checkbox icon"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the checkbox icon"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the checkbox icon"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the checkbox icon"
+    },
+    {
+      "name": "--checkbox-background",
+      "description": "Background of the checkbox icon"
+    },
+    {
+      "name": "--checkbox-background",
+      "description": "Background of the checkbox icon"
+    },
+    {
+      "name": "--checkbox-background-checked",
+      "description": "Background of the checkbox icon when checked"
+    },
+    {
+      "name": "--checkbox-background-checked",
+      "description": "Background of the checkbox icon when checked"
+    },
+    {
+      "name": "--checkmark-color",
+      "description": "Color of the checkbox checkmark when checked"
+    },
+    {
+      "name": "--checkmark-color",
+      "description": "Color of the checkbox checkmark when checked"
+    },
+    {
+      "name": "--checkmark-width",
+      "description": "Stroke width of the checkbox checkmark"
+    },
+    {
+      "name": "--checkmark-width",
+      "description": "Stroke width of the checkbox checkmark"
+    },
+    {
+      "name": "--size",
+      "description": "Size of the checkbox icon"
+    },
+    {
+      "name": "--size",
+      "description": "Size of the checkbox icon"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the checkbox icon"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the checkbox icon"
+    }
+  ]
+}

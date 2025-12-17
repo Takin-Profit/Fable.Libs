@@ -1,0 +1,53 @@
+{
+  "tag": "ion-fab",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "activated",
+      "type": "boolean",
+      "description": "If `true`, both the `ion-fab-button` and all `ion-fab-list` inside `ion-fab` will become active.\nThat means `ion-fab-button` will become a `close` icon and `ion-fab-list` will become visible.",
+      "default": "false",
+      "required": false,
+      "attribute": "activated"
+    },
+    {
+      "name": "edge",
+      "type": "boolean",
+      "description": "If `true`, the fab will display on the edge of the header if\n`vertical` is `\"top\"`, and on the edge of the footer if\nit is `\"bottom\"`. Should be used with a `fixed` slot.",
+      "default": "false",
+      "required": false,
+      "attribute": "edge"
+    },
+    {
+      "name": "horizontal",
+      "type": "\"center\" | \"end\" | \"start\" | undefined",
+      "description": "Where to align the fab horizontally in the viewport.",
+      "required": false,
+      "attribute": "horizontal"
+    },
+    {
+      "name": "vertical",
+      "type": "\"bottom\" | \"center\" | \"top\" | undefined",
+      "description": "Where to align the fab vertically in the viewport.",
+      "required": false,
+      "attribute": "vertical"
+    }
+  ],
+  "events": [],
+  "methods": [
+    {
+      "name": "close",
+      "signature": "close() => Promise<void>",
+      "description": "Close an active FAB list container.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

@@ -1,0 +1,76 @@
+{
+  "tag": "ion-split-pane",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "contentId",
+      "type": "string | undefined",
+      "description": "The `id` of the main content. When using\na router this is typically `ion-router-outlet`.\nWhen not using a router, this is typically\nyour main view's `ion-content`. This is not the\nid of the `ion-content` inside of your `ion-menu`.",
+      "required": false,
+      "attribute": "content-id"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the split pane will be hidden.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "when",
+      "type": "boolean | string",
+      "description": "When the split-pane should be shown.\nCan be a CSS media query expression, or a shortcut expression.\nCan also be a boolean expression.",
+      "default": "QUERY['lg']",
+      "required": false,
+      "attribute": "when"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionSplitPaneVisible",
+      "detail": "{ visible: boolean; }",
+      "description": "Expression to be called when the split-pane visibility has changed",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--border",
+      "description": "Border between panes"
+    },
+    {
+      "name": "--border",
+      "description": "Border between panes"
+    },
+    {
+      "name": "--side-max-width",
+      "description": "Maximum width of the side pane. Does not apply when split pane is collapsed."
+    },
+    {
+      "name": "--side-max-width",
+      "description": "Maximum width of the side pane. Does not apply when split pane is collapsed."
+    },
+    {
+      "name": "--side-min-width",
+      "description": "Minimum width of the side pane. Does not apply when split pane is collapsed."
+    },
+    {
+      "name": "--side-min-width",
+      "description": "Minimum width of the side pane. Does not apply when split pane is collapsed."
+    },
+    {
+      "name": "--side-width",
+      "description": "Width of the side pane. Does not apply when split pane is collapsed."
+    },
+    {
+      "name": "--side-width",
+      "description": "Width of the side pane. Does not apply when split pane is collapsed."
+    }
+  ]
+}

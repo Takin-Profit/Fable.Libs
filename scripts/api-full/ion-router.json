@@ -1,0 +1,80 @@
+{
+  "tag": "ion-router",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "root",
+      "type": "string",
+      "description": "The root path to use when matching URLs. By default, this is set to \"/\", but you can specify\nan alternate prefix for all URL paths.",
+      "default": "'/'",
+      "required": false,
+      "attribute": "root"
+    },
+    {
+      "name": "useHash",
+      "type": "boolean",
+      "description": "The router can work in two \"modes\":\n- With hash: `/index.html#/path/to/page`\n- Without hash: `/path/to/page`\n\nUsing one or another might depend in the requirements of your app and/or where it's deployed.\n\nUsually \"hash-less\" navigation works better for SEO and it's more user friendly too, but it might\nrequires additional server-side configuration in order to properly work.\n\nOn the other side hash-navigation is much easier to deploy, it even works over the file protocol.\n\nBy default, this property is `true`, change to `false` to allow hash-less URLs.",
+      "default": "true",
+      "required": false,
+      "attribute": "use-hash"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionRouteDidChange",
+      "detail": "RouterEventDetail",
+      "description": "Emitted when the route had changed",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionRouteWillChange",
+      "detail": "RouterEventDetail",
+      "description": "Event emitted when the route is about to change",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "back",
+      "signature": "back() => Promise<void>",
+      "description": "Go back to previous page in the window.history.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    },
+    {
+      "name": "push",
+      "signature": "push(path: string, direction?: RouterDirection, animation?: AnimationBuilder) => Promise<boolean>",
+      "description": "Navigate to the specified path.",
+      "parameters": [
+        {
+          "name": "path",
+          "type": "string",
+          "description": "The path to navigate to."
+        },
+        {
+          "name": "direction",
+          "type": "\"root\" | \"back\" | \"forward\"",
+          "description": "The direction of the animation. Defaults to `\"forward\"`."
+        },
+        {
+          "name": "animation",
+          "type": "AnimationBuilder | undefined",
+          "description": "A custom animation to use for the transition."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

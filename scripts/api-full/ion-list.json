@@ -1,0 +1,45 @@
+{
+  "tag": "ion-list",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "inset",
+      "type": "boolean",
+      "description": "If `true`, the list will have margin around it and rounded corners.",
+      "default": "false",
+      "required": false,
+      "attribute": "inset"
+    },
+    {
+      "name": "lines",
+      "type": "\"full\" | \"inset\" | \"none\" | undefined",
+      "description": "How the bottom border should be displayed on all items.",
+      "required": false,
+      "attribute": "lines"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    }
+  ],
+  "events": [],
+  "methods": [
+    {
+      "name": "closeSlidingItems",
+      "signature": "closeSlidingItems() => Promise<boolean>",
+      "description": "If `ion-item-sliding` are used inside the list, this method closes\nany open sliding item.\n\nReturns `true` if an actual `ion-item-sliding` is closed.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

@@ -1,0 +1,332 @@
+{
+  "tag": "ion-fab-button",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "activated",
+      "type": "boolean",
+      "description": "If `true`, the fab button will be show a close icon.",
+      "default": "false",
+      "required": false,
+      "attribute": "activated"
+    },
+    {
+      "name": "closeIcon",
+      "type": "string",
+      "description": "The icon name to use for the close icon. This will appear when the fab button\nis pressed. Only applies if it is the main button inside of a fab containing a\nfab list.",
+      "default": "close",
+      "required": false,
+      "attribute": "close-icon"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the fab button.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "download",
+      "type": "string | undefined",
+      "description": "This attribute instructs browsers to download a URL instead of navigating to\nit, so the user will be prompted to save it as a local file. If the attribute\nhas a value, it is used as the pre-filled file name in the Save prompt\n(the user can still change the file name if they want).",
+      "required": false,
+      "attribute": "download"
+    },
+    {
+      "name": "href",
+      "type": "string | undefined",
+      "description": "Contains a URL or a URL fragment that the hyperlink points to.\nIf this property is set, an anchor tag will be rendered.",
+      "required": false,
+      "attribute": "href"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "rel",
+      "type": "string | undefined",
+      "description": "Specifies the relationship of the target object to the link object.\nThe value is a space-separated list of [link types](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types).",
+      "required": false,
+      "attribute": "rel"
+    },
+    {
+      "name": "routerAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "When using a router, it specifies the transition animation when navigating to\nanother page using `href`.",
+      "required": false
+    },
+    {
+      "name": "routerDirection",
+      "type": "\"back\" | \"forward\" | \"root\"",
+      "description": "When using a router, it specifies the transition direction when navigating to\nanother page using `href`.",
+      "default": "'forward'",
+      "required": false,
+      "attribute": "router-direction"
+    },
+    {
+      "name": "show",
+      "type": "boolean",
+      "description": "If `true`, the fab button will show when in a fab-list.",
+      "default": "false",
+      "required": false,
+      "attribute": "show"
+    },
+    {
+      "name": "size",
+      "type": "\"small\" | undefined",
+      "description": "The size of the button. Set this to `small` in order to have a mini fab button.",
+      "required": false,
+      "attribute": "size"
+    },
+    {
+      "name": "target",
+      "type": "string | undefined",
+      "description": "Specifies where to display the linked URL.\nOnly applies when an `href` is provided.\nSpecial keywords: `\"_blank\"`, `\"_self\"`, `\"_parent\"`, `\"_top\"`.",
+      "required": false,
+      "attribute": "target"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the fab button will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    },
+    {
+      "name": "type",
+      "type": "\"button\" | \"reset\" | \"submit\"",
+      "description": "The type of the button.",
+      "default": "'button'",
+      "required": false,
+      "attribute": "type"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the button loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the button has focus.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "close-icon",
+      "description": "The close icon that is displayed when a fab list opens (uses ion-icon)."
+    },
+    {
+      "name": "native",
+      "description": "The native HTML button or anchor element that wraps all child elements."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the button"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the button"
+    },
+    {
+      "name": "--background-activated",
+      "description": "Background of the button when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--background-activated",
+      "description": "Background of the button when pressed. Note: setting this will interfere with the Material Design ripple."
+    },
+    {
+      "name": "--background-activated-opacity",
+      "description": "Opacity of the button background when pressed"
+    },
+    {
+      "name": "--background-activated-opacity",
+      "description": "Opacity of the button background when pressed"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused",
+      "description": "Background of the button when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the button background when focused with the tab key"
+    },
+    {
+      "name": "--background-focused-opacity",
+      "description": "Opacity of the button background when focused with the tab key"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the button on hover"
+    },
+    {
+      "name": "--background-hover",
+      "description": "Background of the button on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the button background on hover"
+    },
+    {
+      "name": "--background-hover-opacity",
+      "description": "Opacity of the button background on hover"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the button"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the button"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the button"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the button"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the button"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the button"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the button"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the button"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the button"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the button"
+    },
+    {
+      "name": "--close-icon-font-size",
+      "description": "Font size of the close icon"
+    },
+    {
+      "name": "--close-icon-font-size",
+      "description": "Font size of the close icon"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the button"
+    },
+    {
+      "name": "--color",
+      "description": "Text color of the button"
+    },
+    {
+      "name": "--color-activated",
+      "description": "Text color of the button when pressed"
+    },
+    {
+      "name": "--color-activated",
+      "description": "Text color of the button when pressed"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Text color of the button when focused with the tab key"
+    },
+    {
+      "name": "--color-focused",
+      "description": "Text color of the button when focused with the tab key"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Text color of the button on hover"
+    },
+    {
+      "name": "--color-hover",
+      "description": "Text color of the button on hover"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-bottom",
+      "description": "Bottom padding of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-end",
+      "description": "Right padding if direction is left-to-right, and left padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-start",
+      "description": "Left padding if direction is left-to-right, and right padding if direction is right-to-left of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    },
+    {
+      "name": "--padding-top",
+      "description": "Top padding of the button"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the button ripple effect"
+    },
+    {
+      "name": "--ripple-color",
+      "description": "Color of the button ripple effect"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the button"
+    },
+    {
+      "name": "--transition",
+      "description": "Transition of the button"
+    }
+  ]
+}

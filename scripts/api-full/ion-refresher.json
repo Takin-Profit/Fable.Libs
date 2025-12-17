@@ -1,0 +1,120 @@
+{
+  "tag": "ion-refresher",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "closeDuration",
+      "type": "string",
+      "description": "Time it takes to close the refresher.\nDoes not apply when the refresher content uses a spinner,\nenabling the native refresher.",
+      "default": "'280ms'",
+      "required": false,
+      "attribute": "close-duration"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the refresher will be hidden.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "pullFactor",
+      "type": "number",
+      "description": "How much to multiply the pull speed by. To slow the pull animation down,\npass a number less than `1`. To speed up the pull, pass a number greater\nthan `1`. The default value is `1` which is equal to the speed of the cursor.\nIf a negative value is passed in, the factor will be `1` instead.\n\nFor example: If the value passed is `1.2` and the content is dragged by\n`10` pixels, instead of `10` pixels the content will be pulled by `12` pixels\n(an increase of 20 percent). If the value passed is `0.8`, the dragged amount\nwill be `8` pixels, less than the amount the cursor has moved.\n\nDoes not apply when the refresher content uses a spinner,\nenabling the native refresher.",
+      "default": "1",
+      "required": false,
+      "attribute": "pull-factor"
+    },
+    {
+      "name": "pullMax",
+      "type": "number",
+      "description": "The maximum distance of the pull until the refresher\nwill automatically go into the `refreshing` state.\nDefaults to the result of `pullMin + 60`.\nDoes not apply when  the refresher content uses a spinner,\nenabling the native refresher.",
+      "default": "this.pullMin + 60",
+      "required": false,
+      "attribute": "pull-max"
+    },
+    {
+      "name": "pullMin",
+      "type": "number",
+      "description": "The minimum distance the user must pull down until the\nrefresher will go into the `refreshing` state.\nDoes not apply when the refresher content uses a spinner,\nenabling the native refresher.",
+      "default": "60",
+      "required": false,
+      "attribute": "pull-min"
+    },
+    {
+      "name": "snapbackDuration",
+      "type": "string",
+      "description": "Time it takes the refresher to snap back to the `refreshing` state.\nDoes not apply when the refresher content uses a spinner,\nenabling the native refresher.",
+      "default": "'280ms'",
+      "required": false,
+      "attribute": "snapback-duration"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionPull",
+      "detail": "void",
+      "description": "Emitted while the user is pulling down the content and exposing the refresher.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionRefresh",
+      "detail": "RefresherEventDetail",
+      "description": "Emitted when the user lets go of the content and has pulled down\nfurther than the `pullMin` or pulls the content down and exceeds the pullMax.\nUpdates the refresher state to `refreshing`. The `complete()` method should be\ncalled when the async operation has completed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionStart",
+      "detail": "void",
+      "description": "Emitted when the user begins to start pulling down.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "cancel",
+      "signature": "cancel() => Promise<void>",
+      "description": "Changes the refresher's state from `refreshing` to `cancelling`.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    },
+    {
+      "name": "complete",
+      "signature": "complete() => Promise<void>",
+      "description": "Call `complete()` when your async operation has completed.\nFor example, the `refreshing` state is while the app is performing\nan asynchronous operation, such as receiving more data from an\nAJAX request. Once the data has been received, you then call this\nmethod to signify that the refreshing has completed and to close\nthe refresher. This method also changes the refresher's state from\n`refreshing` to `completing`.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    },
+    {
+      "name": "getProgress",
+      "signature": "getProgress() => Promise<number>",
+      "description": "A number representing how far down the user has pulled.\nThe number `0` represents the user hasn't pulled down at all. The\nnumber `1`, and anything greater than `1`, represents that the user\nhas pulled far enough down that when they let go then the refresh will\nhappen. If they let go and the number is less than `1`, then the\nrefresh will not happen, and the content will return to it's original\nposition.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<number>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

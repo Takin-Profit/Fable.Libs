@@ -1,0 +1,20 @@
+{
+  "tag": "ion-thumbnail",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the thumbnail"
+    },
+    {
+      "name": "--size",
+      "description": "Size of the thumbnail"
+    }
+  ]
+}

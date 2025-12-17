@@ -1,0 +1,55 @@
+{
+  "tag": "ion-infinite-scroll",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the infinite scroll will be hidden and scroll event listeners\nwill be removed.\n\nSet this to true to disable the infinite scroll from actively\ntrying to receive new data while scrolling. This is useful\nwhen it is known that there is no more data that can be added, and\nthe infinite scroll is no longer needed.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "position",
+      "type": "\"bottom\" | \"top\"",
+      "description": "The position of the infinite scroll element.\nThe value can be either `top` or `bottom`.",
+      "default": "'bottom'",
+      "required": false,
+      "attribute": "position"
+    },
+    {
+      "name": "threshold",
+      "type": "string",
+      "description": "The threshold distance from the bottom\nof the content to call the `infinite` output event when scrolled.\nThe threshold value can be either a percent, or\nin pixels. For example, use the value of `10%` for the `infinite`\noutput event to get called when the user has scrolled 10%\nfrom the bottom of the page. Use the value `100px` when the\nscroll is within 100 pixels from the bottom of the page.",
+      "default": "'15%'",
+      "required": false,
+      "attribute": "threshold"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionInfinite",
+      "detail": "void",
+      "description": "Emitted when the scroll reaches\nthe threshold distance. From within your infinite handler,\nyou must call the infinite scroll's `complete()` method when\nyour async operation has completed.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "complete",
+      "signature": "complete() => Promise<void>",
+      "description": "Call `complete()` within the `ionInfinite` output event handler when\nyour async operation has completed. For example, the `loading`\nstate is while the app is performing an asynchronous operation,\nsuch as receiving more data from an AJAX request to add more items\nto a data list. Once the data has been received and UI updated, you\nthen call this method to signify that the loading has completed.\nThis method will change the infinite scroll's state from `loading`\nto `enabled`.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

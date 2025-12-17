@@ -1,0 +1,28 @@
+{
+  "tag": "ion-segment-view",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the segment view cannot be interacted with.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionSegmentViewScroll",
+      "detail": "SegmentViewScrollEvent",
+      "description": "Emitted when the segment view is scrolled.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

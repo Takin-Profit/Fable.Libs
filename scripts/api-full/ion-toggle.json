@@ -1,0 +1,259 @@
+{
+  "tag": "ion-toggle",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "alignment",
+      "type": "\"center\" | \"start\" | undefined",
+      "description": "How to control the alignment of the toggle and label on the cross axis.\n`\"start\"`: The label and control will appear on the left of the cross axis in LTR, and on the right side in RTL.\n`\"center\"`: The label and control will appear at the center of the cross axis in both LTR and RTL.\nSetting this property will change the toggle `display` to `block`.",
+      "required": false,
+      "attribute": "alignment"
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "description": "If `true`, the toggle is selected.",
+      "default": "false",
+      "required": false,
+      "attribute": "checked"
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the toggle.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "enableOnOffLabels",
+      "type": "boolean | undefined",
+      "description": "Enables the on/off accessibility switch labels within the toggle.",
+      "default": "config.get('toggleOnOffLabels')",
+      "required": false,
+      "attribute": "enable-on-off-labels"
+    },
+    {
+      "name": "errorText",
+      "type": "string | undefined",
+      "description": "Text that is placed under the toggle label and displayed when an error is detected.",
+      "required": false,
+      "attribute": "error-text"
+    },
+    {
+      "name": "helperText",
+      "type": "string | undefined",
+      "description": "Text that is placed under the toggle label and displayed when no error is detected.",
+      "required": false,
+      "attribute": "helper-text"
+    },
+    {
+      "name": "justify",
+      "type": "\"end\" | \"space-between\" | \"start\" | undefined",
+      "description": "How to pack the label and toggle within a line.\n`\"start\"`: The label and toggle will appear on the left in LTR and\non the right in RTL.\n`\"end\"`: The label and toggle will appear on the right in LTR and\non the left in RTL.\n`\"space-between\"`: The label and toggle will appear on opposite\nends of the line with space between the two elements.\nSetting this property will change the toggle `display` to `block`.",
+      "required": false,
+      "attribute": "justify"
+    },
+    {
+      "name": "labelPlacement",
+      "type": "\"end\" | \"fixed\" | \"stacked\" | \"start\"",
+      "description": "Where to place the label relative to the input.\n`\"start\"`: The label will appear to the left of the toggle in LTR and to the right in RTL.\n`\"end\"`: The label will appear to the right of the toggle in LTR and to the left in RTL.\n`\"fixed\"`: The label has the same behavior as `\"start\"` except it also has a fixed width. Long text will be truncated with ellipses (\"...\").\n`\"stacked\"`: The label will appear above the toggle regardless of the direction. The alignment of the label can be controlled with the `alignment` property.",
+      "default": "'start'",
+      "required": false,
+      "attribute": "label-placement"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId",
+      "required": false,
+      "attribute": "name"
+    },
+    {
+      "name": "required",
+      "type": "boolean",
+      "description": "If true, screen readers will announce it as a required field. This property\nworks only for accessibility purposes, it will not prevent the form from\nsubmitting if the value is invalid.",
+      "default": "false",
+      "required": false,
+      "attribute": "required"
+    },
+    {
+      "name": "value",
+      "type": "null | string | undefined",
+      "description": "The value of the toggle does not mean if it's checked or not, use the `checked`\nproperty for that.\n\nThe value of a toggle is analogous to the value of a `<input type=\"checkbox\">`,\nit's only used when the toggle participates in a native `<form>`.",
+      "default": "'on'",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionBlur",
+      "detail": "void",
+      "description": "Emitted when the toggle loses focus.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionChange",
+      "detail": "ToggleChangeEventDetail<any>",
+      "description": "Emitted when the user switches the toggle on or off.\n\nThis event will not emit when programmatically setting the `checked` property.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionFocus",
+      "detail": "void",
+      "description": "Emitted when the toggle has focus.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [
+    {
+      "name": "",
+      "description": "The label text to associate with the toggle. Use the \"labelPlacement\" property to control where the label is placed relative to the toggle."
+    }
+  ],
+  "cssParts": [
+    {
+      "name": "error-text",
+      "description": "Supporting text displayed beneath the toggle label when the toggle is invalid and touched."
+    },
+    {
+      "name": "handle",
+      "description": "The toggle handle, or knob, used to change the checked state."
+    },
+    {
+      "name": "helper-text",
+      "description": "Supporting text displayed beneath the toggle label when the toggle is valid."
+    },
+    {
+      "name": "label",
+      "description": "The label text describing the toggle."
+    },
+    {
+      "name": "supporting-text",
+      "description": "Supporting text displayed beneath the toggle label."
+    },
+    {
+      "name": "track",
+      "description": "The background track of the toggle."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the toggle track"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the toggle track"
+    },
+    {
+      "name": "--handle-background",
+      "description": "Background of the toggle handle"
+    },
+    {
+      "name": "--handle-background",
+      "description": "Background of the toggle handle"
+    },
+    {
+      "name": "--handle-background-checked",
+      "description": "Background of the toggle handle when checked"
+    },
+    {
+      "name": "--handle-background-checked",
+      "description": "Background of the toggle handle when checked"
+    },
+    {
+      "name": "--handle-border-radius",
+      "description": "Border radius of the toggle handle"
+    },
+    {
+      "name": "--handle-border-radius",
+      "description": "Border radius of the toggle handle"
+    },
+    {
+      "name": "--handle-box-shadow",
+      "description": "Box shadow of the toggle handle"
+    },
+    {
+      "name": "--handle-box-shadow",
+      "description": "Box shadow of the toggle handle"
+    },
+    {
+      "name": "--handle-height",
+      "description": "Height of the toggle handle"
+    },
+    {
+      "name": "--handle-height",
+      "description": "Height of the toggle handle"
+    },
+    {
+      "name": "--handle-max-height",
+      "description": "Maximum height of the toggle handle"
+    },
+    {
+      "name": "--handle-max-height",
+      "description": "Maximum height of the toggle handle"
+    },
+    {
+      "name": "--handle-spacing",
+      "description": "Horizontal spacing around the toggle handle"
+    },
+    {
+      "name": "--handle-spacing",
+      "description": "Horizontal spacing around the toggle handle"
+    },
+    {
+      "name": "--handle-transition",
+      "description": "Transition of the toggle handle"
+    },
+    {
+      "name": "--handle-transition",
+      "description": "Transition of the toggle handle"
+    },
+    {
+      "name": "--handle-width",
+      "description": "Width of the toggle handle"
+    },
+    {
+      "name": "--handle-width",
+      "description": "Width of the toggle handle"
+    },
+    {
+      "name": "--track-background",
+      "description": "Background of the toggle track"
+    },
+    {
+      "name": "--track-background",
+      "description": "Background of the toggle track"
+    },
+    {
+      "name": "--track-background-checked",
+      "description": "Background of the toggle track when checked"
+    },
+    {
+      "name": "--track-background-checked",
+      "description": "Background of the toggle track when checked"
+    }
+  ]
+}

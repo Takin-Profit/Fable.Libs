@@ -1,0 +1,34 @@
+{
+  "tag": "ion-header",
+  "description": "",
+  "encapsulation": "none",
+  "props": [
+    {
+      "name": "collapse",
+      "type": "\"condense\" | \"fade\" | undefined",
+      "description": "Describes the scroll effect that will be applied to the header.\nOnly applies in iOS mode.\n\nTypically used for [Collapsible Large Titles](https://ionicframework.com/docs/api/title#collapsible-large-titles)",
+      "required": false,
+      "attribute": "collapse"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the header will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).\n\nNote: In order to scroll content behind the header, the `fullscreen`\nattribute needs to be set on the content.",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}

@@ -1,0 +1,82 @@
+{
+  "tag": "ion-segment",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "description": "If `true`, the user cannot interact with the segment.",
+      "default": "false",
+      "required": false,
+      "attribute": "disabled"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "scrollable",
+      "type": "boolean",
+      "description": "If `true`, the segment buttons will overflow and the user can swipe to see them.\nIn addition, this will disable the gesture to drag the indicator between the buttons\nin order to swipe to see hidden buttons.",
+      "default": "false",
+      "required": false,
+      "attribute": "scrollable"
+    },
+    {
+      "name": "selectOnFocus",
+      "type": "boolean",
+      "description": "If `true`, navigating to an `ion-segment-button` with the keyboard will focus and select the element.\nIf `false`, keyboard navigation will only focus the `ion-segment-button` element.",
+      "default": "false",
+      "required": false,
+      "attribute": "select-on-focus"
+    },
+    {
+      "name": "swipeGesture",
+      "type": "boolean",
+      "description": "If `true`, users will be able to swipe between segment buttons to activate them.",
+      "default": "true",
+      "required": false,
+      "attribute": "swipe-gesture"
+    },
+    {
+      "name": "value",
+      "type": "number | string | undefined",
+      "description": "the value of the segment.",
+      "required": false,
+      "attribute": "value"
+    }
+  ],
+  "events": [
+    {
+      "name": "ionChange",
+      "detail": "SegmentChangeEventDetail",
+      "description": "Emitted when the value property has changed and any dragging pointer has been released from `ion-segment`.\n\nThis event will not emit when programmatically setting the `value` property.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the segment button"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the segment button"
+    }
+  ]
+}

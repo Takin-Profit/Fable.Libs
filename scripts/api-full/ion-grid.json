@@ -1,0 +1,69 @@
+{
+  "tag": "ion-grid",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "fixed",
+      "type": "boolean",
+      "description": "If `true`, the grid will have a fixed width based on the screen size.",
+      "default": "false",
+      "required": false,
+      "attribute": "fixed"
+    }
+  ],
+  "events": [],
+  "methods": [],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": [
+    {
+      "name": "--ion-grid-padding",
+      "description": "Padding for the Grid"
+    },
+    {
+      "name": "--ion-grid-padding-lg",
+      "description": "Padding for the Grid on lg screens"
+    },
+    {
+      "name": "--ion-grid-padding-md",
+      "description": "Padding for the Grid on md screens"
+    },
+    {
+      "name": "--ion-grid-padding-sm",
+      "description": "Padding for the Grid on sm screens"
+    },
+    {
+      "name": "--ion-grid-padding-xl",
+      "description": "Padding for the Grid on xl screens"
+    },
+    {
+      "name": "--ion-grid-padding-xs",
+      "description": "Padding for the Grid on xs screens"
+    },
+    {
+      "name": "--ion-grid-width",
+      "description": "Width of the fixed Grid"
+    },
+    {
+      "name": "--ion-grid-width-lg",
+      "description": "Width of the fixed Grid on lg screens"
+    },
+    {
+      "name": "--ion-grid-width-md",
+      "description": "Width of the fixed Grid on md screens"
+    },
+    {
+      "name": "--ion-grid-width-sm",
+      "description": "Width of the fixed Grid on sm screens"
+    },
+    {
+      "name": "--ion-grid-width-xl",
+      "description": "Width of the fixed Grid on xl screens"
+    },
+    {
+      "name": "--ion-grid-width-xs",
+      "description": "Width of the fixed Grid on xs screens"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "tag": "ion-toast",
+  "description": "",
+  "encapsulation": "shadow",
+  "props": [
+    {
+      "name": "animated",
+      "type": "boolean",
+      "description": "If `true`, the toast will animate.",
+      "default": "true",
+      "required": false,
+      "attribute": "animated"
+    },
+    {
+      "name": "buttons",
+      "type": "(string | ToastButton)[] | undefined",
+      "description": "An array of buttons for the toast.",
+      "required": false
+    },
+    {
+      "name": "color",
+      "type": "\"danger\" | \"dark\" | \"light\" | \"medium\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | string & Record<never, never> | undefined",
+      "description": "The color to use from your application's color palette.\nDefault options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`.\nFor more information on colors, see [theming](/docs/theming/basics).",
+      "required": false,
+      "attribute": "color"
+    },
+    {
+      "name": "cssClass",
+      "type": "string | string[] | undefined",
+      "description": "Additional classes to apply for custom CSS. If multiple classes are\nprovided they should be separated by spaces.",
+      "required": false,
+      "attribute": "css-class"
+    },
+    {
+      "name": "duration",
+      "type": "number",
+      "description": "How many milliseconds to wait before hiding the toast. By default, it will show\nuntil `dismiss()` is called.",
+      "default": "config.getNumber('toastDuration', 0)",
+      "required": false,
+      "attribute": "duration"
+    },
+    {
+      "name": "enterAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the toast is presented.",
+      "required": false
+    },
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "Header to be shown in the toast.",
+      "required": false,
+      "attribute": "header"
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "undefined | { [key: string]: any; }",
+      "description": "Additional attributes to pass to the toast.",
+      "required": false
+    },
+    {
+      "name": "icon",
+      "type": "string | undefined",
+      "description": "The name of the icon to display, or the path to a valid SVG file. See `ion-icon`.\nhttps://ionic.io/ionicons",
+      "required": false,
+      "attribute": "icon"
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean",
+      "description": "If `true`, the toast will open. If `false`, the toast will close.\nUse this if you need finer grained control over presentation, otherwise\njust use the toastController or the `trigger` property.\nNote: `isOpen` will not automatically be set back to `false` when\nthe toast dismisses. You will need to do that in your code.",
+      "default": "false",
+      "required": false,
+      "attribute": "is-open"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "false",
+      "required": false,
+      "attribute": "keyboard-close"
+    },
+    {
+      "name": "layout",
+      "type": "\"baseline\" | \"stacked\"",
+      "description": "Defines how the message and buttons are laid out in the toast.\n'baseline': The message and the buttons will appear on the same line.\nMessage text may wrap within the message container.\n'stacked': The buttons containers and message will stack on top\nof each other. Use this if you have long text in your buttons.",
+      "default": "'baseline'",
+      "required": false,
+      "attribute": "layout"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "((baseEl: any, opts?: any) => Animation) | undefined",
+      "description": "Animation to use when the toast is dismissed.",
+      "required": false
+    },
+    {
+      "name": "message",
+      "type": "IonicSafeString | string | undefined",
+      "description": "Message to be shown in the toast.\nThis property accepts custom HTML as a string.\nContent is parsed as plaintext by default.\n`innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config\nbefore custom HTML can be used.",
+      "required": false,
+      "attribute": "message"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\"",
+      "description": "The mode determines which platform styles to use.",
+      "required": false,
+      "attribute": "mode"
+    },
+    {
+      "name": "position",
+      "type": "\"bottom\" | \"middle\" | \"top\"",
+      "description": "The starting position of the toast on the screen. Can be tweaked further\nusing the `positionAnchor` property.",
+      "default": "'bottom'",
+      "required": false,
+      "attribute": "position"
+    },
+    {
+      "name": "positionAnchor",
+      "type": "HTMLElement | string | undefined",
+      "description": "The element to anchor the toast's position to. Can be set as a direct reference\nor the ID of the element. With `position=\"bottom\"`, the toast will sit above the\nchosen element. With `position=\"top\"`, the toast will sit below the chosen element.\nWith `position=\"middle\"`, the value of `positionAnchor` is ignored.",
+      "required": false,
+      "attribute": "position-anchor"
+    },
+    {
+      "name": "swipeGesture",
+      "type": "\"vertical\" | undefined",
+      "description": "If set to 'vertical', the Toast can be dismissed with\na swipe gesture. The swipe direction is determined by\nthe value of the `position` property:\n`top`: The Toast can be swiped up to dismiss.\n`bottom`: The Toast can be swiped down to dismiss.\n`middle`: The Toast can be swiped up or down to dismiss.",
+      "required": false,
+      "attribute": "swipe-gesture"
+    },
+    {
+      "name": "translucent",
+      "type": "boolean",
+      "description": "If `true`, the toast will be translucent.\nOnly applies when the mode is `\"ios\"` and the device supports\n[`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false",
+      "required": false,
+      "attribute": "translucent"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined",
+      "description": "An ID corresponding to the trigger element that\ncauses the toast to open when clicked.",
+      "required": false,
+      "attribute": "trigger"
+    }
+  ],
+  "events": [
+    {
+      "name": "didDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the toast has dismissed.\nShorthand for ionToastDidDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "didPresent",
+      "detail": "void",
+      "description": "Emitted after the toast has presented.\nShorthand for ionToastWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionToastDidDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted after the toast has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionToastDidPresent",
+      "detail": "void",
+      "description": "Emitted after the toast has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionToastWillDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the toast has dismissed.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "ionToastWillPresent",
+      "detail": "void",
+      "description": "Emitted before the toast has presented.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willDismiss",
+      "detail": "OverlayEventDetail<any>",
+      "description": "Emitted before the toast has dismissed.\nShorthand for ionToastWillDismiss.",
+      "bubbles": true,
+      "cancelable": true
+    },
+    {
+      "name": "willPresent",
+      "detail": "void",
+      "description": "Emitted before the toast has presented.\nShorthand for ionToastWillPresent.",
+      "bubbles": true,
+      "cancelable": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "dismiss",
+      "signature": "dismiss(data?: any, role?: string) => Promise<boolean>",
+      "description": "Dismiss the toast overlay after it has been presented.\nThis is a no-op if the overlay has not been presented yet. If you want\nto remove an overlay from the DOM that was never presented, use the\n[remove](https://developer.mozilla.org/en-US/docs/Web/API/Element/remove) method.",
+      "parameters": [
+        {
+          "name": "data",
+          "type": "any",
+          "description": "Any data to emit in the dismiss events."
+        },
+        {
+          "name": "role",
+          "type": "string | undefined",
+          "description": "The role of the element that is dismissing the toast.\nThis can be useful in a button handler for determining which button was\nclicked to dismiss the toast.\nSome examples include: `\"cancel\"`, `\"destructive\"`, `\"selected\"`, and `\"backdrop\"`."
+        }
+      ],
+      "returns": {
+        "type": "Promise<boolean>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onDidDismiss",
+      "signature": "onDidDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the toast did dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "onWillDismiss",
+      "signature": "onWillDismiss<T = any>() => Promise<OverlayEventDetail<T>>",
+      "description": "Returns a promise that resolves when the toast will dismiss.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<OverlayEventDetail<T>>",
+        "description": ""
+      }
+    },
+    {
+      "name": "present",
+      "signature": "present() => Promise<void>",
+      "description": "Present the toast overlay after it has been created.",
+      "parameters": [],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [
+    {
+      "name": "button",
+      "description": "Any button element that is displayed inside of the toast."
+    },
+    {
+      "name": "button cancel",
+      "description": "Any button element with role \"cancel\" that is displayed inside of the toast."
+    },
+    {
+      "name": "container",
+      "description": "The element that wraps all child elements."
+    },
+    {
+      "name": "header",
+      "description": "The header text of the toast."
+    },
+    {
+      "name": "icon",
+      "description": "The icon that appears next to the toast content."
+    },
+    {
+      "name": "message",
+      "description": "The body text of the toast."
+    }
+  ],
+  "cssVars": [
+    {
+      "name": "--background",
+      "description": "Background of the toast"
+    },
+    {
+      "name": "--background",
+      "description": "Background of the toast"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the toast"
+    },
+    {
+      "name": "--border-color",
+      "description": "Border color of the toast"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the toast"
+    },
+    {
+      "name": "--border-radius",
+      "description": "Border radius of the toast"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the toast"
+    },
+    {
+      "name": "--border-style",
+      "description": "Border style of the toast"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the toast"
+    },
+    {
+      "name": "--border-width",
+      "description": "Border width of the toast"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the toast"
+    },
+    {
+      "name": "--box-shadow",
+      "description": "Box shadow of the toast"
+    },
+    {
+      "name": "--button-color",
+      "description": "Color of the button text"
+    },
+    {
+      "name": "--button-color",
+      "description": "Color of the button text"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the toast text"
+    },
+    {
+      "name": "--color",
+      "description": "Color of the toast text"
+    },
+    {
+      "name": "--end",
+      "description": "Position from the right if direction is left-to-right, and from the left if direction is right-to-left"
+    },
+    {
+      "name": "--end",
+      "description": "Position from the right if direction is left-to-right, and from the left if direction is right-to-left"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the toast"
+    },
+    {
+      "name": "--height",
+      "description": "Height of the toast"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the toast"
+    },
+    {
+      "name": "--max-height",
+      "description": "Maximum height of the toast"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the toast"
+    },
+    {
+      "name": "--max-width",
+      "description": "Maximum width of the toast"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the toast"
+    },
+    {
+      "name": "--min-height",
+      "description": "Minimum height of the toast"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the toast"
+    },
+    {
+      "name": "--min-width",
+      "description": "Minimum width of the toast"
+    },
+    {
+      "name": "--start",
+      "description": "Position from the left if direction is left-to-right, and from the right if direction is right-to-left"
+    },
+    {
+      "name": "--start",
+      "description": "Position from the left if direction is left-to-right, and from the right if direction is right-to-left"
+    },
+    {
+      "name": "--white-space",
+      "description": "White space of the toast message"
+    },
+    {
+      "name": "--white-space",
+      "description": "White space of the toast message"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the toast"
+    },
+    {
+      "name": "--width",
+      "description": "Width of the toast"
+    }
+  ]
+}

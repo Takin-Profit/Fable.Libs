@@ -1,0 +1,28 @@
+{
+  "tag": "ion-app",
+  "description": "",
+  "encapsulation": "none",
+  "props": [],
+  "events": [],
+  "methods": [
+    {
+      "name": "setFocus",
+      "signature": "setFocus(elements: HTMLElement[]) => Promise<void>",
+      "description": "Used to set focus on an element that uses `ion-focusable`.\nDo not use this if focusing the element as a result of a keyboard\nevent as the focus utility should handle this for us. This method\nshould be used when we want to programmatically focus an element as\na result of another user action. (Ex: We focus the first element\ninside of a popover when the user presents it, but the popover is not always\npresented as a result of keyboard action.)",
+      "parameters": [
+        {
+          "name": "elements",
+          "type": "HTMLElement[]",
+          "description": "An array of HTML elements to set focus on."
+        }
+      ],
+      "returns": {
+        "type": "Promise<void>",
+        "description": ""
+      }
+    }
+  ],
+  "slots": [],
+  "cssParts": [],
+  "cssVars": []
+}
