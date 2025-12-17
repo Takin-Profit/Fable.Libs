@@ -1,0 +1,11 @@
+{
+  "name": "IonSkeletonText",
+  "properties": [
+    {
+      "name": "animated",
+      "type": "boolean | undefined",
+      "description": "If `true`, the skeleton text will animate.",
+      "default": "false"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "IonInputOtp",
+  "properties": [
+    {
+      "name": "autocapitalize",
+      "type": "string | undefined",
+      "description": "Indicates whether and how the text value should be automatically capitalized as it is entered/edited by the user. Available options: `\"off\"`, `\"none\"`, `\"on\"`, `\"sentences\"`, `\"words\"`, `\"characters\"`.",
+      "default": "'off'"
+    },
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the input.",
+      "default": "false"
+    },
+    {
+      "name": "fill",
+      "type": "'outline' | 'solid' | undefined",
+      "description": "The fill for the input boxes. If `\"solid\"` the input boxes will have a background. If `\"outline\"` the input boxes will be transparent with a border.",
+      "default": "'outline'"
+    },
+    {
+      "name": "inputmode",
+      "type": "'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search' | undefined",
+      "description": "A hint to the browser for which keyboard to display. Possible values: `\"none\"`, `\"text\"`, `\"tel\"`, `\"url\"`, `\"email\"`, `\"numeric\"`, `\"decimal\"`, and `\"search\"`.  For numbers (type=\"number\"): \"numeric\" For text (type=\"text\"): \"text\""
+    },
+    {
+      "name": "length",
+      "type": "number | undefined",
+      "description": "The number of input boxes to display.",
+      "default": "4"
+    },
+    {
+      "name": "onIonBlur",
+      "type": "(event: IonInputOtpCustomEvent<FocusEvent>) => void | undefined",
+      "description": "Emitted when the input group loses focus."
+    },
+    {
+      "name": "onIonChange",
+      "type": "(event: IonInputOtpCustomEvent<InputOtpChangeEventDetail>) => void | undefined",
+      "description": "The `ionChange` event is fired when the user modifies the input's value. Unlike the `ionInput` event, the `ionChange` event is only fired when changes are committed, not as the user types.  The `ionChange` event fires when the `<ion-input-otp>` component loses focus after its value has changed.  This event will not emit when programmatically setting the `value` property."
+    },
+    {
+      "name": "onIonComplete",
+      "type": "(event: IonInputOtpCustomEvent<InputOtpCompleteEventDetail>) => void | undefined",
+      "description": "Emitted when all input boxes have been filled with valid values."
+    },
+    {
+      "name": "onIonFocus",
+      "type": "(event: IonInputOtpCustomEvent<FocusEvent>) => void | undefined",
+      "description": "Emitted when the input group has focus."
+    },
+    {
+      "name": "onIonInput",
+      "type": "(event: IonInputOtpCustomEvent<InputOtpInputEventDetail>) => void | undefined",
+      "description": "The `ionInput` event is fired each time the user modifies the input's value. Unlike the `ionChange` event, the `ionInput` event is fired for each alteration to the input's value. This typically happens for each keystroke as the user types.  For elements that accept text input (`type=text`, `type=tel`, etc.), the interface is [`InputEvent`](https://developer.mozilla.org/en-US/docs/Web/API/InputEvent); for others, the interface is [`Event`](https://developer.mozilla.org/en-US/docs/Web/API/Event). If the input is cleared on edit, the type is `null`."
+    },
+    {
+      "name": "pattern",
+      "type": "string | undefined",
+      "description": "A regex pattern string for allowed characters. Defaults based on type.  For numbers (`type=\"number\"`): `\"[\\p{N}]\"` For text (`type=\"text\"`): `\"[\\p{L}\\p{N}]\"`"
+    },
+    {
+      "name": "readonly",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot modify the value.",
+      "default": "false"
+    },
+    {
+      "name": "separators",
+      "type": "'all' | string | number[] | undefined",
+      "description": "Where separators should be shown between input boxes. Can be a comma-separated string or an array of numbers.  For example: `\"3\"` will show a separator after the 3rd input box. `[1,4]` will show a separator after the 1st and 4th input boxes. `\"all\"` will show a separator between every input box."
+    },
+    {
+      "name": "shape",
+      "type": "'round' | 'rectangular' | 'soft' | undefined",
+      "description": "The shape of the input boxes. If \"round\" they will have an increased border radius. If \"rectangular\" they will have no border radius. If \"soft\" they will have a soft border radius.",
+      "default": "'round'"
+    },
+    {
+      "name": "size",
+      "type": "'small' | 'medium' | 'large' | undefined",
+      "description": "The size of the input boxes.",
+      "default": "'medium'"
+    },
+    {
+      "name": "type",
+      "type": "'text' | 'number' | undefined",
+      "description": "The type of input allowed in the input boxes.",
+      "default": "'number'"
+    },
+    {
+      "name": "value",
+      "type": "string | number | null | undefined",
+      "description": "The value of the input group.",
+      "default": "''"
+    }
+  ]
+}

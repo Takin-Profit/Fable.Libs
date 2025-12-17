@@ -1,0 +1,121 @@
+{
+  "name": "IonActionSheet",
+  "properties": [
+    {
+      "name": "animated",
+      "type": "boolean | undefined",
+      "description": "If `true`, the action sheet will animate.",
+      "default": "true"
+    },
+    {
+      "name": "backdropDismiss",
+      "type": "boolean | undefined",
+      "description": "If `true`, the action sheet will be dismissed when the backdrop is clicked.",
+      "default": "true"
+    },
+    {
+      "name": "buttons",
+      "type": "(ActionSheetButton | string)[] | undefined",
+      "description": "An array of buttons for the action sheet.",
+      "default": "[]"
+    },
+    {
+      "name": "cssClass",
+      "type": "string | string[] | undefined",
+      "description": "Additional classes to apply for custom CSS. If multiple classes are provided they should be separated by spaces."
+    },
+    {
+      "name": "enterAnimation",
+      "type": "AnimationBuilder | undefined",
+      "description": "Animation to use when the action sheet is presented."
+    },
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "Title for the action sheet."
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "{ [key: string]: any } | undefined",
+      "description": "Additional attributes to pass to the action sheet."
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean | undefined",
+      "description": "If `true`, the action sheet will open. If `false`, the action sheet will close. Use this if you need finer grained control over presentation, otherwise just use the actionSheetController or the `trigger` property. Note: `isOpen` will not automatically be set back to `false` when the action sheet dismisses. You will need to do that in your code.",
+      "default": "false"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean | undefined",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "true"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "AnimationBuilder | undefined",
+      "description": "Animation to use when the action sheet is dismissed."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "onDidDismiss",
+      "type": "(event: IonActionSheetCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted after the action sheet has dismissed. Shorthand for ionActionSheetDidDismiss."
+    },
+    {
+      "name": "onDidPresent",
+      "type": "(event: IonActionSheetCustomEvent<void>) => void | undefined",
+      "description": "Emitted after the action sheet has presented. Shorthand for ionActionSheetWillDismiss."
+    },
+    {
+      "name": "onIonActionSheetDidDismiss",
+      "type": "(event: IonActionSheetCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted after the action sheet has dismissed."
+    },
+    {
+      "name": "onIonActionSheetDidPresent",
+      "type": "(event: IonActionSheetCustomEvent<void>) => void | undefined",
+      "description": "Emitted after the action sheet has presented."
+    },
+    {
+      "name": "onIonActionSheetWillDismiss",
+      "type": "(event: IonActionSheetCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted before the action sheet has dismissed."
+    },
+    {
+      "name": "onIonActionSheetWillPresent",
+      "type": "(event: IonActionSheetCustomEvent<void>) => void | undefined",
+      "description": "Emitted before the action sheet has presented."
+    },
+    {
+      "name": "onWillDismiss",
+      "type": "(event: IonActionSheetCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted before the action sheet has dismissed. Shorthand for ionActionSheetWillDismiss."
+    },
+    {
+      "name": "onWillPresent",
+      "type": "(event: IonActionSheetCustomEvent<void>) => void | undefined",
+      "description": "Emitted before the action sheet has presented. Shorthand for ionActionSheetWillPresent."
+    },
+    {
+      "name": "subHeader",
+      "type": "string | undefined",
+      "description": "Subtitle for the action sheet."
+    },
+    {
+      "name": "translucent",
+      "type": "boolean | undefined",
+      "description": "If `true`, the action sheet will be translucent. Only applies when the mode is `\"ios\"` and the device supports [`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined | undefined",
+      "description": "An ID corresponding to the trigger element that causes the action sheet to open when clicked."
+    }
+  ]
+}

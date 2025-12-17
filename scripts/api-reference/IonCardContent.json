@@ -1,0 +1,10 @@
+{
+  "name": "IonCardContent",
+  "properties": [
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    }
+  ]
+}

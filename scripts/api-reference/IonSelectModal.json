@@ -1,0 +1,21 @@
+{
+  "name": "IonSelectModal",
+  "properties": [
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "Property header"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean | undefined",
+      "description": "Property multiple"
+    },
+    {
+      "name": "options",
+      "type": "SelectModalOption[] | undefined",
+      "description": "Property options",
+      "default": "[]"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "IonCol",
+  "properties": [
+    {
+      "name": "offset",
+      "type": "string | undefined",
+      "description": "The amount to offset the column, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "offsetLg",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for lg screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "offsetMd",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for md screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "offsetSm",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for sm screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "offsetXl",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for xl screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "offsetXs",
+      "type": "string | undefined",
+      "description": "The amount to offset the column for xs screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pull",
+      "type": "string | undefined",
+      "description": "The amount to pull the column, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "pullLg",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for lg screens, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "pullMd",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for md screens, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "pullSm",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for sm screens, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "pullXl",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for xl screens, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "pullXs",
+      "type": "string | undefined",
+      "description": "The amount to pull the column for xs screens, in terms of how many columns it should shift to the start of the total available."
+    },
+    {
+      "name": "push",
+      "type": "string | undefined",
+      "description": "The amount to push the column, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pushLg",
+      "type": "string | undefined",
+      "description": "The amount to push the column for lg screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pushMd",
+      "type": "string | undefined",
+      "description": "The amount to push the column for md screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pushSm",
+      "type": "string | undefined",
+      "description": "The amount to push the column for sm screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pushXl",
+      "type": "string | undefined",
+      "description": "The amount to push the column for xl screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "pushXs",
+      "type": "string | undefined",
+      "description": "The amount to push the column for xs screens, in terms of how many columns it should shift to the end of the total available."
+    },
+    {
+      "name": "size",
+      "type": "string | undefined",
+      "description": "The size of the column, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    },
+    {
+      "name": "sizeLg",
+      "type": "string | undefined",
+      "description": "The size of the column for lg screens, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    },
+    {
+      "name": "sizeMd",
+      "type": "string | undefined",
+      "description": "The size of the column for md screens, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    },
+    {
+      "name": "sizeSm",
+      "type": "string | undefined",
+      "description": "The size of the column for sm screens, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    },
+    {
+      "name": "sizeXl",
+      "type": "string | undefined",
+      "description": "The size of the column for xl screens, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    },
+    {
+      "name": "sizeXs",
+      "type": "string | undefined",
+      "description": "The size of the column for xs screens, in terms of how many columns it should take up out of the total available. If `\"auto\"` is passed, the column will be the size of its content."
+    }
+  ]
+}

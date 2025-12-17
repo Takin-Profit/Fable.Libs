@@ -1,0 +1,132 @@
+{
+  "name": "IonAlert",
+  "properties": [
+    {
+      "name": "animated",
+      "type": "boolean | undefined",
+      "description": "If `true`, the alert will animate.",
+      "default": "true"
+    },
+    {
+      "name": "backdropDismiss",
+      "type": "boolean | undefined",
+      "description": "If `true`, the alert will be dismissed when the backdrop is clicked.",
+      "default": "true"
+    },
+    {
+      "name": "buttons",
+      "type": "(AlertButton | string)[] | undefined",
+      "description": "Array of buttons to be added to the alert.",
+      "default": "[]"
+    },
+    {
+      "name": "cssClass",
+      "type": "string | string[] | undefined",
+      "description": "Additional classes to apply for custom CSS. If multiple classes are provided they should be separated by spaces."
+    },
+    {
+      "name": "enterAnimation",
+      "type": "AnimationBuilder | undefined",
+      "description": "Animation to use when the alert is presented."
+    },
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "The main title in the heading of the alert."
+    },
+    {
+      "name": "htmlAttributes",
+      "type": "{ [key: string]: any } | undefined",
+      "description": "Additional attributes to pass to the alert."
+    },
+    {
+      "name": "inputs",
+      "type": "AlertInput[] | undefined",
+      "description": "Array of input to show in the alert.",
+      "default": "[]"
+    },
+    {
+      "name": "isOpen",
+      "type": "boolean | undefined",
+      "description": "If `true`, the alert will open. If `false`, the alert will close. Use this if you need finer grained control over presentation, otherwise just use the alertController or the `trigger` property. Note: `isOpen` will not automatically be set back to `false` when the alert dismisses. You will need to do that in your code.",
+      "default": "false"
+    },
+    {
+      "name": "keyboardClose",
+      "type": "boolean | undefined",
+      "description": "If `true`, the keyboard will be automatically dismissed when the overlay is presented.",
+      "default": "true"
+    },
+    {
+      "name": "leaveAnimation",
+      "type": "AnimationBuilder | undefined",
+      "description": "Animation to use when the alert is dismissed."
+    },
+    {
+      "name": "message",
+      "type": "string | IonicSafeString | undefined",
+      "description": "The main message to be displayed in the alert. `message` can accept either plaintext or HTML as a string. To display characters normally reserved for HTML, they must be escaped. For example `<Ionic>` would become `&lt;Ionic&gt;`  For more information: [Security Documentation](https://ionicframework.com/docs/faq/security)  This property accepts custom HTML as a string. Content is parsed as plaintext by default. `innerHTMLTemplatesEnabled` must be set to `true` in the Ionic config before custom HTML can be used."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "onDidDismiss",
+      "type": "(event: IonAlertCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted after the alert has dismissed. Shorthand for ionAlertDidDismiss."
+    },
+    {
+      "name": "onDidPresent",
+      "type": "(event: IonAlertCustomEvent<void>) => void | undefined",
+      "description": "Emitted after the alert has presented. Shorthand for ionAlertWillDismiss."
+    },
+    {
+      "name": "onIonAlertDidDismiss",
+      "type": "(event: IonAlertCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted after the alert has dismissed."
+    },
+    {
+      "name": "onIonAlertDidPresent",
+      "type": "(event: IonAlertCustomEvent<void>) => void | undefined",
+      "description": "Emitted after the alert has presented."
+    },
+    {
+      "name": "onIonAlertWillDismiss",
+      "type": "(event: IonAlertCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted before the alert has dismissed."
+    },
+    {
+      "name": "onIonAlertWillPresent",
+      "type": "(event: IonAlertCustomEvent<void>) => void | undefined",
+      "description": "Emitted before the alert has presented."
+    },
+    {
+      "name": "onWillDismiss",
+      "type": "(event: IonAlertCustomEvent<OverlayEventDetail>) => void | undefined",
+      "description": "Emitted before the alert has dismissed. Shorthand for ionAlertWillDismiss."
+    },
+    {
+      "name": "onWillPresent",
+      "type": "(event: IonAlertCustomEvent<void>) => void | undefined",
+      "description": "Emitted before the alert has presented. Shorthand for ionAlertWillPresent."
+    },
+    {
+      "name": "subHeader",
+      "type": "string | undefined",
+      "description": "The subtitle in the heading of the alert. Displayed under the title."
+    },
+    {
+      "name": "translucent",
+      "type": "boolean | undefined",
+      "description": "If `true`, the alert will be translucent. Only applies when the mode is `\"ios\"` and the device supports [`backdrop-filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter#Browser_compatibility).",
+      "default": "false"
+    },
+    {
+      "name": "trigger",
+      "type": "string | undefined | undefined",
+      "description": "An ID corresponding to the trigger element that causes the alert to open when clicked."
+    }
+  ]
+}

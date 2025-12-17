@@ -1,0 +1,26 @@
+{
+  "name": "IonSpinner",
+  "properties": [
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "duration",
+      "type": "number | undefined",
+      "description": "Duration of the spinner animation in milliseconds. The default varies based on the spinner."
+    },
+    {
+      "name": "name",
+      "type": "SpinnerTypes | undefined",
+      "description": "The name of the SVG spinner to use. If a name is not provided, the platform's default spinner will be used."
+    },
+    {
+      "name": "paused",
+      "type": "boolean | undefined",
+      "description": "If `true`, the spinner's animation will be paused.",
+      "default": "false"
+    }
+  ]
+}

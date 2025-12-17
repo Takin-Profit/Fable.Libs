@@ -1,0 +1,39 @@
+{
+  "name": "IonProgressBar",
+  "properties": [
+    {
+      "name": "buffer",
+      "type": "number | undefined",
+      "description": "If the buffer and value are smaller than 1, the buffer circles will show. The buffer should be between [0, 1].",
+      "default": "1"
+    },
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "reversed",
+      "type": "boolean | undefined",
+      "description": "If true, reverse the progress bar direction.",
+      "default": "false"
+    },
+    {
+      "name": "type",
+      "type": "'determinate' | 'indeterminate' | undefined",
+      "description": "The state of the progress bar, based on if the time the process takes is known or not. Default options are: `\"determinate\"` (no animation), `\"indeterminate\"` (animate from left to right).",
+      "default": "'determinate'"
+    },
+    {
+      "name": "value",
+      "type": "number | undefined",
+      "description": "The value determines how much of the active bar should display when the `type` is `\"determinate\"`. The value should be between [0, 1].",
+      "default": "0"
+    }
+  ]
+}

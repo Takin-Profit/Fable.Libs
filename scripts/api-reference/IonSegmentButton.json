@@ -1,0 +1,39 @@
+{
+  "name": "IonSegmentButton",
+  "properties": [
+    {
+      "name": "contentId",
+      "type": "string | undefined",
+      "description": "The `id` of the segment content."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the segment button.",
+      "default": "false"
+    },
+    {
+      "name": "layout",
+      "type": "SegmentButtonLayout | undefined",
+      "description": "Set the layout of the text and icon in the segment.",
+      "default": "'icon-top'"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "type",
+      "type": "'submit' | 'reset' | 'button' | undefined",
+      "description": "The type of the button.",
+      "default": "'button'"
+    },
+    {
+      "name": "value",
+      "type": "SegmentValue | undefined",
+      "description": "The value of the segment button.",
+      "default": "'ion-sb-' + ids++"
+    }
+  ]
+}

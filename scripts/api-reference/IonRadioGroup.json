@@ -1,0 +1,42 @@
+{
+  "name": "IonRadioGroup",
+  "properties": [
+    {
+      "name": "allowEmptySelection",
+      "type": "boolean | undefined",
+      "description": "If `true`, the radios can be deselected.",
+      "default": "false"
+    },
+    {
+      "name": "compareWith",
+      "type": "string | RadioGroupCompareFn | null | undefined",
+      "description": "This property allows developers to specify a custom function or property name for comparing objects when determining the selected option in the ion-radio-group. When not specified, the default behavior will use strict equality (===) for comparison."
+    },
+    {
+      "name": "errorText",
+      "type": "string | undefined",
+      "description": "The error text to display at the top of the radio group."
+    },
+    {
+      "name": "helperText",
+      "type": "string | undefined",
+      "description": "The helper text to display at the top of the radio group."
+    },
+    {
+      "name": "name",
+      "type": "string | undefined",
+      "description": "The name of the control, which is submitted with the form data.",
+      "default": "this.inputId"
+    },
+    {
+      "name": "onIonChange",
+      "type": "(event: IonRadioGroupCustomEvent<RadioGroupChangeEventDetail>) => void | undefined",
+      "description": "Emitted when the value has changed.  This event will not emit when programmatically setting the `value` property."
+    },
+    {
+      "name": "value",
+      "type": "any | null | undefined",
+      "description": "the value of the radio group."
+    }
+  ]
+}

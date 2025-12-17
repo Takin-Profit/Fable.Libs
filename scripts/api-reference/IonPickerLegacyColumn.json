@@ -1,0 +1,10 @@
+{
+  "name": "IonPickerLegacyColumn",
+  "properties": [
+    {
+      "name": "col",
+      "type": "PickerColumn",
+      "description": "Picker column data"
+    }
+  ]
+}

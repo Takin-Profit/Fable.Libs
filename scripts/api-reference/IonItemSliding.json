@@ -1,0 +1,16 @@
+{
+  "name": "IonItemSliding",
+  "properties": [
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the sliding item.",
+      "default": "false"
+    },
+    {
+      "name": "onIonDrag",
+      "type": "(event: IonItemSlidingCustomEvent<any>) => void | undefined",
+      "description": "Emitted when the sliding position changes."
+    }
+  ]
+}

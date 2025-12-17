@@ -1,0 +1,31 @@
+{
+  "name": "IonSelectPopover",
+  "properties": [
+    {
+      "name": "header",
+      "type": "string | undefined",
+      "description": "The header text of the popover"
+    },
+    {
+      "name": "message",
+      "type": "string | undefined",
+      "description": "The text content of the popover body"
+    },
+    {
+      "name": "multiple",
+      "type": "boolean | undefined",
+      "description": "If true, the select accepts multiple values"
+    },
+    {
+      "name": "options",
+      "type": "SelectPopoverOption[] | undefined",
+      "description": "An array of options for the popover",
+      "default": "[]"
+    },
+    {
+      "name": "subHeader",
+      "type": "string | undefined",
+      "description": "The subheader text of the popover"
+    }
+  ]
+}

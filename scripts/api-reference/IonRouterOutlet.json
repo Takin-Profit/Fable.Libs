@@ -1,0 +1,22 @@
+{
+  "name": "IonRouterOutlet",
+  "properties": [
+    {
+      "name": "animated",
+      "type": "boolean | undefined",
+      "description": "If `true`, the router-outlet should animate the transition of components.",
+      "default": "true"
+    },
+    {
+      "name": "animation",
+      "type": "AnimationBuilder | undefined",
+      "description": "This property allows to create custom transition using AnimationBuilder functions."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use.",
+      "default": "getIonMode(this)"
+    }
+  ]
+}

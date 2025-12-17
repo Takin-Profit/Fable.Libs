@@ -1,0 +1,80 @@
+{
+  "name": "IonItem",
+  "properties": [
+    {
+      "name": "button",
+      "type": "boolean | undefined",
+      "description": "If `true`, a button tag will be rendered and the item will be tappable.",
+      "default": "false"
+    },
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "detail",
+      "type": "boolean | undefined",
+      "description": "If `true`, a detail arrow will appear on the item. Defaults to `false` unless the `mode` is `ios` and an `href` or `button` property is present."
+    },
+    {
+      "name": "detailIcon",
+      "type": "string | undefined",
+      "description": "The icon to use when `detail` is set to `true`.",
+      "default": "chevronForward"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the item.",
+      "default": "false"
+    },
+    {
+      "name": "download",
+      "type": "string | undefined | undefined",
+      "description": "This attribute instructs browsers to download a URL instead of navigating to it, so the user will be prompted to save it as a local file. If the attribute has a value, it is used as the pre-filled file name in the Save prompt (the user can still change the file name if they want)."
+    },
+    {
+      "name": "href",
+      "type": "string | undefined | undefined",
+      "description": "Contains a URL or a URL fragment that the hyperlink points to. If this property is set, an anchor tag will be rendered."
+    },
+    {
+      "name": "lines",
+      "type": "'full' | 'inset' | 'none' | undefined",
+      "description": "How the bottom border should be displayed on the item."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "rel",
+      "type": "string | undefined | undefined",
+      "description": "Specifies the relationship of the target object to the link object. The value is a space-separated list of [link types](https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types)."
+    },
+    {
+      "name": "routerAnimation",
+      "type": "AnimationBuilder | undefined | undefined",
+      "description": "When using a router, it specifies the transition animation when navigating to another page using `href`."
+    },
+    {
+      "name": "routerDirection",
+      "type": "RouterDirection | undefined",
+      "description": "When using a router, it specifies the transition direction when navigating to another page using `href`.",
+      "default": "'forward'"
+    },
+    {
+      "name": "target",
+      "type": "string | undefined | undefined",
+      "description": "Specifies where to display the linked URL. Only applies when an `href` is provided. Special keywords: `\"_blank\"`, `\"_self\"`, `\"_parent\"`, `\"_top\"`."
+    },
+    {
+      "name": "type",
+      "type": "'submit' | 'reset' | 'button' | undefined",
+      "description": "The type of the button. Only used when an `onclick` or `button` property is present.",
+      "default": "'button'"
+    }
+  ]
+}

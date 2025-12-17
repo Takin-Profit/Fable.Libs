@@ -1,0 +1,26 @@
+{
+  "name": "IonNavLink",
+  "properties": [
+    {
+      "name": "component",
+      "type": "NavComponent | undefined",
+      "description": "Component to navigate to. Only used if the `routerDirection` is `\"forward\"` or `\"root\"`."
+    },
+    {
+      "name": "componentProps",
+      "type": "ComponentProps | undefined",
+      "description": "Data you want to pass to the component as props. Only used if the `\"routerDirection\"` is `\"forward\"` or `\"root\"`."
+    },
+    {
+      "name": "routerAnimation",
+      "type": "AnimationBuilder | undefined",
+      "description": "The transition animation when navigating to another page."
+    },
+    {
+      "name": "routerDirection",
+      "type": "RouterDirection | undefined",
+      "description": "The transition direction when navigating to another page.",
+      "default": "'forward'"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "name": "IonSearchbar",
+  "properties": [
+    {
+      "name": "animated",
+      "type": "boolean | undefined",
+      "description": "If `true`, enable searchbar animation.",
+      "default": "false"
+    },
+    {
+      "name": "autocapitalize",
+      "type": "string | undefined",
+      "description": "Indicates whether and how the text value should be automatically capitalized as it is entered/edited by the user. Available options: `\"off\"`, `\"none\"`, `\"on\"`, `\"sentences\"`, `\"words\"`, `\"characters\"`.",
+      "default": "'off'"
+    },
+    {
+      "name": "autocomplete",
+      "type": "AutocompleteTypes | undefined",
+      "description": "Set the input's autocomplete property.",
+      "default": "'off'"
+    },
+    {
+      "name": "autocorrect",
+      "type": "'on' | 'off' | undefined",
+      "description": "Set the input's autocorrect property.",
+      "default": "'off'"
+    },
+    {
+      "name": "cancelButtonIcon",
+      "type": "string | undefined",
+      "description": "Set the cancel button icon. Only applies to `md` mode. Defaults to `arrow-back-sharp`.",
+      "default": "config.get('backButtonIcon', arrowBackSharp) as string"
+    },
+    {
+      "name": "cancelButtonText",
+      "type": "string | undefined",
+      "description": "Set the cancel button text. Only applies to `ios` mode.",
+      "default": "'Cancel'"
+    },
+    {
+      "name": "clearIcon",
+      "type": "string | undefined",
+      "description": "Set the clear icon. Defaults to `close-circle` for `ios` and `close-sharp` for `md`."
+    },
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "debounce",
+      "type": "number | undefined",
+      "description": "Set the amount of time, in milliseconds, to wait to trigger the `ionInput` event after each keystroke."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the input.",
+      "default": "false"
+    },
+    {
+      "name": "enterkeyhint",
+      "type": "'enter' | 'done' | 'go' | 'next' | 'previous' | 'search' | 'send' | undefined",
+      "description": "A hint to the browser for which enter key to display. Possible values: `\"enter\"`, `\"done\"`, `\"go\"`, `\"next\"`, `\"previous\"`, `\"search\"`, and `\"send\"`."
+    },
+    {
+      "name": "inputmode",
+      "type": "'none' | 'text' | 'tel' | 'url' | 'email' | 'numeric' | 'decimal' | 'search' | undefined",
+      "description": "A hint to the browser for which keyboard to display. Possible values: `\"none\"`, `\"text\"`, `\"tel\"`, `\"url\"`, `\"email\"`, `\"numeric\"`, `\"decimal\"`, and `\"search\"`."
+    },
+    {
+      "name": "maxlength",
+      "type": "number | undefined",
+      "description": "This attribute specifies the maximum number of characters that the user can enter."
+    },
+    {
+      "name": "minlength",
+      "type": "number | undefined",
+      "description": "This attribute specifies the minimum number of characters that the user can enter."
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "name",
+      "type": "string | undefined",
+      "description": "If used in a form, set the name of the control, which is submitted with the form data.",
+      "default": "this.inputId"
+    },
+    {
+      "name": "onIonBlur",
+      "type": "(event: IonSearchbarCustomEvent<void>) => void | undefined",
+      "description": "Emitted when the input loses focus."
+    },
+    {
+      "name": "onIonCancel",
+      "type": "(event: IonSearchbarCustomEvent<void>) => void | undefined",
+      "description": "Emitted when the cancel button is clicked."
+    },
+    {
+      "name": "onIonChange",
+      "type": "(event: IonSearchbarCustomEvent<SearchbarChangeEventDetail>) => void | undefined",
+      "description": "The `ionChange` event is fired for `<ion-searchbar>` elements when the user modifies the element's value. Unlike the `ionInput` event, the `ionChange` event is not necessarily fired for each alteration to an element's value.  The `ionChange` event is fired when the value has been committed by the user. This can happen when the element loses focus or when the \"Enter\" key is pressed. `ionChange` can also fire when clicking the clear or cancel buttons.  This event will not emit when programmatically setting the `value` property."
+    },
+    {
+      "name": "onIonClear",
+      "type": "(event: IonSearchbarCustomEvent<void>) => void | undefined",
+      "description": "Emitted when the clear input button is clicked."
+    },
+    {
+      "name": "onIonFocus",
+      "type": "(event: IonSearchbarCustomEvent<void>) => void | undefined",
+      "description": "Emitted when the input has focus."
+    },
+    {
+      "name": "onIonInput",
+      "type": "(event: IonSearchbarCustomEvent<SearchbarInputEventDetail>) => void | undefined",
+      "description": "Emitted when the `value` of the `ion-searchbar` element has changed."
+    },
+    {
+      "name": "placeholder",
+      "type": "string | undefined",
+      "description": "Set the input's placeholder. `placeholder` can accept either plaintext or HTML as a string. To display characters normally reserved for HTML, they must be escaped. For example `<Ionic>` would become `&lt;Ionic&gt;`  For more information: [Security Documentation](https://ionicframework.com/docs/faq/security)",
+      "default": "'Search'"
+    },
+    {
+      "name": "searchIcon",
+      "type": "string | undefined",
+      "description": "The icon to use as the search icon. Defaults to `search-outline` in `ios` mode and `search-sharp` in `md` mode."
+    },
+    {
+      "name": "showCancelButton",
+      "type": "'never' | 'focus' | 'always' | undefined",
+      "description": "Sets the behavior for the cancel button. Defaults to `\"never\"`. Setting to `\"focus\"` shows the cancel button on focus. Setting to `\"never\"` hides the cancel button. Setting to `\"always\"` shows the cancel button regardless of focus state.",
+      "default": "'never'"
+    },
+    {
+      "name": "showClearButton",
+      "type": "'never' | 'focus' | 'always' | undefined",
+      "description": "Sets the behavior for the clear button. Defaults to `\"focus\"`. Setting to `\"focus\"` shows the clear button on focus if the input is not empty. Setting to `\"never\"` hides the clear button. Setting to `\"always\"` shows the clear button regardless of focus state, but only if the input is not empty.",
+      "default": "'always'"
+    },
+    {
+      "name": "spellcheck",
+      "type": "boolean | undefined",
+      "description": "If `true`, enable spellcheck on the input.",
+      "default": "false"
+    },
+    {
+      "name": "type",
+      "type": "'text' | 'password' | 'email' | 'number' | 'search' | 'tel' | 'url' | undefined",
+      "description": "Set the type of the input.",
+      "default": "'search'"
+    },
+    {
+      "name": "value",
+      "type": "string | null | undefined",
+      "description": "the value of the searchbar.",
+      "default": "''"
+    }
+  ]
+}

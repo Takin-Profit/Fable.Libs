@@ -1,0 +1,38 @@
+{
+  "name": "IonMenuButton",
+  "properties": [
+    {
+      "name": "autoHide",
+      "type": "boolean | undefined",
+      "description": "Automatically hides the menu button when the corresponding menu is not active",
+      "default": "true"
+    },
+    {
+      "name": "color",
+      "type": "Color | undefined",
+      "description": "The color to use from your application's color palette. Default options are: `\"primary\"`, `\"secondary\"`, `\"tertiary\"`, `\"success\"`, `\"warning\"`, `\"danger\"`, `\"light\"`, `\"medium\"`, and `\"dark\"`. For more information on colors, see [theming](/docs/theming/basics)."
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the user cannot interact with the menu button.",
+      "default": "false"
+    },
+    {
+      "name": "menu",
+      "type": "string | undefined",
+      "description": "Optional property that maps to a Menu's `menuId` prop. Can also be `start` or `end` for the menu side. This is used to find the correct menu to toggle"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "type",
+      "type": "'submit' | 'reset' | 'button' | undefined",
+      "description": "The type of the button.",
+      "default": "'button'"
+    }
+  ]
+}

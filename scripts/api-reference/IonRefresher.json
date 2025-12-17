@@ -1,0 +1,61 @@
+{
+  "name": "IonRefresher",
+  "properties": [
+    {
+      "name": "closeDuration",
+      "type": "string | undefined",
+      "description": "Time it takes to close the refresher. Does not apply when the refresher content uses a spinner, enabling the native refresher.",
+      "default": "'280ms'"
+    },
+    {
+      "name": "disabled",
+      "type": "boolean | undefined",
+      "description": "If `true`, the refresher will be hidden.",
+      "default": "false"
+    },
+    {
+      "name": "mode",
+      "type": "\"ios\" | \"md\" | undefined",
+      "description": "The mode determines which platform styles to use."
+    },
+    {
+      "name": "onIonPull",
+      "type": "(event: IonRefresherCustomEvent<void>) => void | undefined",
+      "description": "Emitted while the user is pulling down the content and exposing the refresher."
+    },
+    {
+      "name": "onIonRefresh",
+      "type": "(event: IonRefresherCustomEvent<RefresherEventDetail>) => void | undefined",
+      "description": "Emitted when the user lets go of the content and has pulled down further than the `pullMin` or pulls the content down and exceeds the pullMax. Updates the refresher state to `refreshing`. The `complete()` method should be called when the async operation has completed."
+    },
+    {
+      "name": "onIonStart",
+      "type": "(event: IonRefresherCustomEvent<void>) => void | undefined",
+      "description": "Emitted when the user begins to start pulling down."
+    },
+    {
+      "name": "pullFactor",
+      "type": "number | undefined",
+      "description": "How much to multiply the pull speed by. To slow the pull animation down, pass a number less than `1`. To speed up the pull, pass a number greater than `1`. The default value is `1` which is equal to the speed of the cursor. If a negative value is passed in, the factor will be `1` instead.  For example: If the value passed is `1.2` and the content is dragged by `10` pixels, instead of `10` pixels the content will be pulled by `12` pixels (an increase of 20 percent). If the value passed is `0.8`, the dragged amount will be `8` pixels, less than the amount the cursor has moved.  Does not apply when the refresher content uses a spinner, enabling the native refresher.",
+      "default": "1"
+    },
+    {
+      "name": "pullMax",
+      "type": "number | undefined",
+      "description": "The maximum distance of the pull until the refresher will automatically go into the `refreshing` state. Defaults to the result of `pullMin + 60`. Does not apply when  the refresher content uses a spinner, enabling the native refresher.",
+      "default": "this.pullMin + 60"
+    },
+    {
+      "name": "pullMin",
+      "type": "number | undefined",
+      "description": "The minimum distance the user must pull down until the refresher will go into the `refreshing` state. Does not apply when the refresher content uses a spinner, enabling the native refresher.",
+      "default": "60"
+    },
+    {
+      "name": "snapbackDuration",
+      "type": "string | undefined",
+      "description": "Time it takes the refresher to snap back to the `refreshing` state. Does not apply when the refresher content uses a spinner, enabling the native refresher.",
+      "default": "'280ms'"
+    }
+  ]
+}
