@@ -1,0 +1,45 @@
+# Bun Configuration for TakinProfit.Fable.Solid.Ionic
+
+[test]
+# Test discovery root - exclude e2e tests (use Playwright for those)
+root = "tests"
+
+# Preload global test setup
+preload = ["./tests/setup.ts"]
+
+# Default timeout for each test (10 seconds)
+timeout = 10000
+
+# Enable coverage by default
+coverage = true
+
+# Coverage reporters (text for console, lcov for CI)
+coverageReporter = ["text", "lcov"]
+
+# Coverage output directory
+coverageDir = "./coverage"
+
+# Skip test files from coverage calculation
+coverageSkipTestFiles = true
+
+# Ignore patterns for coverage
+coveragePathIgnorePatterns = [
+  "**/node_modules/**",
+  "**/bin/**",
+  "**/obj/**",
+  "**/*.test.ts",
+  "**/*.spec.ts",
+  "**/tests/**",
+  "**/*.config.ts",
+  "**/*.config.js"
+]
+
+# Coverage thresholds (enforces minimum coverage)
+[test.coverageThreshold]
+lines = 0.80        # 80% line coverage required
+functions = 0.75    # 75% function coverage required
+statements = 0.80   # 80% statement coverage required
+
+# JUnit reporter for CI/CD
+[test.reporter]
+junit = "./test-results/junit.xml"

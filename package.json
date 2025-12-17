@@ -7,7 +7,12 @@
   "scripts": {
     "build": "bun run fable",
     "dev": "bun run fable --watch",
-    "test": "bun test",
+    "test": "bun test tests/unit tests/integration",
+    "test:unit": "bun test tests/unit",
+    "test:integration": "bun test tests/integration",
+    "test:e2e": "playwright test",
+    "test:coverage": "bun test tests/unit tests/integration --coverage",
+    "test:watch": "bun test tests/unit tests/integration --watch",
     "example:verify": "cd example && bun verify.ts",
     "example:dev": "cd example && bun run dev",
     "example:install": "cd example && bun install"
@@ -18,6 +23,7 @@
     "solid-js": "^1.9.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.57.0",
     "@types/bun": "latest",
     "typescript": "^5.0.0"
   },

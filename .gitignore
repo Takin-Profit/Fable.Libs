@@ -39,6 +39,9 @@ Thumbs.db
 
 # Test coverage
 coverage/
+test-results/
+playwright-report/
+.playwright/
 
 # Temporary files
 *.tmp
