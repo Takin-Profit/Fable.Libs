@@ -160,28 +160,3 @@ type IonIconBuilder() =
     [<CustomOperation("ariaHidden")>]
     member _.AriaHidden(state: BuilderState, value: bool) =
         BuilderState.addAttr "aria-hidden" (if value then "true" else "false") state
-
-// ============================================================================
-// ION MODULE - PUBLIC API
-// ============================================================================
-
-/// Main Ion module exposing all component builders
-[<RequireQualifiedAccess>]
-module Ion =
-    /// ion-app: Root application container
-    let app = IonAppBuilder()
-
-    /// ion-content: Scrollable content container
-    let content = IonContentBuilder()
-
-    /// ion-button: Interactive button component
-    let button = IonButtonBuilder()
-
-    /// ion-text: Styled text container
-    let text = IonTextBuilder()
-
-    /// ion-badge: Notification badge
-    let badge = IonBadgeBuilder()
-
-    /// ion-icon: Icon component
-    let icon = IonIconBuilder()

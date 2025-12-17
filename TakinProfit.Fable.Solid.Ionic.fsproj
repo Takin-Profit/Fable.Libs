@@ -32,9 +32,9 @@
     <Compile Include="src/Components/App.fs" />
 
     <!-- Phase 2: Layout & Navigation -->
-    <!-- <Compile Include="src/Components/Navigation.fs" /> -->
-    <!-- <Compile Include="src/Components/Buttons.fs" /> -->
+    <Compile Include="src/Components/Navigation.fs" />
     <!-- <Compile Include="src/Components/Layout.fs" /> -->
+    <!-- <Compile Include="src/Components/Cards.fs" /> -->
 
     <!-- Phase 3: Lists & Items -->
     <!-- <Compile Include="src/Components/Lists.fs" /> -->
@@ -55,11 +55,10 @@
     <!-- <Compile Include="src/Components/Tabs.fs" /> -->
 
     <!-- Phase 8: Remaining Components -->
-    <!-- <Compile Include="src/Components/Cards.fs" /> -->
     <!-- <Compile Include="src/Components/Misc.fs" /> -->
 
     <!-- Main Ion Module (re-exports all builders) -->
-    <!-- <Compile Include="src/Ion.fs" /> -->
+    <Compile Include="src/Ion.fs" />
   </ItemGroup>
 
   <ItemGroup>
