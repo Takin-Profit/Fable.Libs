@@ -1,0 +1,36 @@
+{
+  "name": "takinprofit-fable-solid-ionic",
+  "version": "0.1.0",
+  "description": "F# bindings for Ionic Framework using Fable and Solid.js",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run fable",
+    "dev": "bun run fable --watch",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@ionic/core": "^8.4.0",
+    "ionicons": "^7.4.0",
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "fsharp",
+    "fable",
+    "ionic",
+    "solid",
+    "solidjs",
+    "mobile",
+    "ui"
+  ],
+  "author": "TakinProfit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/takinprofit/Fable.Solid.Ionic"
+  }
+}

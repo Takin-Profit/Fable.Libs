@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NullableContextOptions>disable</NullableContextOptions>
+    <NoWarn>FS3261;FS0340;FS1198</NoWarn>
+    <WarnAsError>false</WarnAsError>
+
+    <!-- NuGet Package Metadata -->
+    <PackageId>TakinProfit.Fable.Solid.Ionic</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>TakinProfit</Authors>
+    <Description>F# bindings for Ionic Framework using Fable and Solid.js with Computation Expressions</Description>
+    <PackageTags>fsharp;fable;ionic;solid;solidjs;mobile;ui;computation-expressions</PackageTags>
+    <RepositoryUrl>https://github.com/takinprofit/Fable.Solid.Ionic</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Core Infrastructure (Phase 1) -->
+    <Compile Include="src/Core.fs" />
+    <Compile Include="src/Types.fs" />
+    <Compile Include="src/Builder.fs" />
+    <Compile Include="src/Solid.fs" />
+
+    <!-- Generated Ionicons (Phase 1) -->
+    <Compile Include="src/Ionicons.g.fs" />
+
+    <!-- Component Modules (will be added incrementally) -->
+    <!-- Phase 1 Components -->
+    <Compile Include="src/Components/App.fs" />
+
+    <!-- Phase 2: Layout & Navigation -->
+    <!-- <Compile Include="src/Components/Navigation.fs" /> -->
+    <!-- <Compile Include="src/Components/Buttons.fs" /> -->
+    <!-- <Compile Include="src/Components/Layout.fs" /> -->
+
+    <!-- Phase 3: Lists & Items -->
+    <!-- <Compile Include="src/Components/Lists.fs" /> -->
+
+    <!-- Phase 4: Forms -->
+    <!-- <Compile Include="src/Components/Forms.fs" /> -->
+
+    <!-- Phase 5: Overlays -->
+    <!-- <Compile Include="src/Components/Overlays.fs" /> -->
+    <!-- <Compile Include="src/Controllers.fs" /> -->
+
+    <!-- Phase 6: Progress & Media -->
+    <!-- <Compile Include="src/Components/Progress.fs" /> -->
+    <!-- <Compile Include="src/Components/Media.fs" /> -->
+
+    <!-- Phase 7: Router & Tabs -->
+    <!-- <Compile Include="src/Components/Router.fs" /> -->
+    <!-- <Compile Include="src/Components/Tabs.fs" /> -->
+
+    <!-- Phase 8: Remaining Components -->
+    <!-- <Compile Include="src/Components/Cards.fs" /> -->
+    <!-- <Compile Include="src/Components/Misc.fs" /> -->
+
+    <!-- Main Ion Module (re-exports all builders) -->
+    <!-- <Compile Include="src/Ion.fs" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="4.*" />
+    <PackageReference Include="Fable.Browser.Dom" Version="2.*" />
+    <PackageReference Include="Fable.Solid" Version="1.0.0-beta-004" />
+  </ItemGroup>
+
+  <!-- Optional: Icon generation step -->
+  <!-- <Target Name="GenerateIcons" BeforeTargets="BeforeBuild">
+    <Exec Command="dotnet fsi scripts/GenerateIcons.fsx" />
+  </Target> -->
+
+</Project>
