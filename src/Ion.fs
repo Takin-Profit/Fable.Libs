@@ -50,3 +50,35 @@ module Ion =
 
     /// ion-menu-button: Menu toggle button
     let menuButton = IonMenuButtonBuilder()
+
+    // ========================================================================
+    // PHASE 2: Layout Components
+    // ========================================================================
+
+    /// ion-grid: Flexbox grid container
+    let grid = IonGridBuilder()
+
+    /// ion-row: Horizontal group of columns
+    let row = IonRowBuilder()
+
+    /// ion-col: Grid column with responsive sizing
+    let col = IonColBuilder()
+
+    // ========================================================================
+    // PHASE 2: Card Components
+    // ========================================================================
+
+    /// ion-card: Content container with shadow
+    let card = IonCardBuilder()
+
+    /// ion-card-header: Card header section
+    let cardHeader = IonCardHeaderBuilder()
+
+    /// ion-card-title: Card title text
+    let cardTitle = IonCardTitleBuilder()
+
+    /// ion-card-subtitle: Card subtitle text
+    let cardSubtitle = IonCardSubtitleBuilder()
+
+    /// ion-card-content: Card content area
+    let cardContent = IonCardContentBuilder()
