@@ -36,9 +36,9 @@ coveragePathIgnorePatterns = [
 
 # Coverage thresholds (enforces minimum coverage)
 [test.coverageThreshold]
-lines = 0.80        # 80% line coverage required
-functions = 0.75    # 75% function coverage required
-statements = 0.80   # 80% statement coverage required
+line = 0.80        # 80% line coverage required
+function = 0.75    # 75% function coverage required
+statement = 0.80   # 80% statement coverage required
 
 # JUnit reporter for CI/CD
 [test.reporter]
