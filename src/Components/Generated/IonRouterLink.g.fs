@@ -43,6 +43,11 @@ type IonRouterLinkBuilder() =
         state.Attrs.Add("router-direction", box value)
         state
 
+    [<CustomOperation("routerDirectionStr")>]
+    member _.RouterDirectionStr(state: BuilderState, value: string) =
+        state.Attrs.Add("router-direction", box value)
+        state
+
     /// Specifies where to display the linked URL. Only applies when an `href` is provid
     [<CustomOperation("target")>]
     member _.Target(state: BuilderState, value: string) =

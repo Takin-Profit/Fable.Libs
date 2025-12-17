@@ -48,6 +48,11 @@ type IonBackButtonBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// When using a router, it specifies the transition animation when navigating to an
     [<CustomOperation("routerAnimation")>]
     member _.RouterAnimation(state: BuilderState, value: obj) =

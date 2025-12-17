@@ -99,6 +99,11 @@ type IonActionSheetBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Subtitle for the action sheet.
     [<CustomOperation("subHeader")>]
     member _.SubHeader(state: BuilderState, value: string) =

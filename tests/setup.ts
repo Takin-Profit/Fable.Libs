@@ -1,38 +1,21 @@
-// Global test setup for TakinProfit.Fable.Solid.Ionic
-import { beforeAll, afterAll } from "bun:test";
+// Global test setup for Bun tests
+// Sets up jsdom for DOM testing
 
-// Global setup - runs once before all tests
-beforeAll(() => {
-  console.log("🧪 Initializing test environment...");
+import { JSDOM } from "jsdom";
 
-  // Mock browser APIs that Ionic/Solid might need
-  if (typeof global.customElements === "undefined") {
-    (global as any).customElements = {
-      define: () => {},
-      get: () => undefined,
-      whenDefined: () => Promise.resolve()
-    };
-  }
-
-  // Mock window.matchMedia for responsive tests
-  if (typeof global.matchMedia === "undefined") {
-    (global as any).matchMedia = (query: string) => ({
-      matches: false,
-      media: query,
-      onchange: null,
-      addListener: () => {},
-      removeListener: () => {},
-      addEventListener: () => {},
-      removeEventListener: () => {},
-      dispatchEvent: () => true
-    });
-  }
-
-  // Set test environment
-  process.env.NODE_ENV = "test";
+// Create a basic DOM environment
+const dom = new JSDOM("<!DOCTYPE html><html><body></body></html>", {
+  url: "http://localhost",
+  pretendToBeVisual: true,
 });
 
-// Global teardown - runs once after all tests
-afterAll(() => {
-  console.log("✅ Test environment cleanup complete");
-});
+// Set global DOM objects
+globalThis.document = dom.window.document;
+globalThis.window = dom.window as unknown as Window & typeof globalThis;
+globalThis.HTMLElement = dom.window.HTMLElement;
+globalThis.Element = dom.window.Element;
+globalThis.Node = dom.window.Node;
+globalThis.Text = dom.window.Text;
+
+// Console log for debugging
+console.log("✓ Test environment initialized with jsdom");

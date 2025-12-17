@@ -118,6 +118,11 @@ type IonToastBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The starting position of the toast on the screen. Can be tweaked further using t
     [<CustomOperation("position")>]
     member _.Position(state: BuilderState, value: string) =

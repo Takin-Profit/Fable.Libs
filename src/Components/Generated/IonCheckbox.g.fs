@@ -20,12 +20,12 @@ type IonCheckboxBuilder() =
         state
 
     /// If `true`, the checkbox is selected.
-    [<CustomOperation("checked")>]
+    [<CustomOperation("checked'")>]
     member _.Checked(state: BuilderState, value: bool) =
         state.Attrs.Add("checked", box value)
         state
 
-    [<CustomOperation("checked'")>]
+    [<CustomOperation("checked''")>]
     member _.CheckedReactive(state: BuilderState, accessor: unit -> bool) =
         state.Attrs.Add("checked", box accessor)
         state
@@ -85,6 +85,11 @@ type IonCheckboxBuilder() =
     /// The mode determines which platform styles to use.
     [<CustomOperation("mode")>]
     member _.Mode(state: BuilderState, value: IonMode) =
+        state.Attrs.Add("mode", box value)
+        state
+
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
         state.Attrs.Add("mode", box value)
         state
 

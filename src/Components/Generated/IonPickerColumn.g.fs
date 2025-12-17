@@ -36,6 +36,11 @@ type IonPickerColumnBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The selected option in the picker.
     [<CustomOperation("value")>]
     member _.Value(state: BuilderState, value: float) =

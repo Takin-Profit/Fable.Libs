@@ -137,6 +137,9 @@ module Ion =
     /// ion-select: Dropdown select with multiple interface options
     let select = IonSelectBuilder()
 
+    /// ion-select-modal: Modal used by ion-select for interface="action-sheet"
+    let selectModal = IonSelectModalBuilder()
+
     /// ion-select-option: Option item within a select
     let selectOption = IonSelectOptionBuilder()
 

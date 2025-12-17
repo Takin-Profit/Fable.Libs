@@ -105,6 +105,11 @@ type IonPickerLegacyBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, a backdrop will be displayed behind the picker.
     [<CustomOperation("showBackdrop")>]
     member _.ShowBackdrop(state: BuilderState, value: bool) =

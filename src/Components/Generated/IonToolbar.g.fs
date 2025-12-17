@@ -25,6 +25,11 @@ type IonToolbarBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Slot: end - Content is placed to the right of the toolbar text in LTR, and to the left in RTL.
     /// Usage: Add slot="end" attribute to child element
     [<CustomOperation("slotEnd")>]

@@ -36,6 +36,11 @@ type IonRefresherBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// How much to multiply the pull speed by. To slow the pull animation down, pass a 
     [<CustomOperation("pullFactor")>]
     member _.PullFactor(state: BuilderState, value: float) =

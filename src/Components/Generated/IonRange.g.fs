@@ -83,6 +83,11 @@ type IonRangeBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The name of the control, which is submitted with the form data.
     [<CustomOperation("name")>]
     member _.Name(state: BuilderState, value: string) =

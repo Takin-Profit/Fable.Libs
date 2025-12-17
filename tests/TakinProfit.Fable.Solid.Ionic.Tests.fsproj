@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Bun Test Bindings -->
+    <Compile Include="Bun.Test.fs" />
+
+    <!-- Unit Tests - Builders -->
+    <Compile Include="unit/builders/Minimal.test.fs" />
+    <Compile Include="unit/builders/Button.test.fs" />
+    <Compile Include="unit/builders/Icon.test.fs" />
+    <Compile Include="unit/builders/Navigation.test.fs" />
+    <Compile Include="unit/builders/FormControls.test.fs" />
+    <Compile Include="unit/builders/LayoutDisplay.test.fs" />
+    <Compile Include="unit/builders/Overlays.test.fs" />
+    <Compile Include="unit/builders/FabTabs.test.fs" />
+    <Compile Include="unit/builders/MenuListAdvanced.test.fs" />
+    <Compile Include="unit/builders/ScrollRouter.test.fs" />
+    <Compile Include="unit/builders/DateTime.test.fs" />
+    <Compile Include="unit/builders/Pickers.test.fs" />
+
+    <!-- Generated Unit Tests -->
+    <Compile Include="unit/builders/generated/*.test.fs" />
+
+    <!-- Unit Tests - Types (future) -->
+    <!-- <Compile Include="unit/types/*.fs" /> -->
+
+    <!-- E2E Tests (future) -->
+    <!-- <Compile Include="e2e/*.fs" /> -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="4.*" />
+    <PackageReference Include="Fable.Browser.Dom" Version="2.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Reference the main library -->
+    <ProjectReference Include="../TakinProfit.Fable.Solid.Ionic.fsproj" />
+  </ItemGroup>
+
+</Project>

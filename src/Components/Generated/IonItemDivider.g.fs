@@ -25,6 +25,11 @@ type IonItemDividerBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// When it's set to `true`, the item-divider will stay visible when it reaches the 
     [<CustomOperation("sticky")>]
     member _.Sticky(state: BuilderState, value: bool) =

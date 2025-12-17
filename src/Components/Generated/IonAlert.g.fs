@@ -111,6 +111,11 @@ type IonAlertBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The subtitle in the heading of the alert. Displayed under the title.
     [<CustomOperation("subHeader")>]
     member _.SubHeader(state: BuilderState, value: string) =

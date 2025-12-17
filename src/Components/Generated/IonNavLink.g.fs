@@ -14,7 +14,7 @@ type IonNavLinkBuilder() =
     inherit IonBuilderBase("ion-nav-link")
 
     /// Component to navigate to. Only used if the `routerDirection` is `"forward"` or `
-    [<CustomOperation("component")>]
+    [<CustomOperation("component'")>]
     member _.Component(state: BuilderState, value: Browser.Types.HTMLElement) =
         state.Attrs.Add("component", box value)
         state
@@ -34,5 +34,10 @@ type IonNavLinkBuilder() =
     /// The transition direction when navigating to another page.
     [<CustomOperation("routerDirection")>]
     member _.RouterDirection(state: BuilderState, value: RouterDirection) =
+        state.Attrs.Add("router-direction", box value)
+        state
+
+    [<CustomOperation("routerDirectionStr")>]
+    member _.RouterDirectionStr(state: BuilderState, value: string) =
         state.Attrs.Add("router-direction", box value)
         state

@@ -31,6 +31,11 @@ type IonInputPasswordToggleBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The icon that can be used to represent showing a password. If not set, the "eye"
     [<CustomOperation("showIcon")>]
     member _.ShowIcon(state: BuilderState, value: string) =

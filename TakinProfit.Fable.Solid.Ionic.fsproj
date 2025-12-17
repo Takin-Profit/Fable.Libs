@@ -22,7 +22,6 @@
     <Compile Include="src/Core.fs" />
     <Compile Include="src/Types.fs" />
     <Compile Include="src/Builder.fs" />
-    <Compile Include="src/Solid.fs" />
 
     <!-- Generated Ionicons (Phase 1) -->
     <Compile Include="src/Ionicons.g.fs" />

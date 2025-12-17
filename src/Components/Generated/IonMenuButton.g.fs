@@ -53,6 +53,11 @@ type IonMenuButtonBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The type of the button.
     [<CustomOperation("type'")>]
     member _.Type(state: BuilderState, value: string) =

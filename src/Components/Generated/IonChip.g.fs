@@ -36,6 +36,11 @@ type IonChipBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Display an outline style button.
     [<CustomOperation("outline")>]
     member _.Outline(state: BuilderState, value: bool) =

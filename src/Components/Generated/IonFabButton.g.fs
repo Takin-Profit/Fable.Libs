@@ -65,6 +65,11 @@ type IonFabButtonBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Specifies the relationship of the target object to the link object. The value is
     [<CustomOperation("rel")>]
     member _.Rel(state: BuilderState, value: string) =
@@ -80,6 +85,11 @@ type IonFabButtonBuilder() =
     /// When using a router, it specifies the transition direction when navigating to an
     [<CustomOperation("routerDirection")>]
     member _.RouterDirection(state: BuilderState, value: RouterDirection) =
+        state.Attrs.Add("router-direction", box value)
+        state
+
+    [<CustomOperation("routerDirectionStr")>]
+    member _.RouterDirectionStr(state: BuilderState, value: string) =
         state.Attrs.Add("router-direction", box value)
         state
 

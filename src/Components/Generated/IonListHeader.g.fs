@@ -30,3 +30,8 @@ type IonListHeaderBuilder() =
     member _.Mode(state: BuilderState, value: IonMode) =
         state.Attrs.Add("mode", box value)
         state
+
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state

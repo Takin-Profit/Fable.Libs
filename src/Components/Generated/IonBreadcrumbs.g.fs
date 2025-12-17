@@ -43,6 +43,11 @@ type IonBreadcrumbsBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Emitted when the collapsed indicator is clicked on.
     [<CustomOperation("onIonCollapsedClick")>]
     member _.OnIonCollapsedClick(state: BuilderState, handler: (CustomEvent<BreadcrumbCollapsedClickEventDetail> -> unit)) =

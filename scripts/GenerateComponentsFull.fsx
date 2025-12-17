@@ -134,7 +134,11 @@ let fsharpKeywords =
           "public"
           "private"
           "internal"
-          "global" ]
+          "global"
+          // Special keywords that require escaping for computation expressions
+          "fixed"
+          "checked"
+          "component" ]
 
 let escapeName (name: string) =
     if fsharpKeywords.Contains name then name + "'" else name
@@ -244,6 +248,33 @@ let mapEventDetailType (detail: string) : string =
 // CODE GENERATION
 // ============================================================================
 
+/// Enum types that should have string overloads
+let enumTypes =
+    Set.ofList
+        [ "IonMode"
+          "IonColor"
+          "IonSize"
+          "IonFill"
+          "ButtonExpand"
+          "ButtonShape"
+          "HandleBehavior"
+          "RouterDirection"
+          "IonSlot"
+          "LabelPlacement"
+          "InputType"
+          "SpinnerName"
+          "ToastPosition"
+          "SelectInterface"
+          "AlertButtonRole"
+          "Justification"
+          "AnimationDirection"
+          "TextAlign"
+          "ListLines"
+          "ItemLines"
+          "SegmentButtonLayout"
+          "PopoverSize"
+          "SearchbarType" ]
+
 /// Generate property custom operation
 let generateProp (prop: PropInfo) : string list =
     let opName = escapeName (toCamelCase prop.name)
@@ -259,16 +290,28 @@ let generateProp (prop: PropInfo) : string list =
           "        state"
           "" ]
 
+    // Add string overload for enum types (with different operation name for Fable compatibility)
+    let withStringOverload =
+        if enumTypes.Contains fsharpType then
+            lines
+            @ [ sprintf "    [<CustomOperation(\"%sStr\")>]" opName
+                sprintf "    member _.%sStr(state: BuilderState, value: string) =" methodName
+                sprintf "        state.Attrs.Add(\"%s\", box value)" attrName
+                "        state"
+                "" ]
+        else
+            lines
+
     // Add reactive variant for bool/color
     if fsharpType = "bool" || fsharpType = "IonColor" then
-        lines
+        withStringOverload
         @ [ sprintf "    [<CustomOperation(\"%s'\")>]" opName
             sprintf "    member _.%sReactive(state: BuilderState, accessor: unit -> %s) =" methodName fsharpType
             sprintf "        state.Attrs.Add(\"%s\", box accessor)" attrName
             "        state"
             "" ]
     else
-        lines
+        withStringOverload
 
 /// Generate event custom operation
 let generateEvent (event: EventInfo) : string list =

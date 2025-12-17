@@ -25,6 +25,11 @@ type IonFooterBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, the footer will be translucent. Only applies when the mode is `"ios"`
     [<CustomOperation("translucent")>]
     member _.Translucent(state: BuilderState, value: bool) =

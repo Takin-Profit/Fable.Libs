@@ -36,6 +36,11 @@ type IonSegmentBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, the segment buttons will overflow and the user can swipe to see them.
     [<CustomOperation("scrollable")>]
     member _.Scrollable(state: BuilderState, value: bool) =

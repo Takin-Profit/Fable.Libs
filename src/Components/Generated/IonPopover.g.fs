@@ -53,7 +53,7 @@ type IonPopoverBuilder() =
         state
 
     /// The component to display inside of the popover. You only need to use this if you
-    [<CustomOperation("component")>]
+    [<CustomOperation("component'")>]
     member _.Component(state: BuilderState, value: Browser.Types.HTMLElement) =
         state.Attrs.Add("component", box value)
         state
@@ -146,6 +146,11 @@ type IonPopoverBuilder() =
     /// The mode determines which platform styles to use.
     [<CustomOperation("mode")>]
     member _.Mode(state: BuilderState, value: IonMode) =
+        state.Attrs.Add("mode", box value)
+        state
+
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
         state.Attrs.Add("mode", box value)
         state
 

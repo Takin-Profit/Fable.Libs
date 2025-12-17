@@ -182,6 +182,11 @@ type IonInputBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, the user can enter more than one value. This attribute applies when t
     [<CustomOperation("multiple")>]
     member _.Multiple(state: BuilderState, value: bool) =
@@ -236,6 +241,11 @@ type IonInputBuilder() =
     /// The shape of the input. If "round" it will have an increased border radius.
     [<CustomOperation("shape")>]
     member _.Shape(state: BuilderState, value: ButtonShape) =
+        state.Attrs.Add("shape", box value)
+        state
+
+    [<CustomOperation("shapeStr")>]
+    member _.ShapeStr(state: BuilderState, value: string) =
         state.Attrs.Add("shape", box value)
         state
 

@@ -120,6 +120,11 @@ type IonDatetimeBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Values used to create the list of selectable months. By default the month values
     [<CustomOperation("monthValues")>]
     member _.MonthValues(state: BuilderState, value: float) =

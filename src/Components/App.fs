@@ -63,20 +63,29 @@ type IonButtonBuilder() =
     member _.Fill(state: BuilderState, value: IonFill) =
         BuilderState.addAttr "fill" (Core.enumToLower value) state
 
-    /// Set button size
+    /// Set button size (type-safe enum version)
     [<CustomOperation("size")>]
     member _.Size(state: BuilderState, value: IonSize) =
         BuilderState.addAttr "size" (Core.enumToLower value) state
+
+    /// Set button size (string version for flexibility)
+    [<CustomOperation("sizeStr")>]
+    member _.SizeStr(state: BuilderState, value: string) = BuilderState.addAttr "size" value state
 
     /// Set button expand mode (full width)
     [<CustomOperation("expand")>]
     member _.Expand(state: BuilderState, value: ButtonExpand) =
         BuilderState.addAttr "expand" (Core.enumToLower value) state
 
-    /// Set button shape
+    /// Set button shape (type-safe enum version)
     [<CustomOperation("shape")>]
     member _.Shape(state: BuilderState, value: ButtonShape) =
         BuilderState.addAttr "shape" (Core.enumToLower value) state
+
+    /// Set button shape (string version for flexibility)
+    [<CustomOperation("shapeStr")>]
+    member _.ShapeStr(state: BuilderState, value: string) =
+        BuilderState.addAttr "shape" value state
 
     /// Set button type attribute
     [<CustomOperation("type'")>]
@@ -138,10 +147,14 @@ type IonIconBuilder() =
     [<CustomOperation("src")>]
     member _.Src(state: BuilderState, value: string) = BuilderState.addAttr "src" value state
 
-    /// Set icon size
+    /// Set icon size (type-safe enum version)
     [<CustomOperation("size")>]
     member _.Size(state: BuilderState, value: IonSize) =
         BuilderState.addAttr "size" (Core.enumToLower value) state
+
+    /// Set icon size (string version for flexibility)
+    [<CustomOperation("sizeStr")>]
+    member _.SizeStr(state: BuilderState, value: string) = BuilderState.addAttr "size" value state
 
     /// Set icon for iOS platform
     [<CustomOperation("ios")>]

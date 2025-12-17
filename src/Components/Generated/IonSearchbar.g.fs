@@ -113,6 +113,11 @@ type IonSearchbarBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If used in a form, set the name of the control, which is submitted with the form
     [<CustomOperation("name")>]
     member _.Name(state: BuilderState, value: string) =

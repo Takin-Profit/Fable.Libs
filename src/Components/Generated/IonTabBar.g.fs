@@ -25,6 +25,11 @@ type IonTabBarBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The selected tab component
     [<CustomOperation("selectedTab")>]
     member _.SelectedTab(state: BuilderState, value: string) =

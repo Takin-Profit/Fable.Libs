@@ -30,6 +30,11 @@ type IonAccordionBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, the accordion cannot be interacted with, but does not alter the opaci
     [<CustomOperation("readonly")>]
     member _.Readonly(state: BuilderState, value: bool) =

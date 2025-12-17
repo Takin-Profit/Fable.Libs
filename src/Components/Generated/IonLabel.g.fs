@@ -25,6 +25,11 @@ type IonLabelBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The position determines where and how the label behaves inside an item.
     [<CustomOperation("position")>]
     member _.Position(state: BuilderState, value: string) =

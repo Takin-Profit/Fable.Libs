@@ -14,7 +14,7 @@ type IonTabBuilder() =
     inherit IonBuilderBase("ion-tab")
 
     /// The component to display inside of the tab.
-    [<CustomOperation("component")>]
+    [<CustomOperation("component'")>]
     member _.Component(state: BuilderState, value: Browser.Types.HTMLElement) =
         state.Attrs.Add("component", box value)
         state

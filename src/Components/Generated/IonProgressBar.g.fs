@@ -31,6 +31,11 @@ type IonProgressBarBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If true, reverse the progress bar direction.
     [<CustomOperation("reversed")>]
     member _.Reversed(state: BuilderState, value: bool) =

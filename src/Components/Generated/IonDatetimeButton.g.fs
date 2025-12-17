@@ -42,6 +42,11 @@ type IonDatetimeButtonBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Slot: date-target - Content displayed inside of the date button.
     /// Usage: Add slot="date-target" attribute to child element
     [<CustomOperation("slotDateTarget")>]

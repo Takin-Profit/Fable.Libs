@@ -26,7 +26,7 @@ type IonRouteBuilder() =
         state
 
     /// Name of the component to load/select in the navigation outlet (`ion-tabs`, `ion-
-    [<CustomOperation("component")>]
+    [<CustomOperation("component'")>]
     member _.Component(state: BuilderState, value: string) =
         state.Attrs.Add("component", box value)
         state

@@ -14,12 +14,12 @@ type IonGridBuilder() =
     inherit IonBuilderBase("ion-grid")
 
     /// If `true`, the grid will have a fixed width based on the screen size.
-    [<CustomOperation("fixed")>]
+    [<CustomOperation("fixed'")>]
     member _.Fixed(state: BuilderState, value: bool) =
         state.Attrs.Add("fixed", box value)
         state
 
-    [<CustomOperation("fixed'")>]
+    [<CustomOperation("fixed''")>]
     member _.FixedReactive(state: BuilderState, accessor: unit -> bool) =
         state.Attrs.Add("fixed", box accessor)
         state

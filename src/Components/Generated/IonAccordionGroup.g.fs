@@ -47,6 +47,11 @@ type IonAccordionGroupBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, the accordion group can have multiple accordion components expanded a
     [<CustomOperation("multiple")>]
     member _.Multiple(state: BuilderState, value: bool) =

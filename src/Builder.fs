@@ -15,6 +15,9 @@ type IonBuilder<'T>(tagName: string) =
     /// Start with empty state
     member _.Zero() = BuilderState.empty ()
 
+    /// Yield unit (for sequencing after custom operations)
+    member _.Yield(_: unit) = BuilderState.empty ()
+
     /// Yield existing state
     member _.Yield(state: BuilderState) = state
 
@@ -45,8 +48,13 @@ type IonBuilder<'T>(tagName: string) =
 
         state
 
-    /// Combine two states
-    member _.Combine(state1: BuilderState, state2: BuilderState) = BuilderState.combine state1 state2
+    /// Combine two states - second argument is delayed
+    member _.Combine(state1: BuilderState, state2: unit -> BuilderState) = BuilderState.combine state1 (state2 ())
+
+    /// For method required by custom operations - sequences operations together
+    /// When F# sees: builder { customOp1 arg1; customOp2 arg2 }
+    /// it uses For to sequence the custom operations
+    member _.For(state: BuilderState, fn: unit -> BuilderState) = BuilderState.combine state (fn ())
 
     /// Delay computation
     member _.Delay(f: unit -> BuilderState) = f
@@ -55,30 +63,42 @@ type IonBuilder<'T>(tagName: string) =
     member _.Run(f: unit -> BuilderState) =
         let state = f ()
 
-        // Convert attributes to Prop list
-        let attrProps = state.Attrs |> Seq.map (fun (k, v) -> (k, v)) |> Seq.toList
-
-        // Convert children to array and add as "children" prop if any
+        // Use emitJsStatement to directly create the element
+        // Solid uses JSX which compiles to direct DOM manipulation
+        // For custom elements like ion-*, we use document.createElement
+        let propsObj = createObj (state.Attrs |> Seq.toList)
         let childrenArray = state.Children |> Seq.toArray
 
-        let props =
-            if childrenArray.Length > 0 then
-                attrProps @ [ ("children", box childrenArray) ]
-            else
-                attrProps
-
-        // Create JSX element using Fable.Core.JSX
-        JSX.create tagName props
-
-    /// For expression support
-    member _.For(sequence: seq<'a>, body: 'a -> BuilderState) =
-        let state = BuilderState.empty ()
-
-        for item in sequence do
-            let itemState = body item
-            BuilderState.combine itemState state |> ignore
-
-        state
+        // Emit JavaScript that creates the element and applies props/children
+        emitJsExpr
+            (tagName, propsObj, childrenArray)
+            """
+            (() => {
+                const el = document.createElement($0);
+                Object.keys($1).forEach(key => {
+                    if (key.startsWith('on')) {
+                        const eventName = key.substring(2).toLowerCase();
+                        el.addEventListener(eventName, $1[key]);
+                    } else if (key === 'ref') {
+                        if (typeof $1[key] === 'function') {
+                            $1[key](el);
+                        } else {
+                            $1[key].contents = el;
+                        }
+                    } else {
+                        el.setAttribute(key, $1[key]);
+                    }
+                });
+                $2.forEach(child => {
+                    if (typeof child === 'string') {
+                        el.appendChild(document.createTextNode(child));
+                    } else if (child) {
+                        el.appendChild(child);
+                    }
+                });
+                return el;
+            })()
+        """
 
 /// Alias for generated code - non-generic base builder
 type IonBuilderBase = IonBuilder<unit>
@@ -104,19 +124,24 @@ type IonBuilder<'T> with
     member _.Style(state: BuilderState, value: string) =
         BuilderState.addAttr "style" value state
 
-    /// Set slot attribute
+    /// Set slot attribute (enum version for type safety)
     [<CustomOperation("slot")>]
     member _.Slot(state: BuilderState, value: IonSlot) =
         BuilderState.addAttr "slot" (Core.enumToLower value) state
 
-    /// Set slot attribute (string version)
+    /// Set slot attribute (string version for flexibility)
     [<CustomOperation("slotStr")>]
     member _.SlotStr(state: BuilderState, value: string) = BuilderState.addAttr "slot" value state
 
-    /// Set color attribute
+    /// Set color attribute (enum version for type safety)
     [<CustomOperation("color")>]
     member _.Color(state: BuilderState, value: IonColor) =
         BuilderState.addAttr "color" (Core.enumToLower value) state
+
+    /// Set color attribute (string version for flexibility)
+    [<CustomOperation("colorStr")>]
+    member _.ColorStr(state: BuilderState, value: string) =
+        BuilderState.addAttr "color" value state
 
     /// Set color attribute (reactive)
     [<CustomOperation("color'")>]

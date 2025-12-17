@@ -158,6 +158,11 @@ type IonTextareaBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// The name of the control, which is submitted with the form data.
     [<CustomOperation("name")>]
     member _.Name(state: BuilderState, value: string) =
@@ -201,6 +206,11 @@ type IonTextareaBuilder() =
     /// The shape of the textarea. If "round" it will have an increased border radius.
     [<CustomOperation("shape")>]
     member _.Shape(state: BuilderState, value: ButtonShape) =
+        state.Attrs.Add("shape", box value)
+        state
+
+    [<CustomOperation("shapeStr")>]
+    member _.ShapeStr(state: BuilderState, value: string) =
         state.Attrs.Add("shape", box value)
         state
 

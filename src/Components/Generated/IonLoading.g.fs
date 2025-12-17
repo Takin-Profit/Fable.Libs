@@ -99,6 +99,11 @@ type IonLoadingBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// If `true`, a backdrop will be displayed behind the loading indicator.
     [<CustomOperation("showBackdrop")>]
     member _.ShowBackdrop(state: BuilderState, value: bool) =

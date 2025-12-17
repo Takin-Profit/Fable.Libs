@@ -72,6 +72,11 @@ type IonButtonBuilder() =
         state.Attrs.Add("mode", box value)
         state
 
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
+        state.Attrs.Add("mode", box value)
+        state
+
     /// Specifies the relationship of the target object to the link object. The value is
     [<CustomOperation("rel")>]
     member _.Rel(state: BuilderState, value: string) =
@@ -90,9 +95,19 @@ type IonButtonBuilder() =
         state.Attrs.Add("router-direction", box value)
         state
 
+    [<CustomOperation("routerDirectionStr")>]
+    member _.RouterDirectionStr(state: BuilderState, value: string) =
+        state.Attrs.Add("router-direction", box value)
+        state
+
     /// Set to `"round"` for a button with more rounded corners.
     [<CustomOperation("shape")>]
     member _.Shape(state: BuilderState, value: ButtonShape) =
+        state.Attrs.Add("shape", box value)
+        state
+
+    [<CustomOperation("shapeStr")>]
+    member _.ShapeStr(state: BuilderState, value: string) =
         state.Attrs.Add("shape", box value)
         state
 

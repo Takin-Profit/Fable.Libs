@@ -98,6 +98,11 @@ type IonModalBuilder() =
         state.Attrs.Add("handle-behavior", box value)
         state
 
+    [<CustomOperation("handleBehaviorStr")>]
+    member _.HandleBehaviorStr(state: BuilderState, value: string) =
+        state.Attrs.Add("handle-behavior", box value)
+        state
+
     /// Additional attributes to pass to the modal.
     [<CustomOperation("htmlAttributes")>]
     member _.HtmlAttributes(state: BuilderState, value: obj) =
@@ -152,6 +157,11 @@ type IonModalBuilder() =
     /// The mode determines which platform styles to use.
     [<CustomOperation("mode")>]
     member _.Mode(state: BuilderState, value: IonMode) =
+        state.Attrs.Add("mode", box value)
+        state
+
+    [<CustomOperation("modeStr")>]
+    member _.ModeStr(state: BuilderState, value: string) =
         state.Attrs.Add("mode", box value)
         state
 

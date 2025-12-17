@@ -5,15 +5,15 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "bun run fable",
-    "dev": "bun run fable --watch",
-    "test": "bun test tests/unit tests/integration",
-    "test:unit": "bun test tests/unit",
-    "test:integration": "bun test tests/integration",
-    "test:e2e": "playwright test",
-    "test:coverage": "bun test tests/unit tests/integration --coverage",
-    "test:watch": "bun test tests/unit tests/integration --watch",
-    "example:verify": "cd example && bun verify.ts",
+    "build": "dotnet fable --outDir fable_output --extension .js",
+    "build:watch": "dotnet fable --outDir fable_output --extension .js --watch",
+    "test:build": "cd tests && dotnet fable --outDir fable_output --extension .js",
+    "test:build:watch": "cd tests && dotnet fable --outDir fable_output --extension .js --watch",
+    "test": "bun run test:build && cd tests && bun test --preload ./setup.ts fable_output",
+    "test:unit": "cd tests && bun test --preload ./setup.ts fable_output/unit",
+    "test:e2e": "bunx playwright test",
+    "test:watch": "cd tests && bun test --preload ./setup.ts fable_output --watch",
+    "clean": "rm -rf fable_output tests/fable_output",
     "example:dev": "cd example && bun run dev",
     "example:install": "cd example && bun install"
   },
@@ -25,6 +25,8 @@
   "devDependencies": {
     "@playwright/test": "^1.57.0",
     "@types/bun": "latest",
+    "@types/jsdom": "^27.0.0",
+    "jsdom": "^27.3.0",
     "typescript": "^5.0.0"
   },
   "keywords": [
