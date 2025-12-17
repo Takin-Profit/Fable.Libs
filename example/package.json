@@ -1,0 +1,20 @@
+{
+  "name": "ionic-fable-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot index.ts",
+    "build": "bun build index.ts --outdir ./dist",
+    "verify": "bun verify.ts"
+  },
+  "dependencies": {
+    "@ionic/core": "^8.4.0",
+    "ionicons": "^7.4.0",
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}

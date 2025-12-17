@@ -7,7 +7,10 @@
   "scripts": {
     "build": "bun run fable",
     "dev": "bun run fable --watch",
-    "test": "bun test"
+    "test": "bun test",
+    "example:verify": "cd example && bun verify.ts",
+    "example:dev": "cd example && bun run dev",
+    "example:install": "cd example && bun install"
   },
   "dependencies": {
     "@ionic/core": "^8.4.0",
