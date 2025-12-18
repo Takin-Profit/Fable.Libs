@@ -18,7 +18,7 @@ describe "Ion.pickerColumnOption" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.pickerColumnOption (color = "primary") { "" }
+        let el = Ion.pickerColumnOption (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

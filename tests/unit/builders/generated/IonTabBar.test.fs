@@ -18,7 +18,7 @@ describe "Ion.tabBar" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.tabBar (color = "test-value") { "" }
+        let el = Ion.tabBar (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

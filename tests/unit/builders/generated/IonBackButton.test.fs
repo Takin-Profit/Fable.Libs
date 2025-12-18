@@ -18,7 +18,7 @@ describe "Ion.backButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.backButton (color = "test-value") { "" }
+        let el = Ion.backButton (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets defaultHref property" (fun () ->
@@ -42,5 +42,5 @@ describe "Ion.backButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.backButton (``type`` = "button") { "" }
+        let el = Ion.backButton (type' = "button") { "" }
         expect(el).toBeDefined ()))

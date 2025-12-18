@@ -46,7 +46,7 @@ describe "Ion.input" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.input (color = "test-value") { "" }
+        let el = Ion.input (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets counter property" (fun () ->

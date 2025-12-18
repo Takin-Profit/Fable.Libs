@@ -81,11 +81,22 @@ let fsharpKeywords =
           "as"; "when"; "true"; "false"; "null"; "and"; "or"; "not"; "of"; "rec"
           "use"; "yield"; "return"; "to"; "downto"; "begin"; "end"; "new"; "lazy"
           "assert"; "upcast"; "downcast"; "namespace"; "extern"; "void"; "public"
-          "private"; "internal"; "global"; "fixed"; "checked"; "component"; "class'" ]
+          "private"; "internal"; "global"; "fixed"; "component"; "class'" ]
+
+/// Rename certain props to avoid F# reserved words or improve ergonomics
+/// MUST match GenerateComponentsFull.fsx exactly
+let renameParam (name: string) : string =
+    match name with
+    | "checked" -> "isChecked"  // Avoid F# reserved word
+    | "type" -> "type'"         // Avoid F# reserved word  
+    | "open" -> "isOpen"        // Avoid F# reserved word
+    | "default" -> "defaultValue" // Avoid F# reserved word
+    | _ -> name
 
 /// Escape parameter name matching GenerateComponentsFull.fsx exactly
 let escapeParamName (name: string) =
-    let camel = toCamelCase name
+    let renamed = renameParam name
+    let camel = toCamelCase renamed
     if fsharpKeywords.Contains camel then
         sprintf "``%s``" camel
     else
@@ -120,8 +131,8 @@ let rec mapTypeForTest (tsType: string) (propName: string) : string =
     // Mode type
     elif t = "\"ios\" | \"md\"" || t.Contains("\"ios\"") && t.Contains("\"md\"") then
         "IonMode"
-    // Color type
-    elif propName = "color" && (t.Contains("Color") || t = "string") then
+    // Color type - check propName first since color types can be complex union types
+    elif propName = "color" then
         "IonColor"
     // RouterDirection
     elif propName = "routerDirection" then

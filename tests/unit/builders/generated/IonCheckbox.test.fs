@@ -22,11 +22,11 @@ describe "Ion.checkbox" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets checked property" (fun () ->
-        let el = Ion.checkbox (``checked`` = true) { "" }
+        let el = Ion.checkbox (isChecked = true) { "" }
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.checkbox (color = "test-value") { "" }
+        let el = Ion.checkbox (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

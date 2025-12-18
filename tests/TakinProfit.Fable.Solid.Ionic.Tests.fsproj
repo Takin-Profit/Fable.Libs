@@ -10,6 +10,9 @@
     <!-- Bun Test Bindings -->
     <Compile Include="Bun.Test.fs" />
 
+    <!-- Custom Operations Tests -->
+    <Compile Include="unit/CustomOperations.test.fs" />
+    
     <!-- Generated Unit Tests (new function-based API) -->
     <Compile Include="unit/builders/generated/*.test.fs" />
 

@@ -22,7 +22,7 @@ describe "Ion.toast" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.toast (color = "test-value") { "" }
+        let el = Ion.toast (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets cssClass property" (fun () ->

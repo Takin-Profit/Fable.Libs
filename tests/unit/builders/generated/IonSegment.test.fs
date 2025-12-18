@@ -18,7 +18,7 @@ describe "Ion.segment" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.segment (color = "test-value") { "" }
+        let el = Ion.segment (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

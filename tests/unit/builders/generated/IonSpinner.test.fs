@@ -18,7 +18,7 @@ describe "Ion.spinner" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.spinner (color = "test-value") { "" }
+        let el = Ion.spinner (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets duration property" (fun () ->

@@ -22,7 +22,7 @@ describe "Ion.card" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.card (color = "test-value") { "" }
+        let el = Ion.card (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

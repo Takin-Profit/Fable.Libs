@@ -22,7 +22,7 @@ describe "Ion.menuButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.menuButton (color = "test-value") { "" }
+        let el = Ion.menuButton (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->
@@ -38,5 +38,5 @@ describe "Ion.menuButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.menuButton (``type`` = "button") { "" }
+        let el = Ion.menuButton (type' = "button") { "" }
         expect(el).toBeDefined ()))

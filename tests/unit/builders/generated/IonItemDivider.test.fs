@@ -18,7 +18,7 @@ describe "Ion.itemDivider" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.itemDivider (color = "test-value") { "" }
+        let el = Ion.itemDivider (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

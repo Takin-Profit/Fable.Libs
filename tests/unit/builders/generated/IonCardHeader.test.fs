@@ -18,7 +18,7 @@ describe "Ion.cardHeader" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.cardHeader (color = "test-value") { "" }
+        let el = Ion.cardHeader (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

@@ -18,5 +18,5 @@ describe "Ion.rippleEffect" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.rippleEffect (``type`` = "bounded") { "" }
+        let el = Ion.rippleEffect (type' = "bounded") { "" }
         expect(el).toBeDefined ()))

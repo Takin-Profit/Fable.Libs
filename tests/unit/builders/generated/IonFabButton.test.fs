@@ -26,7 +26,7 @@ describe "Ion.fabButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.fabButton (color = "test-value") { "" }
+        let el = Ion.fabButton (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

@@ -38,41 +38,48 @@ module Core =
     // CSS IMPORTS
     // ============================================================================
 
-    /// Import Ionic CSS bundle
-    [<Import("*", "@ionic/core/css/ionic.bundle.css")>]
+    /// Import Ionic CSS bundle (side effect)
+    [<ImportAll("@ionic/core/css/ionic.bundle.css")>]
     let private ionicCss: obj = jsNative
 
-    /// Import Ionicons
-    [<Import("*", "ionicons/icons")>]
+    /// Import Ionicons (side effect)
+    [<ImportAll("ionicons/icons")>]
     let private ionicons: obj = jsNative
 
     /// Force CSS and icon imports (side effects)
     let private ensureImports () =
-        let _ = ionicCss
-        let _ = ionicons
-        ()
+        // Force evaluation to ensure imports happen
+        ionicCss |> ignore
+        ionicons |> ignore
 
     // ============================================================================
     // APP STARTUP HELPER
     // ============================================================================
 
-    /// Render function type from solid-js/web
+    /// Render function type from solid-js/web (uncurried)
     [<Import("render", "solid-js/web")>]
-    let private solidRender: (unit -> obj) -> Browser.Types.Element -> unit = jsNative
+    let private solidRenderRaw: obj = jsNative
+
+    /// Wrapper to call SolidJS render with proper argument order
+    let private solidRender (app: unit -> obj) (root: Browser.Types.Element) : unit =
+        // Call render(app, root) - not curried
+        emitJsExpr (solidRenderRaw, app, root) "$0($1, $2)"
 
     /// App entry point helper
     /// Initializes Ionic, imports CSS/icons, and renders the app
-    let startApp (root: Browser.Types.Element) (app: unit -> obj) =
+    /// Takes a component function that returns JSX.Element
+    let startApp (root: Browser.Types.Element) (app: unit -> JSX.Element) =
         ensureImports ()
         setupIonicSolid None
-        solidRender app root
+        solidRender (fun () -> app () |> box) root
 
     /// App entry point helper with Ionic configuration
     /// Initializes Ionic with config, imports CSS/icons, and renders the app
-    let startAppWithConfig (config: IonicConfig) (root: Browser.Types.Element) (app: unit -> obj) =
+    /// Takes a component function that returns JSX.Element
+    let startAppWithConfig (config: IonicConfig) (root: Browser.Types.Element) (app: unit -> JSX.Element) =
         ensureImports ()
         setupIonicSolid (Some config)
-        solidRender app root
+        solidRender (fun () -> app () |> box) root
 
     // ============================================================================
     // UTILITY FUNCTIONS

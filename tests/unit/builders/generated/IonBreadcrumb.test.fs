@@ -22,7 +22,7 @@ describe "Ion.breadcrumb" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.breadcrumb (color = "test-value") { "" }
+        let el = Ion.breadcrumb (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

@@ -18,7 +18,7 @@ describe "Ion.title" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.title (color = "test-value") { "" }
+        let el = Ion.title (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets size property" (fun () ->

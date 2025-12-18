@@ -455,41 +455,6 @@ type ActionSheetButtonRole =
     | Selected
 
 // ============================================================================
-// BUILDER STATE
-// ============================================================================
-
-/// Accumulated builder state for computation expressions
-type BuilderState =
-    { Attrs: ResizeArray<string * obj>
-      Children: ResizeArray<obj> }
-
-module BuilderState =
-    /// Create empty builder state
-    let empty () =
-        { Attrs = ResizeArray()
-          Children = ResizeArray() }
-
-    /// Add an attribute to the state
-    let addAttr (key: string) (value: obj) (state: BuilderState) =
-        state.Attrs.Add(key, value)
-        state
-
-    /// Add a child to the state
-    let addChild (child: obj) (state: BuilderState) =
-        state.Children.Add(child)
-        state
-
-    /// Combine two states
-    let combine (state1: BuilderState) (state2: BuilderState) =
-        for attr in state1.Attrs do
-            state2.Attrs.Add(attr)
-
-        for child in state1.Children do
-            state2.Children.Add(child)
-
-        state2
-
-// ============================================================================
 // EVENT DETAIL TYPES (from @ionic/core)
 // ============================================================================
 

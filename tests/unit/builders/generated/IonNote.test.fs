@@ -18,7 +18,7 @@ describe "Ion.note" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.note (color = "test-value") { "" }
+        let el = Ion.note (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

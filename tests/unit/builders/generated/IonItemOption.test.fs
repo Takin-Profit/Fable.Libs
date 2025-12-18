@@ -18,7 +18,7 @@ describe "Ion.itemOption" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.itemOption (color = "test-value") { "" }
+        let el = Ion.itemOption (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->
@@ -50,5 +50,5 @@ describe "Ion.itemOption" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.itemOption (``type`` = "button") { "" }
+        let el = Ion.itemOption (type' = "button") { "" }
         expect(el).toBeDefined ()))

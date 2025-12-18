@@ -42,7 +42,7 @@ describe "Ion.menu" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.menu (``type`` = "test-value") { "" }
+        let el = Ion.menu (type' = "test-value") { "" }
         expect(el).toBeDefined ())
 
     it "handles ionDidClose event" (fun () ->

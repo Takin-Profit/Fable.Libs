@@ -22,7 +22,7 @@ describe "Ion.radio" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.radio (color = "test-value") { "" }
+        let el = Ion.radio (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

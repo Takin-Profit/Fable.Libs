@@ -18,7 +18,7 @@ describe "Ion.badge" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.badge (color = "test-value") { "" }
+        let el = Ion.badge (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

@@ -22,7 +22,7 @@ describe "Ion.range" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.range (color = "test-value") { "" }
+        let el = Ion.range (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets debounce property" (fun () ->

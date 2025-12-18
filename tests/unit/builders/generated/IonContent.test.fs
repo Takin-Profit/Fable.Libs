@@ -18,7 +18,7 @@ describe "Ion.content" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.content (color = "test-value") { "" }
+        let el = Ion.content (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets fixedSlotPlacement property" (fun () ->

@@ -83,10 +83,20 @@ let fsharpKeywords =
           "as"; "when"; "true"; "false"; "null"; "and"; "or"; "not"; "of"; "rec"
           "use"; "yield"; "return"; "to"; "downto"; "begin"; "end"; "new"; "lazy"
           "assert"; "upcast"; "downcast"; "namespace"; "extern"; "void"; "public"
-          "private"; "internal"; "global"; "fixed"; "checked"; "component"; "class'" ]
+          "private"; "internal"; "global"; "fixed"; "component"; "class'" ]
+
+/// Rename certain props to avoid F# reserved words or improve ergonomics
+let renameParam (name: string) : string =
+    match name with
+    | "checked" -> "isChecked"  // Avoid F# reserved word
+    | "type" -> "type'"         // Avoid F# reserved word  
+    | "open" -> "isOpen"        // Avoid F# reserved word
+    | "default" -> "defaultValue" // Avoid F# reserved word
+    | _ -> name
 
 let escapeParamName (name: string) =
-    let camel = toCamelCase name
+    let renamed = renameParam name
+    let camel = toCamelCase renamed
     if fsharpKeywords.Contains camel then
         sprintf "``%s``" camel
     else
@@ -109,12 +119,12 @@ let rec mapType (tsType: string) (propName: string) : string =
             "int"
         else
             "float"
+    // Color type - check propName first since color types can be complex union types
+    elif propName = "color" then
+        "IonColor"
     // Mode type
     elif t = "\"ios\" | \"md\"" || t.Contains("\"ios\"") && t.Contains("\"md\"") then
         "IonMode"
-    // Color type
-    elif propName = "color" && (t.Contains("Color") || t = "string") then
-        "IonColor"
     // RouterDirection
     elif propName = "routerDirection" then
         "RouterDirection"
@@ -331,6 +341,10 @@ let generateParams (api: ComponentAPI) : string =
         "?id: string"
     |]
 
+    // Note: Solid-specific JSX attributes (use:, attr:, bool:, classList, @once)
+    // are handled via ElementBuilder custom operations, not as function parameters.
+    // Users can use: use' "directiveName" value, attr' "name" value, etc.
+
     // Add ref parameter
     let refParam = [| "?ref': Browser.Types.Element -> unit" |]
 
@@ -346,82 +360,6 @@ let generateParams (api: ComponentAPI) : string =
             let indent = "            "
             sprintf "(\n%s%s\n        )" indent (String.Join(",\n" + indent, allParams))
 
-/// Generate JSX.html template with prop: and on: prefixes
-let generateJsxTemplate (api: ComponentAPI) : string =
-    let tag = api.tag
-
-    let propBindings =
-        api.props
-        |> Array.filter (fun p ->
-            not (p.name.StartsWith("_")) &&
-            not (p.description.Contains("deprecated")))
-        |> Array.map (fun p ->
-            let paramName = escapeParamName p.name
-            sprintf "prop:%s={%s}" p.name paramName)
-
-    let eventBindings =
-        api.events
-        |> Array.map (fun e ->
-            let paramName = "on" + toPascalCase e.name
-            sprintf "on:%s={%s}" e.name paramName)
-
-    // Add standard DOM event bindings (lowercase event names for SolidJS)
-    let standardDomEventBindings = [|
-        "onClick={onClick}"
-        "onDblClick={onDblClick}"
-        "onMouseDown={onMouseDown}"
-        "onMouseUp={onMouseUp}"
-        "onMouseEnter={onMouseEnter}"
-        "onMouseLeave={onMouseLeave}"
-        "onMouseMove={onMouseMove}"
-        "onMouseOver={onMouseOver}"
-        "onMouseOut={onMouseOut}"
-        "onContextMenu={onContextMenu}"
-        "onKeyDown={onKeyDown}"
-        "onKeyUp={onKeyUp}"
-        "onKeyPress={onKeyPress}"
-        "onFocus={onFocus}"
-        "onBlur={onBlur}"
-        "onInput={onInput}"
-        "onChange={onChange}"
-        "onSubmit={onSubmit}"
-        "onScroll={onScroll}"
-        "onWheel={onWheel}"
-        "onTouchStart={onTouchStart}"
-        "onTouchMove={onTouchMove}"
-        "onTouchEnd={onTouchEnd}"
-        "onTouchCancel={onTouchCancel}"
-        "onPointerDown={onPointerDown}"
-        "onPointerUp={onPointerUp}"
-        "onPointerMove={onPointerMove}"
-        "onPointerEnter={onPointerEnter}"
-        "onPointerLeave={onPointerLeave}"
-        "onPointerCancel={onPointerCancel}"
-    |]
-
-    // Add universal HTML attribute bindings
-    let universalBindings = [|
-        "class={class'}"
-        "style={style}"
-        "slot={slot}"
-        "id={id}"
-    |]
-
-    let refBinding = [| "ref={ref'}" |]
-
-    let allBindings = Array.concat [| propBindings; eventBindings; standardDomEventBindings; universalBindings; refBinding |]
-
-    if allBindings.Length <= 4 then
-        // Single line
-        let attrs = String.Join(" ", allBindings)
-        sprintf "<%s %s>{c}</%s>" tag attrs tag
-    else
-        // Multi-line
-        let indent = "                    "
-        let attrs = String.Join("\n" + indent, allBindings)
-        sprintf "<%s\n%s%s\n                >{c}</%s>" tag indent attrs tag
-
-/// Generate a single component static method
 /// Escape XML special characters for doc comments
 let escapeXml (s: string) =
     s.Replace("&", "&amp;")
@@ -446,11 +384,150 @@ let generateCssVarsDoc (cssVars: CssVarInfo array) : string =
         sb.AppendLine("    /// </remarks>") |> ignore
         sb.ToString()
 
+/// Generate conditional spread entries for props
+let generatePropSpreads (api: ComponentAPI) : string array =
+    api.props
+    |> Array.filter (fun p ->
+        not (p.name.StartsWith("_")) &&
+        not (p.description.Contains("deprecated")))
+    |> Array.mapi (fun i p ->
+        let paramIndex = i
+        // No /*@once*/ here - user may pass reactive values
+        sprintf "{...($%d !== undefined ? {\"prop:%s\": $%d} : {})}" paramIndex p.name paramIndex)
+
+/// Generate conditional spread entries for Ionic events
+let generateIonEventSpreads (api: ComponentAPI) (startIndex: int) : string array =
+    api.events
+    |> Array.mapi (fun i e ->
+        let paramIndex = startIndex + i
+        sprintf "{...($%d !== undefined ? {\"on:%s\": $%d} : {})}" paramIndex e.name paramIndex)
+
+/// Generate conditional spread entries for DOM events
+/// Uses "on:eventname" format for SolidJS custom element event binding
+let generateDomEventSpreads (startIndex: int) : string array =
+    // Map F# param names to lowercase event names for on: prefix
+    let domEvents = [|
+        ("onClick", "click"); ("onDblClick", "dblclick"); ("onMouseDown", "mousedown")
+        ("onMouseUp", "mouseup"); ("onMouseEnter", "mouseenter"); ("onMouseLeave", "mouseleave")
+        ("onMouseMove", "mousemove"); ("onMouseOver", "mouseover"); ("onMouseOut", "mouseout")
+        ("onContextMenu", "contextmenu"); ("onKeyDown", "keydown"); ("onKeyUp", "keyup")
+        ("onKeyPress", "keypress"); ("onFocus", "focus"); ("onBlur", "blur")
+        ("onInput", "input"); ("onChange", "change"); ("onSubmit", "submit")
+        ("onScroll", "scroll"); ("onWheel", "wheel"); ("onTouchStart", "touchstart")
+        ("onTouchMove", "touchmove"); ("onTouchEnd", "touchend"); ("onTouchCancel", "touchcancel")
+        ("onPointerDown", "pointerdown"); ("onPointerUp", "pointerup"); ("onPointerMove", "pointermove")
+        ("onPointerEnter", "pointerenter"); ("onPointerLeave", "pointerleave"); ("onPointerCancel", "pointercancel")
+    |]
+    domEvents
+    |> Array.mapi (fun i (_, eventName) ->
+        let paramIndex = startIndex + i
+        sprintf "{...($%d !== undefined ? {\"on:%s\": $%d} : {})}" paramIndex eventName paramIndex)
+
+/// Generate conditional spread entries for attributes
+let generateAttrSpreads (startIndex: int) : string array =
+    [|
+        sprintf "{...($%d !== undefined ? {class: $%d} : {})}" startIndex startIndex
+        sprintf "{...($%d !== undefined ? {style: $%d} : {})}" (startIndex + 1) (startIndex + 1)
+        sprintf "{...($%d !== undefined ? {slot: $%d} : {})}" (startIndex + 2) (startIndex + 2)
+        sprintf "{...($%d !== undefined ? {id: $%d} : {})}" (startIndex + 3) (startIndex + 3)
+    |]
+
+/// Count non-deprecated props
+let countProps (api: ComponentAPI) : int =
+    api.props
+    |> Array.filter (fun p ->
+        not (p.name.StartsWith("_")) &&
+        not (p.description.Contains("deprecated")))
+    |> Array.length
+
+/// Generate the Emit template string for JSX with conditional spreads
+let generateEmitTemplate (api: ComponentAPI) : string =
+    let tag = api.tag
+    let propCount = countProps api
+    let ionEventCount = api.events.Length
+    let domEventCount = 30 // Fixed number of DOM events
+    let attrCount = 4 // class, style, slot, id
+    
+    // Calculate parameter indices for function params
+    let ionEventStart = propCount
+    let domEventStart = ionEventStart + ionEventCount
+    let attrStart = domEventStart + domEventCount
+    let refIndex = attrStart + attrCount
+    
+    // After ref, we have state-derived params:
+    // childrenIndex, directivesIndex, forcedAttrsIndex, boolAttrsIndex, classListIndex
+    let childrenIndex = refIndex + 1
+    let directivesIndex = childrenIndex + 1
+    let forcedAttrsIndex = directivesIndex + 1
+    let boolAttrsIndex = forcedAttrsIndex + 1
+    let classListIndex = boolAttrsIndex + 1
+    
+    // Generate all spreads for function params
+    let propSpreads = generatePropSpreads api
+    let ionEventSpreads = generateIonEventSpreads api ionEventStart
+    let domEventSpreads = generateDomEventSpreads domEventStart
+    let attrSpreads = generateAttrSpreads attrStart
+    
+    // Add spreads for Solid-specific attributes from BuilderState
+    let solidSpreads = [|
+        // Spread directives object (use:name)
+        sprintf "{...$%d}" directivesIndex
+        // Spread forced attrs object (attr:name)
+        sprintf "{...$%d}" forcedAttrsIndex
+        // Spread bool attrs object (bool:name)
+        sprintf "{...$%d}" boolAttrsIndex
+        // classList if present
+        sprintf "{...($%d !== undefined ? {classList: $%d} : {})}" classListIndex classListIndex
+    |]
+    
+    let allSpreads = Array.concat [| propSpreads; ionEventSpreads; domEventSpreads; attrSpreads; solidSpreads |]
+    
+    // Build JSX template
+    let spreadsStr = 
+        if allSpreads.Length > 0 then
+            "\n            " + String.Join("\n            ", allSpreads)
+        else
+            ""
+    
+    sprintf "<%s%s\n            ref={$%d}\n        >{$%d}</%s>" tag spreadsStr refIndex childrenIndex tag
+
+/// Generate parameter tuple for Emit call
+let generateEmitParams (api: ComponentAPI) : string =
+    let props =
+        api.props
+        |> Array.filter (fun p ->
+            not (p.name.StartsWith("_")) &&
+            not (p.description.Contains("deprecated")))
+        |> Array.map (fun p -> escapeParamName p.name)
+    
+    let ionEvents =
+        api.events
+        |> Array.map (fun e -> "on" + toPascalCase e.name)
+    
+    let domEvents = [|
+        "onClick"; "onDblClick"; "onMouseDown"; "onMouseUp"; "onMouseEnter"
+        "onMouseLeave"; "onMouseMove"; "onMouseOver"; "onMouseOut"; "onContextMenu"
+        "onKeyDown"; "onKeyUp"; "onKeyPress"; "onFocus"; "onBlur"
+        "onInput"; "onChange"; "onSubmit"; "onScroll"; "onWheel"
+        "onTouchStart"; "onTouchMove"; "onTouchEnd"; "onTouchCancel"
+        "onPointerDown"; "onPointerUp"; "onPointerMove"; "onPointerEnter"
+        "onPointerLeave"; "onPointerCancel"
+    |]
+    
+    let attrs = [| "class'"; "style"; "slot"; "id" |]
+    let refParam = [| "ref'" |]
+    
+    // State-derived params: children, directives obj, forced attrs obj, bool attrs obj, classList
+    let stateParams = [| "c"; "directivesObj"; "forcedAttrsObj"; "boolAttrsObj"; "classListObj" |]
+    
+    let allParams = Array.concat [| props; ionEvents; domEvents; attrs; refParam; stateParams |]
+    String.Join(", ", allParams)
+
+/// Generate the component function body with Emit-based JSX
 let generateComponent (api: ComponentAPI) : string =
     let methodName = tagToMethodName api.tag
     let defineName = tagToDefineName api.tag
     let paramList = generateParams api
-    let template = generateJsxTemplate api
 
     // Truncate description
     let desc =
@@ -459,6 +536,10 @@ let generateComponent (api: ComponentAPI) : string =
 
     // Generate CSS vars doc
     let cssVarsDoc = generateCssVarsDoc api.cssVars
+    
+    // Generate Emit template and params
+    let emitTemplate = generateEmitTemplate api
+    let emitParams = generateEmitParams api
 
     // Build the method string
     let sb = System.Text.StringBuilder()
@@ -467,9 +548,16 @@ let generateComponent (api: ComponentAPI) : string =
         sb.Append(cssVarsDoc) |> ignore
     sb.AppendLine(sprintf "    static member %s %s =" methodName paramList) |> ignore
     sb.AppendLine(sprintf "        %s()" defineName) |> ignore
-    sb.AppendLine("        ElementBuilder(fun children ->") |> ignore
-    sb.AppendLine("            let c = frag children") |> ignore
-    sb.AppendLine(sprintf "            JSX.html $\"\"\"%s\"\"\"" template) |> ignore
+    sb.AppendLine("        ElementBuilder(fun state ->") |> ignore
+    sb.AppendLine("            let c = frag state.Children") |> ignore
+    sb.AppendLine("            let directivesObj = directivesToObj state.Directives") |> ignore
+    sb.AppendLine("            let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs") |> ignore
+    sb.AppendLine("            let boolAttrsObj = boolAttrsToObj state.BoolAttrs") |> ignore
+    sb.AppendLine("            let classListObj = state.ClassList") |> ignore
+    // Use Emit attribute with conditional spreads - produces valid JSX
+    sb.AppendLine(sprintf "            emitJsExpr (%s) \"\"\"(() => {" emitParams) |> ignore
+    sb.AppendLine(sprintf "        return %s;" emitTemplate) |> ignore
+    sb.AppendLine("    })()\"\"\"") |> ignore
     sb.AppendLine("        )") |> ignore
     sb.AppendLine() |> ignore
     sb.ToString()

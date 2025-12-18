@@ -22,6 +22,7 @@
     <Compile Include="src/Types.fs" />
     <Compile Include="src/Core.fs" />
     <Compile Include="src/Builder.fs" />
+    <Compile Include="src/Solid.fs" />
 
     <!-- Generated Ionicons -->
     <Compile Include="src/Ionicons.g.fs" />
@@ -33,7 +34,6 @@
   <ItemGroup>
     <PackageReference Include="Fable.Core" Version="4.*" />
     <PackageReference Include="Fable.Browser.Dom" Version="2.*" />
-    <PackageReference Include="Fable.Solid" Version="1.0.0-beta-004" />
   </ItemGroup>
 
   <!-- Optional: Icon generation step -->

@@ -22,7 +22,7 @@ describe "Ion.progressBar" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.progressBar (color = "test-value") { "" }
+        let el = Ion.progressBar (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->
@@ -34,7 +34,7 @@ describe "Ion.progressBar" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.progressBar (``type`` = "determinate") { "" }
+        let el = Ion.progressBar (type' = "determinate") { "" }
         expect(el).toBeDefined ())
 
     it "sets value property" (fun () ->

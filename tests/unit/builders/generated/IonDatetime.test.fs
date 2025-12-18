@@ -26,7 +26,7 @@ describe "Ion.datetime" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.datetime (color = "primary") { "" }
+        let el = Ion.datetime (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets dayValues property" (fun () ->

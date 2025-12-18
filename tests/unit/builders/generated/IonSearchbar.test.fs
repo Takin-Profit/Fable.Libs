@@ -46,7 +46,7 @@ describe "Ion.searchbar" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.searchbar (color = "test-value") { "" }
+        let el = Ion.searchbar (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets debounce property" (fun () ->

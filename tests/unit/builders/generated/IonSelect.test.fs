@@ -22,7 +22,7 @@ describe "Ion.select" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.select (color = "test-value") { "" }
+        let el = Ion.select (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->

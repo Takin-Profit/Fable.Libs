@@ -18,7 +18,7 @@ describe "Ion.listHeader" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.listHeader (color = "test-value") { "" }
+        let el = Ion.listHeader (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets lines property" (fun () ->

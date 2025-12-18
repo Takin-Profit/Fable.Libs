@@ -18,7 +18,7 @@ describe "Ion.breadcrumbs" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.breadcrumbs (color = "test-value") { "" }
+        let el = Ion.breadcrumbs (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets itemsAfterCollapse property" (fun () ->

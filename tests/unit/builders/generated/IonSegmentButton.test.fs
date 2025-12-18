@@ -34,7 +34,7 @@ describe "Ion.segmentButton" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets type property" (fun () ->
-        let el = Ion.segmentButton (``type`` = "button") { "" }
+        let el = Ion.segmentButton (type' = "button") { "" }
         expect(el).toBeDefined ())
 
     it "sets value property" (fun () ->

@@ -34,7 +34,7 @@ describe "Ion.textarea" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.textarea (color = "test-value") { "" }
+        let el = Ion.textarea (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets cols property" (fun () ->

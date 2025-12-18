@@ -18,7 +18,7 @@ describe "Ion.inputPasswordToggle" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.inputPasswordToggle (color = "test-value") { "" }
+        let el = Ion.inputPasswordToggle (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets hideIcon property" (fun () ->

@@ -18,7 +18,7 @@ describe "Ion.routerLink" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.routerLink (color = "test-value") { "" }
+        let el = Ion.routerLink (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets href property" (fun () ->

@@ -18,7 +18,7 @@ describe "Ion.cardSubtitle" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.cardSubtitle (color = "test-value") { "" }
+        let el = Ion.cardSubtitle (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets mode property" (fun () ->

@@ -22,11 +22,11 @@ describe "Ion.toggle" (fun () ->
         expect(el).toBeDefined ())
 
     it "sets checked property" (fun () ->
-        let el = Ion.toggle (``checked`` = true) { "" }
+        let el = Ion.toggle (isChecked = true) { "" }
         expect(el).toBeDefined ())
 
     it "sets color property" (fun () ->
-        let el = Ion.toggle (color = "test-value") { "" }
+        let el = Ion.toggle (color = IonColor.Primary) { "" }
         expect(el).toBeDefined ())
 
     it "sets disabled property" (fun () ->
