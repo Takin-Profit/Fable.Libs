@@ -653,7 +653,7 @@ let generateFile (apis: ComponentAPI array) : string =
 
     // Header
     sb.AppendLine("// Auto-generated from @ionic/core docs.json") |> ignore
-    sb.AppendLine("// Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx") |> ignore
+    sb.AppendLine("// Do not edit manually - run: dotnet fsi scripts/ionic/GenerateIonicComponents.fsx") |> ignore
     sb.AppendLine(sprintf "// Generated: %s" (DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"))) |> ignore
     sb.AppendLine() |> ignore
     sb.AppendLine("namespace TakinProfit.Solid.Ionic") |> ignore
@@ -699,8 +699,8 @@ let generateFile (apis: ComponentAPI array) : string =
 
 let main () =
     let scriptDir = __SOURCE_DIRECTORY__
-    let apiDir = Path.Combine(scriptDir, "api-full")
-    let outputPath = Path.Combine(scriptDir, "..", "src", "TakinProfit.Solid.Ionic", "Ion.g.fs")
+    let apiDir = Path.Combine(scriptDir, "api")
+    let outputPath = Path.Combine(scriptDir, "..", "..", "src", "TakinProfit.Solid.Ionic", "Ion.g.fs")
 
     // Get all JSON files (excluding index.json)
     let jsonFiles =

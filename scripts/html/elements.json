@@ -1,0 +1,538 @@
+[
+  {
+    "tag": "div",
+    "description": "Generic container for flow content",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "span",
+    "description": "Generic inline container",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "a",
+    "description": "Hyperlink to web pages, files, email addresses, locations, or anything else a URL can address",
+    "category": "text",
+    "attributes": [
+      { "name": "href", "type": "string", "description": "URL of the hyperlink" },
+      { "name": "target", "type": "string", "description": "Where to display the linked URL (_blank, _self, _parent, _top)" },
+      { "name": "rel", "type": "string", "description": "Relationship between current and linked document" },
+      { "name": "download", "type": "string", "description": "Prompts user to save linked URL" },
+      { "name": "hreflang", "type": "string", "description": "Language of the linked resource" },
+      { "name": "type", "type": "string", "description": "MIME type of linked URL" },
+      { "name": "referrerpolicy", "type": "string", "description": "Referrer policy for fetching the URL" }
+    ]
+  },
+  {
+    "tag": "button",
+    "description": "Clickable button",
+    "category": "form",
+    "attributes": [
+      { "name": "type", "type": "string", "description": "Behavior of the button (submit, reset, button)" },
+      { "name": "disabled", "type": "boolean", "description": "Whether the button is disabled" },
+      { "name": "name", "type": "string", "description": "Name of the button" },
+      { "name": "value", "type": "string", "description": "Initial value of the button" },
+      { "name": "form", "type": "string", "description": "Form the button is associated with" },
+      { "name": "formaction", "type": "string", "description": "URL to submit the form to" },
+      { "name": "formenctype", "type": "string", "description": "Encoding type for form submission" },
+      { "name": "formmethod", "type": "string", "description": "HTTP method for form submission" },
+      { "name": "formnovalidate", "type": "boolean", "description": "Bypass form validation" },
+      { "name": "formtarget", "type": "string", "description": "Where to display response" }
+    ]
+  },
+  {
+    "tag": "input",
+    "description": "Interactive control for accepting data from the user",
+    "category": "form",
+    "attributes": [
+      { "name": "type", "type": "string", "description": "Type of input control" },
+      { "name": "value", "type": "string", "description": "Value of the control" },
+      { "name": "name", "type": "string", "description": "Name of the control" },
+      { "name": "placeholder", "type": "string", "description": "Hint for expected value" },
+      { "name": "disabled", "type": "boolean", "description": "Whether the control is disabled" },
+      { "name": "readonly", "type": "boolean", "description": "Whether the control is read-only" },
+      { "name": "required", "type": "boolean", "description": "Whether the control is required" },
+      { "name": "checked", "type": "boolean", "description": "Whether checkbox/radio is checked" },
+      { "name": "min", "type": "string", "description": "Minimum value" },
+      { "name": "max", "type": "string", "description": "Maximum value" },
+      { "name": "step", "type": "string", "description": "Step interval" },
+      { "name": "minlength", "type": "int", "description": "Minimum length" },
+      { "name": "maxlength", "type": "int", "description": "Maximum length" },
+      { "name": "pattern", "type": "string", "description": "Pattern to validate against" },
+      { "name": "autocomplete", "type": "string", "description": "Autocomplete behavior" },
+      { "name": "autofocus", "type": "boolean", "description": "Automatically focus" },
+      { "name": "multiple", "type": "boolean", "description": "Allow multiple values" },
+      { "name": "accept", "type": "string", "description": "File types to accept" },
+      { "name": "alt", "type": "string", "description": "Alternative text for image inputs" },
+      { "name": "size", "type": "int", "description": "Size of the control" },
+      { "name": "src", "type": "string", "description": "Source for image inputs" }
+    ]
+  },
+  {
+    "tag": "textarea",
+    "description": "Multi-line plain-text editing control",
+    "category": "form",
+    "attributes": [
+      { "name": "value", "type": "string", "description": "Value of the control" },
+      { "name": "name", "type": "string", "description": "Name of the control" },
+      { "name": "placeholder", "type": "string", "description": "Hint for expected value" },
+      { "name": "disabled", "type": "boolean", "description": "Whether the control is disabled" },
+      { "name": "readonly", "type": "boolean", "description": "Whether the control is read-only" },
+      { "name": "required", "type": "boolean", "description": "Whether the control is required" },
+      { "name": "rows", "type": "int", "description": "Number of visible text lines" },
+      { "name": "cols", "type": "int", "description": "Visible width of the control" },
+      { "name": "minlength", "type": "int", "description": "Minimum length" },
+      { "name": "maxlength", "type": "int", "description": "Maximum length" },
+      { "name": "wrap", "type": "string", "description": "How text should be wrapped" },
+      { "name": "autocomplete", "type": "string", "description": "Autocomplete behavior" },
+      { "name": "autofocus", "type": "boolean", "description": "Automatically focus" }
+    ]
+  },
+  {
+    "tag": "select",
+    "description": "Control for selecting amongst a set of options",
+    "category": "form",
+    "attributes": [
+      { "name": "name", "type": "string", "description": "Name of the control" },
+      { "name": "disabled", "type": "boolean", "description": "Whether the control is disabled" },
+      { "name": "required", "type": "boolean", "description": "Whether the control is required" },
+      { "name": "multiple", "type": "boolean", "description": "Allow multiple selections" },
+      { "name": "size", "type": "int", "description": "Number of visible options" },
+      { "name": "autofocus", "type": "boolean", "description": "Automatically focus" }
+    ]
+  },
+  {
+    "tag": "option",
+    "description": "Option in a select element",
+    "category": "form",
+    "attributes": [
+      { "name": "value", "type": "string", "description": "Value to be sent when selected" },
+      { "name": "selected", "type": "boolean", "description": "Whether option is selected" },
+      { "name": "disabled", "type": "boolean", "description": "Whether option is disabled" },
+      { "name": "label", "type": "string", "description": "Label for the option" }
+    ]
+  },
+  {
+    "tag": "form",
+    "description": "Interactive element containing interactive controls for submitting information",
+    "category": "form",
+    "attributes": [
+      { "name": "action", "type": "string", "description": "URL to submit the form to" },
+      { "name": "method", "type": "string", "description": "HTTP method to use for submission" },
+      { "name": "enctype", "type": "string", "description": "Encoding type for form data" },
+      { "name": "target", "type": "string", "description": "Where to display the response" },
+      { "name": "novalidate", "type": "boolean", "description": "Bypass form validation" },
+      { "name": "autocomplete", "type": "string", "description": "Autocomplete behavior" },
+      { "name": "name", "type": "string", "description": "Name of the form" }
+    ]
+  },
+  {
+    "tag": "label",
+    "description": "Caption for an item in a user interface",
+    "category": "form",
+    "attributes": [
+      { "name": "for", "type": "string", "description": "ID of labeled form element" }
+    ]
+  },
+  {
+    "tag": "p",
+    "description": "Paragraph",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "h1",
+    "description": "Section heading level 1",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "h2",
+    "description": "Section heading level 2",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "h3",
+    "description": "Section heading level 3",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "h4",
+    "description": "Section heading level 4",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "h5",
+    "description": "Section heading level 5",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "h6",
+    "description": "Section heading level 6",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "ul",
+    "description": "Unordered list",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "ol",
+    "description": "Ordered list",
+    "category": "grouping",
+    "attributes": [
+      { "name": "reversed", "type": "boolean", "description": "Whether list is in descending order" },
+      { "name": "start", "type": "int", "description": "Starting value for numbering" },
+      { "name": "type", "type": "string", "description": "Type of marker to use" }
+    ]
+  },
+  {
+    "tag": "li",
+    "description": "List item",
+    "category": "grouping",
+    "attributes": [
+      { "name": "value", "type": "int", "description": "Ordinal value of the list item" }
+    ]
+  },
+  {
+    "tag": "dl",
+    "description": "Description list",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "dt",
+    "description": "Description term",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "dd",
+    "description": "Description details",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "table",
+    "description": "Tabular data",
+    "category": "tabular",
+    "attributes": []
+  },
+  {
+    "tag": "thead",
+    "description": "Table header group",
+    "category": "tabular",
+    "attributes": []
+  },
+  {
+    "tag": "tbody",
+    "description": "Table body group",
+    "category": "tabular",
+    "attributes": []
+  },
+  {
+    "tag": "tfoot",
+    "description": "Table footer group",
+    "category": "tabular",
+    "attributes": []
+  },
+  {
+    "tag": "tr",
+    "description": "Table row",
+    "category": "tabular",
+    "attributes": []
+  },
+  {
+    "tag": "th",
+    "description": "Table header cell",
+    "category": "tabular",
+    "attributes": [
+      { "name": "colspan", "type": "int", "description": "Number of columns the cell spans" },
+      { "name": "rowspan", "type": "int", "description": "Number of rows the cell spans" },
+      { "name": "scope", "type": "string", "description": "Cells that the header relates to" },
+      { "name": "abbr", "type": "string", "description": "Alternative label for the header" }
+    ]
+  },
+  {
+    "tag": "td",
+    "description": "Table data cell",
+    "category": "tabular",
+    "attributes": [
+      { "name": "colspan", "type": "int", "description": "Number of columns the cell spans" },
+      { "name": "rowspan", "type": "int", "description": "Number of rows the cell spans" }
+    ]
+  },
+  {
+    "tag": "img",
+    "description": "Embeds an image into the document",
+    "category": "embedded",
+    "attributes": [
+      { "name": "src", "type": "string", "description": "URL of the image" },
+      { "name": "alt", "type": "string", "description": "Alternative text description" },
+      { "name": "width", "type": "string", "description": "Width of the image" },
+      { "name": "height", "type": "string", "description": "Height of the image" },
+      { "name": "loading", "type": "string", "description": "Loading behavior (eager, lazy)" },
+      { "name": "decoding", "type": "string", "description": "Decoding hint (sync, async, auto)" },
+      { "name": "crossorigin", "type": "string", "description": "CORS settings" },
+      { "name": "srcset", "type": "string", "description": "Responsive image sources" },
+      { "name": "sizes", "type": "string", "description": "Image sizes for different layouts" }
+    ]
+  },
+  {
+    "tag": "video",
+    "description": "Embeds video content",
+    "category": "embedded",
+    "attributes": [
+      { "name": "src", "type": "string", "description": "URL of video" },
+      { "name": "controls", "type": "boolean", "description": "Show playback controls" },
+      { "name": "autoplay", "type": "boolean", "description": "Start playing automatically" },
+      { "name": "loop", "type": "boolean", "description": "Loop the video" },
+      { "name": "muted", "type": "boolean", "description": "Mute audio by default" },
+      { "name": "preload", "type": "string", "description": "Preload behavior (none, metadata, auto)" },
+      { "name": "poster", "type": "string", "description": "Poster image URL" },
+      { "name": "width", "type": "string", "description": "Width of video" },
+      { "name": "height", "type": "string", "description": "Height of video" }
+    ]
+  },
+  {
+    "tag": "audio",
+    "description": "Embeds sound content",
+    "category": "embedded",
+    "attributes": [
+      { "name": "src", "type": "string", "description": "URL of audio" },
+      { "name": "controls", "type": "boolean", "description": "Show playback controls" },
+      { "name": "autoplay", "type": "boolean", "description": "Start playing automatically" },
+      { "name": "loop", "type": "boolean", "description": "Loop the audio" },
+      { "name": "muted", "type": "boolean", "description": "Mute audio by default" },
+      { "name": "preload", "type": "string", "description": "Preload behavior (none, metadata, auto)" }
+    ]
+  },
+  {
+    "tag": "iframe",
+    "description": "Embeds another HTML page",
+    "category": "embedded",
+    "attributes": [
+      { "name": "src", "type": "string", "description": "URL of the page to embed" },
+      { "name": "width", "type": "string", "description": "Width of the frame" },
+      { "name": "height", "type": "string", "description": "Height of the frame" },
+      { "name": "name", "type": "string", "description": "Name of the frame" },
+      { "name": "sandbox", "type": "string", "description": "Security restrictions" },
+      { "name": "allow", "type": "string", "description": "Feature policy" },
+      { "name": "loading", "type": "string", "description": "Loading behavior (eager, lazy)" },
+      { "name": "referrerpolicy", "type": "string", "description": "Referrer policy" }
+    ]
+  },
+  {
+    "tag": "canvas",
+    "description": "Graphics drawing surface",
+    "category": "embedded",
+    "attributes": [
+      { "name": "width", "type": "int", "description": "Width in pixels" },
+      { "name": "height", "type": "int", "description": "Height in pixels" }
+    ]
+  },
+  {
+    "tag": "svg",
+    "description": "Container for SVG graphics",
+    "category": "embedded",
+    "attributes": [
+      { "name": "width", "type": "string", "description": "Width of the SVG" },
+      { "name": "height", "type": "string", "description": "Height of the SVG" },
+      { "name": "viewBox", "type": "string", "description": "Coordinate system" },
+      { "name": "xmlns", "type": "string", "description": "XML namespace" }
+    ]
+  },
+  {
+    "tag": "article",
+    "description": "Self-contained composition",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "section",
+    "description": "Generic section of a document",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "nav",
+    "description": "Navigation links",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "aside",
+    "description": "Tangentially related content",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "header",
+    "description": "Introductory content",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "footer",
+    "description": "Footer for nearest sectioning content",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "main",
+    "description": "Dominant content of the document",
+    "category": "sections",
+    "attributes": []
+  },
+  {
+    "tag": "figure",
+    "description": "Self-contained content with optional caption",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "figcaption",
+    "description": "Caption for a figure element",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "blockquote",
+    "description": "Extended quotation",
+    "category": "grouping",
+    "attributes": [
+      { "name": "cite", "type": "string", "description": "URL of quote source" }
+    ]
+  },
+  {
+    "tag": "pre",
+    "description": "Preformatted text",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "code",
+    "description": "Fragment of computer code",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "em",
+    "description": "Stress emphasis",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "strong",
+    "description": "Strong importance",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "small",
+    "description": "Side comments and small print",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "mark",
+    "description": "Marked or highlighted text",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "abbr",
+    "description": "Abbreviation or acronym",
+    "category": "text",
+    "attributes": [
+      { "name": "title", "type": "string", "description": "Full expansion of abbreviation" }
+    ]
+  },
+  {
+    "tag": "time",
+    "description": "Machine-readable time or date",
+    "category": "text",
+    "attributes": [
+      { "name": "datetime", "type": "string", "description": "Machine-readable datetime" }
+    ]
+  },
+  {
+    "tag": "br",
+    "description": "Line break",
+    "category": "text",
+    "attributes": []
+  },
+  {
+    "tag": "hr",
+    "description": "Thematic break",
+    "category": "grouping",
+    "attributes": []
+  },
+  {
+    "tag": "details",
+    "description": "Disclosure widget",
+    "category": "interactive",
+    "attributes": [
+      { "name": "open", "type": "boolean", "description": "Whether details are visible" }
+    ]
+  },
+  {
+    "tag": "summary",
+    "description": "Summary for details element",
+    "category": "interactive",
+    "attributes": []
+  },
+  {
+    "tag": "dialog",
+    "description": "Dialog box or interactive component",
+    "category": "interactive",
+    "attributes": [
+      { "name": "open", "type": "boolean", "description": "Whether dialog is visible" }
+    ]
+  },
+  {
+    "tag": "fieldset",
+    "description": "Group of form controls",
+    "category": "form",
+    "attributes": [
+      { "name": "disabled", "type": "boolean", "description": "Whether fieldset is disabled" },
+      { "name": "name", "type": "string", "description": "Name of the fieldset" }
+    ]
+  },
+  {
+    "tag": "legend",
+    "description": "Caption for a fieldset",
+    "category": "form",
+    "attributes": []
+  },
+  {
+    "tag": "progress",
+    "description": "Progress indicator",
+    "category": "form",
+    "attributes": [
+      { "name": "value", "type": "float", "description": "Current progress value" },
+      { "name": "max", "type": "float", "description": "Maximum value" }
+    ]
+  },
+  {
+    "tag": "meter",
+    "description": "Scalar measurement within a known range",
+    "category": "form",
+    "attributes": [
+      { "name": "value", "type": "float", "description": "Current numeric value" },
+      { "name": "min", "type": "float", "description": "Lower bound" },
+      { "name": "max", "type": "float", "description": "Upper bound" },
+      { "name": "low", "type": "float", "description": "Upper bound of low range" },
+      { "name": "high", "type": "float", "description": "Lower bound of high range" },
+      { "name": "optimum", "type": "float", "description": "Optimal numeric value" }
+    ]
+  }
+]

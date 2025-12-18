@@ -149,24 +149,30 @@ tasks:
   generate:
     desc: Run all code generators
     cmds:
+      - task: generate:html
       - task: generate:icons
       - task: generate:components
       - task: generate:tests
 
+  generate:html:
+    desc: Generate HTML element bindings
+    cmds:
+      - dotnet fsi scripts/html/GenerateHtmlElements.fsx
+
   generate:icons:
     desc: Generate Ionicons bindings
     cmds:
-      - dotnet fsi scripts/GenerateIcons.fsx
+      - dotnet fsi scripts/ionic/GenerateIonicons.fsx
 
   generate:components:
     desc: Generate Ionic component bindings
     cmds:
-      - dotnet fsi scripts/GenerateComponentsFull.fsx
+      - dotnet fsi scripts/ionic/GenerateIonicComponents.fsx
 
   generate:tests:
-    desc: Generate component tests
+    desc: Generate Ionic component tests
     cmds:
-      - dotnet fsi scripts/GenerateTests.fsx
+      - dotnet fsi scripts/ionic/GenerateIonicTests.fsx
 
   # ============================================================================
   # TEST TASKS

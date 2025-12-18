@@ -1,6 +1,6 @@
 // Auto-generated from @ionic/core docs.json
-// Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx
-// Generated: 2025-12-18 16:37:40
+// Do not edit manually - run: dotnet fsi scripts/ionic/GenerateIonicComponents.fsx
+// Generated: 2025-12-18 17:06:41
 
 namespace TakinProfit.Solid.Ionic
 

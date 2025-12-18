@@ -14,6 +14,7 @@
   <ItemGroup>
     <Compile Include="Builder.fs" />
     <Compile Include="Solid.fs" />
+    <Compile Include="Html.g.fs" />
   </ItemGroup>
 
   <ItemGroup>
