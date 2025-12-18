@@ -9,6 +9,8 @@ dist/
 *.js
 *.js.map
 !bun.lockb
+fable_output/
+*.fable-temp.csproj
 
 # Bun
 .bun/
