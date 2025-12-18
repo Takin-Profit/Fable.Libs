@@ -289,10 +289,52 @@ let generateParams (api: ComponentAPI) : string =
                     sprintf "CustomEvent<%s> -> unit" detailType
             sprintf "?%s: %s" paramName handlerType)
 
+    // Add standard DOM events (available on all elements)
+    let standardDomEvents = [|
+        "?onClick: Browser.Types.MouseEvent -> unit"
+        "?onDblClick: Browser.Types.MouseEvent -> unit"
+        "?onMouseDown: Browser.Types.MouseEvent -> unit"
+        "?onMouseUp: Browser.Types.MouseEvent -> unit"
+        "?onMouseEnter: Browser.Types.MouseEvent -> unit"
+        "?onMouseLeave: Browser.Types.MouseEvent -> unit"
+        "?onMouseMove: Browser.Types.MouseEvent -> unit"
+        "?onMouseOver: Browser.Types.MouseEvent -> unit"
+        "?onMouseOut: Browser.Types.MouseEvent -> unit"
+        "?onContextMenu: Browser.Types.MouseEvent -> unit"
+        "?onKeyDown: Browser.Types.KeyboardEvent -> unit"
+        "?onKeyUp: Browser.Types.KeyboardEvent -> unit"
+        "?onKeyPress: Browser.Types.KeyboardEvent -> unit"
+        "?onFocus: Browser.Types.FocusEvent -> unit"
+        "?onBlur: Browser.Types.FocusEvent -> unit"
+        "?onInput: Browser.Types.Event -> unit"
+        "?onChange: Browser.Types.Event -> unit"
+        "?onSubmit: Browser.Types.Event -> unit"
+        "?onScroll: Browser.Types.UIEvent -> unit"
+        "?onWheel: Browser.Types.WheelEvent -> unit"
+        "?onTouchStart: Browser.Types.TouchEvent -> unit"
+        "?onTouchMove: Browser.Types.TouchEvent -> unit"
+        "?onTouchEnd: Browser.Types.TouchEvent -> unit"
+        "?onTouchCancel: Browser.Types.TouchEvent -> unit"
+        "?onPointerDown: Browser.Types.PointerEvent -> unit"
+        "?onPointerUp: Browser.Types.PointerEvent -> unit"
+        "?onPointerMove: Browser.Types.PointerEvent -> unit"
+        "?onPointerEnter: Browser.Types.PointerEvent -> unit"
+        "?onPointerLeave: Browser.Types.PointerEvent -> unit"
+        "?onPointerCancel: Browser.Types.PointerEvent -> unit"
+    |]
+
+    // Add universal HTML attributes (common to all elements)
+    let universalAttrs = [|
+        "?class': string"  // class is keyword, use class'
+        "?style: string"
+        "?slot: string"
+        "?id: string"
+    |]
+
     // Add ref parameter
     let refParam = [| "?ref': Browser.Types.Element -> unit" |]
 
-    let allParams = Array.concat [| props; events; refParam |]
+    let allParams = Array.concat [| props; events; standardDomEvents; universalAttrs; refParam |]
 
     if allParams.Length = 0 then
         "()"
@@ -323,9 +365,51 @@ let generateJsxTemplate (api: ComponentAPI) : string =
             let paramName = "on" + toPascalCase e.name
             sprintf "on:%s={%s}" e.name paramName)
 
+    // Add standard DOM event bindings (lowercase event names for SolidJS)
+    let standardDomEventBindings = [|
+        "onClick={onClick}"
+        "onDblClick={onDblClick}"
+        "onMouseDown={onMouseDown}"
+        "onMouseUp={onMouseUp}"
+        "onMouseEnter={onMouseEnter}"
+        "onMouseLeave={onMouseLeave}"
+        "onMouseMove={onMouseMove}"
+        "onMouseOver={onMouseOver}"
+        "onMouseOut={onMouseOut}"
+        "onContextMenu={onContextMenu}"
+        "onKeyDown={onKeyDown}"
+        "onKeyUp={onKeyUp}"
+        "onKeyPress={onKeyPress}"
+        "onFocus={onFocus}"
+        "onBlur={onBlur}"
+        "onInput={onInput}"
+        "onChange={onChange}"
+        "onSubmit={onSubmit}"
+        "onScroll={onScroll}"
+        "onWheel={onWheel}"
+        "onTouchStart={onTouchStart}"
+        "onTouchMove={onTouchMove}"
+        "onTouchEnd={onTouchEnd}"
+        "onTouchCancel={onTouchCancel}"
+        "onPointerDown={onPointerDown}"
+        "onPointerUp={onPointerUp}"
+        "onPointerMove={onPointerMove}"
+        "onPointerEnter={onPointerEnter}"
+        "onPointerLeave={onPointerLeave}"
+        "onPointerCancel={onPointerCancel}"
+    |]
+
+    // Add universal HTML attribute bindings
+    let universalBindings = [|
+        "class={class'}"
+        "style={style}"
+        "slot={slot}"
+        "id={id}"
+    |]
+
     let refBinding = [| "ref={ref'}" |]
 
-    let allBindings = Array.concat [| propBindings; eventBindings; refBinding |]
+    let allBindings = Array.concat [| propBindings; eventBindings; standardDomEventBindings; universalBindings; refBinding |]
 
     if allBindings.Length <= 4 then
         // Single line

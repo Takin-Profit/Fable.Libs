@@ -1,6 +1,6 @@
 // Auto-generated from @ionic/core docs.json
 // Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx
-// Generated: 2025-12-18 02:04:12
+// Generated: 2025-12-18 02:24:00
 
 namespace TakinProfit.Fable.Solid.Ionic
 
@@ -315,6 +315,40 @@ type Ion =
             ?toggleIcon: string,
             ?toggleIconSlot: string,
             ?value: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonAccordion()
@@ -327,6 +361,40 @@ type Ion =
                     prop:toggleIcon={toggleIcon}
                     prop:toggleIconSlot={toggleIconSlot}
                     prop:value={value}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-accordion>"""
         )
@@ -341,6 +409,40 @@ type Ion =
             ?readonly: bool,
             ?value: string,
             ?onIonChange: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonAccordionGroup()
@@ -355,6 +457,40 @@ type Ion =
                     prop:readonly={readonly}
                     prop:value={value}
                     on:ionChange={onIonChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-accordion-group>"""
         )
@@ -397,6 +533,40 @@ type Ion =
             ?onIonActionSheetWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonActionSheet()
@@ -425,6 +595,40 @@ type Ion =
                     on:ionActionSheetWillPresent={onIonActionSheetWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-action-sheet>"""
         )
@@ -466,6 +670,40 @@ type Ion =
             ?onIonAlertWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonAlert()
@@ -496,16 +734,122 @@ type Ion =
                     on:ionAlertWillPresent={onIonAlertWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-alert>"""
         )
 
     /// <summary></summary>
-    static member app (?ref': Browser.Types.Element -> unit) =
+    static member app (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonApp()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-app ref={ref'}>{c}</ion-app>"""
+            JSX.html $"""<ion-app
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-app>"""
         )
 
     /// <summary></summary>
@@ -513,11 +857,83 @@ type Ion =
     /// CSS Custom Properties:
     /// <para>--border-radius - Border radius of the avatar and inner image</para>
     /// </remarks>
-    static member avatar (?ref': Browser.Types.Element -> unit) =
+    static member avatar (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonAvatar()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-avatar ref={ref'}>{c}</ion-avatar>"""
+            JSX.html $"""<ion-avatar
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-avatar>"""
         )
 
     /// <summary></summary>
@@ -544,6 +960,40 @@ type Ion =
             ?routerAnimation: obj,
             ?text: string,
             ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonBackButton()
@@ -558,6 +1008,40 @@ type Ion =
                     prop:routerAnimation={routerAnimation}
                     prop:text={text}
                     prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-back-button>"""
         )
@@ -568,6 +1052,40 @@ type Ion =
             ?tappable: bool,
             ?visible: bool,
             ?onIonBackdropTap: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonBackdrop()
@@ -578,6 +1096,40 @@ type Ion =
                     prop:tappable={tappable}
                     prop:visible={visible}
                     on:ionBackdropTap={onIonBackdropTap}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-backdrop>"""
         )
@@ -592,11 +1144,87 @@ type Ion =
     /// <para>--padding-start - Left padding if direction is left-to-right, and right padding if direction is right-to-left of the badge</para>
     /// <para>--padding-top - Top padding of the badge</para>
     /// </remarks>
-    static member badge (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member badge (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonBadge()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-badge prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-badge>"""
+            JSX.html $"""<ion-badge
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-badge>"""
         )
 
     /// <summary></summary>
@@ -622,6 +1250,40 @@ type Ion =
             ?target: string,
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonBreadcrumb()
@@ -641,6 +1303,40 @@ type Ion =
                     prop:target={target}
                     on:ionBlur={onIonBlur}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-breadcrumb>"""
         )
@@ -653,6 +1349,40 @@ type Ion =
             ?maxItems: float,
             ?mode: IonMode,
             ?onIonCollapsedClick: CustomEvent<BreadcrumbCollapsedClickEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonBreadcrumbs()
@@ -665,6 +1395,40 @@ type Ion =
                     prop:maxItems={maxItems}
                     prop:mode={mode}
                     on:ionCollapsedClick={onIonCollapsedClick}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-breadcrumbs>"""
         )
@@ -704,6 +1468,40 @@ type Ion =
             ?``type``: string,
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonButton()
@@ -729,16 +1527,124 @@ type Ion =
                     prop:type={``type``}
                     on:ionBlur={onIonBlur}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-button>"""
         )
 
     /// <summary></summary>
-    static member buttons (?collapse: bool, ?ref': Browser.Types.Element -> unit) =
+    static member buttons (
+            ?collapse: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonButtons()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-buttons prop:collapse={collapse} ref={ref'}>{c}</ion-buttons>"""
+            JSX.html $"""<ion-buttons
+                    prop:collapse={collapse}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-buttons>"""
         )
 
     /// <summary></summary>
@@ -759,6 +1665,40 @@ type Ion =
             ?routerDirection: RouterDirection,
             ?target: string,
             ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonCard()
@@ -776,16 +1716,124 @@ type Ion =
                     prop:routerDirection={routerDirection}
                     prop:target={target}
                     prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-card>"""
         )
 
     /// <summary></summary>
-    static member cardContent (?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member cardContent (
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonCardContent()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-card-content prop:mode={mode} ref={ref'}>{c}</ion-card-content>"""
+            JSX.html $"""<ion-card-content
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-card-content>"""
         )
 
     /// <summary></summary>
@@ -793,12 +1841,85 @@ type Ion =
             ?color: string,
             ?mode: IonMode,
             ?translucent: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonCardHeader()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-card-header prop:color={color} prop:mode={mode} prop:translucent={translucent} ref={ref'}>{c}</ion-card-header>"""
+            JSX.html $"""<ion-card-header
+                    prop:color={color}
+                    prop:mode={mode}
+                    prop:translucent={translucent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-card-header>"""
         )
 
     /// <summary></summary>
@@ -806,11 +1927,87 @@ type Ion =
     /// CSS Custom Properties:
     /// <para>--color - Color of the card subtitle</para>
     /// </remarks>
-    static member cardSubtitle (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member cardSubtitle (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonCardSubtitle()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-card-subtitle prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-card-subtitle>"""
+            JSX.html $"""<ion-card-subtitle
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-card-subtitle>"""
         )
 
     /// <summary></summary>
@@ -818,11 +2015,87 @@ type Ion =
     /// CSS Custom Properties:
     /// <para>--color - Color of the card title</para>
     /// </remarks>
-    static member cardTitle (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member cardTitle (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonCardTitle()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-card-title prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-card-title>"""
+            JSX.html $"""<ion-card-title
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-card-title>"""
         )
 
     /// <summary></summary>
@@ -857,6 +2130,40 @@ type Ion =
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonChange: CustomEvent<obj> -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonCheckbox()
@@ -879,6 +2186,40 @@ type Ion =
                     on:ionBlur={onIonBlur}
                     on:ionChange={onIonChange}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-checkbox>"""
         )
@@ -894,6 +2235,40 @@ type Ion =
             ?disabled: bool,
             ?mode: IonMode,
             ?outline: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonChip()
@@ -904,6 +2279,40 @@ type Ion =
                     prop:disabled={disabled}
                     prop:mode={mode}
                     prop:outline={outline}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-chip>"""
         )
@@ -944,6 +2353,40 @@ type Ion =
             ?sizeSm: string,
             ?sizeXl: string,
             ?sizeXs: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonCol()
@@ -974,6 +2417,40 @@ type Ion =
                     prop:sizeSm={sizeSm}
                     prop:sizeXl={sizeXl}
                     prop:sizeXs={sizeXs}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-col>"""
         )
@@ -1002,6 +2479,40 @@ type Ion =
             ?onIonScroll: CustomEvent<ScrollEventDetail> -> unit,
             ?onIonScrollEnd: CustomEvent<obj> -> unit,
             ?onIonScrollStart: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonContent()
@@ -1018,6 +2529,40 @@ type Ion =
                     on:ionScroll={onIonScroll}
                     on:ionScrollEnd={onIonScrollEnd}
                     on:ionScrollStart={onIonScrollStart}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-content>"""
         )
@@ -1069,6 +2614,40 @@ type Ion =
             ?onIonCancel: Browser.Types.Event -> unit,
             ?onIonChange: CustomEvent<DatetimeChangeEventDetail> -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonDatetime()
@@ -1111,6 +2690,40 @@ type Ion =
                     on:ionCancel={onIonCancel}
                     on:ionChange={onIonChange}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-datetime>"""
         )
@@ -1121,6 +2734,40 @@ type Ion =
             ?datetime: string,
             ?disabled: bool,
             ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonDatetimeButton()
@@ -1131,6 +2778,40 @@ type Ion =
                     prop:datetime={datetime}
                     prop:disabled={disabled}
                     prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-datetime-button>"""
         )
@@ -1141,6 +2822,40 @@ type Ion =
             ?edge: bool,
             ?horizontal: HorizontalPosition,
             ?vertical: VerticalPosition,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonFab()
@@ -1151,6 +2866,40 @@ type Ion =
                     prop:edge={edge}
                     prop:horizontal={horizontal}
                     prop:vertical={vertical}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-fab>"""
         )
@@ -1188,6 +2937,40 @@ type Ion =
             ?``type``: string,
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonFabButton()
@@ -1211,16 +2994,126 @@ type Ion =
                     prop:type={``type``}
                     on:ionBlur={onIonBlur}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-fab-button>"""
         )
 
     /// <summary></summary>
-    static member fabList (?activated: bool, ?side: PositionSide, ?ref': Browser.Types.Element -> unit) =
+    static member fabList (
+            ?activated: bool,
+            ?side: PositionSide,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonFabList()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-fab-list prop:activated={activated} prop:side={side} ref={ref'}>{c}</ion-fab-list>"""
+            JSX.html $"""<ion-fab-list
+                    prop:activated={activated}
+                    prop:side={side}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-fab-list>"""
         )
 
     /// <summary></summary>
@@ -1228,12 +3121,85 @@ type Ion =
             ?collapse: string,
             ?mode: IonMode,
             ?translucent: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonFooter()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-footer prop:collapse={collapse} prop:mode={mode} prop:translucent={translucent} ref={ref'}>{c}</ion-footer>"""
+            JSX.html $"""<ion-footer
+                    prop:collapse={collapse}
+                    prop:mode={mode}
+                    prop:translucent={translucent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-footer>"""
         )
 
     /// <summary></summary>
@@ -1251,11 +3217,85 @@ type Ion =
     /// <para>--ion-grid-width-sm - Width of the fixed Grid on sm screens</para>
     /// <para>... and 2 more CSS properties</para>
     /// </remarks>
-    static member grid (?``fixed``: bool, ?ref': Browser.Types.Element -> unit) =
+    static member grid (
+            ?``fixed``: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonGrid()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-grid prop:fixed={``fixed``} ref={ref'}>{c}</ion-grid>"""
+            JSX.html $"""<ion-grid
+                    prop:fixed={``fixed``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-grid>"""
         )
 
     /// <summary></summary>
@@ -1263,12 +3303,85 @@ type Ion =
             ?collapse: string,
             ?mode: IonMode,
             ?translucent: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonHeader()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-header prop:collapse={collapse} prop:mode={mode} prop:translucent={translucent} ref={ref'}>{c}</ion-header>"""
+            JSX.html $"""<ion-header
+                    prop:collapse={collapse}
+                    prop:mode={mode}
+                    prop:translucent={translucent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-header>"""
         )
 
     /// <summary></summary>
@@ -1278,6 +3391,40 @@ type Ion =
             ?onIonError: Browser.Types.Event -> unit,
             ?onIonImgDidLoad: Browser.Types.Event -> unit,
             ?onIonImgWillLoad: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonImg()
@@ -1289,6 +3436,40 @@ type Ion =
                     on:ionError={onIonError}
                     on:ionImgDidLoad={onIonImgDidLoad}
                     on:ionImgWillLoad={onIonImgWillLoad}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-img>"""
         )
@@ -1299,6 +3480,40 @@ type Ion =
             ?position: ToastPosition,
             ?threshold: string,
             ?onIonInfinite: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonInfiniteScroll()
@@ -1309,16 +3524,126 @@ type Ion =
                     prop:position={position}
                     prop:threshold={threshold}
                     on:ionInfinite={onIonInfinite}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-infinite-scroll>"""
         )
 
     /// <summary></summary>
-    static member infiniteScrollContent (?loadingSpinner: string, ?loadingText: string, ?ref': Browser.Types.Element -> unit) =
+    static member infiniteScrollContent (
+            ?loadingSpinner: string,
+            ?loadingText: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonInfiniteScrollContent()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-infinite-scroll-content prop:loadingSpinner={loadingSpinner} prop:loadingText={loadingText} ref={ref'}>{c}</ion-infinite-scroll-content>"""
+            JSX.html $"""<ion-infinite-scroll-content
+                    prop:loadingSpinner={loadingSpinner}
+                    prop:loadingText={loadingText}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-infinite-scroll-content>"""
         )
 
     /// <summary></summary>
@@ -1376,6 +3701,40 @@ type Ion =
             ?onIonChange: CustomEvent<InputChangeEventDetail> -> unit,
             ?onIonFocus: CustomEvent<Browser.Types.FocusEvent> -> unit,
             ?onIonInput: CustomEvent<InputInputEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonInput()
@@ -1421,6 +3780,40 @@ type Ion =
                     on:ionChange={onIonChange}
                     on:ionFocus={onIonFocus}
                     on:ionInput={onIonInput}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-input>"""
         )
@@ -1459,6 +3852,40 @@ type Ion =
             ?onIonComplete: CustomEvent<InputOtpCompleteEventDetail> -> unit,
             ?onIonFocus: CustomEvent<Browser.Types.FocusEvent> -> unit,
             ?onIonInput: CustomEvent<InputOtpInputEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonInputOtp()
@@ -1483,6 +3910,40 @@ type Ion =
                     on:ionComplete={onIonComplete}
                     on:ionFocus={onIonFocus}
                     on:ionInput={onIonInput}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-input-otp>"""
         )
@@ -1493,6 +3954,40 @@ type Ion =
             ?hideIcon: string,
             ?mode: IonMode,
             ?showIcon: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonInputPasswordToggle()
@@ -1503,6 +3998,40 @@ type Ion =
                     prop:hideIcon={hideIcon}
                     prop:mode={mode}
                     prop:showIcon={showIcon}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-input-password-toggle>"""
         )
@@ -1537,6 +4066,40 @@ type Ion =
             ?routerDirection: RouterDirection,
             ?target: string,
             ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonItem()
@@ -1557,6 +4120,40 @@ type Ion =
                     prop:routerDirection={routerDirection}
                     prop:target={target}
                     prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-item>"""
         )
@@ -1579,20 +4176,165 @@ type Ion =
             ?color: string,
             ?mode: IonMode,
             ?sticky: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonItemDivider()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-item-divider prop:color={color} prop:mode={mode} prop:sticky={sticky} ref={ref'}>{c}</ion-item-divider>"""
+            JSX.html $"""<ion-item-divider
+                    prop:color={color}
+                    prop:mode={mode}
+                    prop:sticky={sticky}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-item-divider>"""
         )
 
     /// <summary></summary>
-    static member itemGroup (?ref': Browser.Types.Element -> unit) =
+    static member itemGroup (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonItemGroup()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-item-group ref={ref'}>{c}</ion-item-group>"""
+            JSX.html $"""<ion-item-group
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-item-group>"""
         )
 
     /// <summary></summary>
@@ -1611,6 +4353,40 @@ type Ion =
             ?rel: string,
             ?target: string,
             ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonItemOption()
@@ -1626,24 +4402,210 @@ type Ion =
                     prop:rel={rel}
                     prop:target={target}
                     prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-item-option>"""
         )
 
     /// <summary></summary>
-    static member itemOptions (?side: PositionSide, ?onIonSwipe: CustomEvent<obj> -> unit, ?ref': Browser.Types.Element -> unit) =
+    static member itemOptions (
+            ?side: PositionSide,
+            ?onIonSwipe: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonItemOptions()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-item-options prop:side={side} on:ionSwipe={onIonSwipe} ref={ref'}>{c}</ion-item-options>"""
+            JSX.html $"""<ion-item-options
+                    prop:side={side}
+                    on:ionSwipe={onIonSwipe}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-item-options>"""
         )
 
     /// <summary></summary>
-    static member itemSliding (?disabled: bool, ?onIonDrag: CustomEvent<obj> -> unit, ?ref': Browser.Types.Element -> unit) =
+    static member itemSliding (
+            ?disabled: bool,
+            ?onIonDrag: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonItemSliding()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-item-sliding prop:disabled={disabled} on:ionDrag={onIonDrag} ref={ref'}>{c}</ion-item-sliding>"""
+            JSX.html $"""<ion-item-sliding
+                    prop:disabled={disabled}
+                    on:ionDrag={onIonDrag}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-item-sliding>"""
         )
 
     /// <summary></summary>
@@ -1655,12 +4617,85 @@ type Ion =
             ?color: string,
             ?mode: IonMode,
             ?position: LabelPlacement,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonLabel()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-label prop:color={color} prop:mode={mode} prop:position={position} ref={ref'}>{c}</ion-label>"""
+            JSX.html $"""<ion-label
+                    prop:color={color}
+                    prop:mode={mode}
+                    prop:position={position}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-label>"""
         )
 
     /// <summary></summary>
@@ -1668,12 +4703,85 @@ type Ion =
             ?inset: bool,
             ?lines: ItemLines,
             ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonList()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-list prop:inset={inset} prop:lines={lines} prop:mode={mode} ref={ref'}>{c}</ion-list>"""
+            JSX.html $"""<ion-list
+                    prop:inset={inset}
+                    prop:lines={lines}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-list>"""
         )
 
     /// <summary></summary>
@@ -1690,12 +4798,85 @@ type Ion =
             ?color: string,
             ?lines: ItemLines,
             ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonListHeader()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-list-header prop:color={color} prop:lines={lines} prop:mode={mode} ref={ref'}>{c}</ion-list-header>"""
+            JSX.html $"""<ion-list-header
+                    prop:color={color}
+                    prop:lines={lines}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-list-header>"""
         )
 
     /// <summary></summary>
@@ -1735,6 +4916,40 @@ type Ion =
             ?onIonLoadingWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonLoading()
@@ -1764,6 +4979,40 @@ type Ion =
                     on:ionLoadingWillPresent={onIonLoadingWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-loading>"""
         )
@@ -1791,6 +5040,40 @@ type Ion =
             ?onIonDidOpen: Browser.Types.Event -> unit,
             ?onIonWillClose: CustomEvent<MenuChangeEventDetail> -> unit,
             ?onIonWillOpen: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonMenu()
@@ -1808,6 +5091,40 @@ type Ion =
                     on:ionDidOpen={onIonDidOpen}
                     on:ionWillClose={onIonWillClose}
                     on:ionWillOpen={onIonWillOpen}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-menu>"""
         )
@@ -1834,6 +5151,40 @@ type Ion =
             ?menu: string,
             ?mode: IonMode,
             ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonMenuButton()
@@ -1846,16 +5197,126 @@ type Ion =
                     prop:menu={menu}
                     prop:mode={mode}
                     prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-menu-button>"""
         )
 
     /// <summary></summary>
-    static member menuToggle (?autoHide: bool, ?menu: string, ?ref': Browser.Types.Element -> unit) =
+    static member menuToggle (
+            ?autoHide: bool,
+            ?menu: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonMenuToggle()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-menu-toggle prop:autoHide={autoHide} prop:menu={menu} ref={ref'}>{c}</ion-menu-toggle>"""
+            JSX.html $"""<ion-menu-toggle
+                    prop:autoHide={autoHide}
+                    prop:menu={menu}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-menu-toggle>"""
         )
 
     /// <summary></summary>
@@ -1903,6 +5364,40 @@ type Ion =
             ?onIonModalWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonModal()
@@ -1938,6 +5433,40 @@ type Ion =
                     on:ionModalWillPresent={onIonModalWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-modal>"""
         )
@@ -1951,6 +5480,40 @@ type Ion =
             ?swipeGesture: bool,
             ?onIonNavDidChange: Browser.Types.Event -> unit,
             ?onIonNavWillChange: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonNav()
@@ -1964,6 +5527,40 @@ type Ion =
                     prop:swipeGesture={swipeGesture}
                     on:ionNavDidChange={onIonNavDidChange}
                     on:ionNavWillChange={onIonNavWillChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-nav>"""
         )
@@ -1974,6 +5571,40 @@ type Ion =
             ?componentProps: obj,
             ?routerAnimation: obj,
             ?routerDirection: RouterDirection,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonNavLink()
@@ -1984,6 +5615,40 @@ type Ion =
                     prop:componentProps={componentProps}
                     prop:routerAnimation={routerAnimation}
                     prop:routerDirection={routerDirection}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-nav-link>"""
         )
@@ -1993,11 +5658,87 @@ type Ion =
     /// CSS Custom Properties:
     /// <para>--color - Color of the note</para>
     /// </remarks>
-    static member note (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member note (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonNote()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-note prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-note>"""
+            JSX.html $"""<ion-note
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-note>"""
         )
 
     /// <summary></summary>
@@ -2007,11 +5748,85 @@ type Ion =
     /// <para>--highlight-background - Background of the picker highlight for the selected item</para>
     /// <para>--highlight-border-radius - Border radius of the picker highlight for the selected item</para>
     /// </remarks>
-    static member picker (?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member picker (
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonPicker()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-picker prop:mode={mode} ref={ref'}>{c}</ion-picker>"""
+            JSX.html $"""<ion-picker
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-picker>"""
         )
 
     /// <summary></summary>
@@ -2021,6 +5836,40 @@ type Ion =
             ?mode: IonMode,
             ?value: float,
             ?onIonChange: CustomEvent<PickerColumnChangeEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonPickerColumn()
@@ -2032,6 +5881,40 @@ type Ion =
                     prop:mode={mode}
                     prop:value={value}
                     on:ionChange={onIonChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-picker-column>"""
         )
@@ -2041,12 +5924,85 @@ type Ion =
             ?color: string,
             ?disabled: bool,
             ?value: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonPickerColumnOption()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-picker-column-option prop:color={color} prop:disabled={disabled} prop:value={value} ref={ref'}>{c}</ion-picker-column-option>"""
+            JSX.html $"""<ion-picker-column-option
+                    prop:color={color}
+                    prop:disabled={disabled}
+                    prop:value={value}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-picker-column-option>"""
         )
 
     /// <summary></summary>
@@ -2087,6 +6043,40 @@ type Ion =
             ?onIonPickerWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonPickerLegacy()
@@ -2115,6 +6105,40 @@ type Ion =
                     on:ionPickerWillPresent={onIonPickerWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-picker-legacy>"""
         )
@@ -2166,6 +6190,40 @@ type Ion =
             ?onIonPopoverWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonPopover()
@@ -2203,6 +6261,40 @@ type Ion =
                     on:ionPopoverWillPresent={onIonPopoverWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-popover>"""
         )
@@ -2220,6 +6312,40 @@ type Ion =
             ?reversed: bool,
             ?``type``: string,
             ?value: float,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonProgressBar()
@@ -2232,6 +6358,40 @@ type Ion =
                     prop:reversed={reversed}
                     prop:type={``type``}
                     prop:value={value}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-progress-bar>"""
         )
@@ -2255,6 +6415,40 @@ type Ion =
             ?value: string,
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRadio()
@@ -2271,6 +6465,40 @@ type Ion =
                     prop:value={value}
                     on:ionBlur={onIonBlur}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-radio>"""
         )
@@ -2284,6 +6512,40 @@ type Ion =
             ?name: string,
             ?value: string,
             ?onIonChange: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRadioGroup()
@@ -2297,6 +6559,40 @@ type Ion =
                     prop:name={name}
                     prop:value={value}
                     on:ionChange={onIonChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-radio-group>"""
         )
@@ -2340,6 +6636,40 @@ type Ion =
             ?onIonInput: CustomEvent<RangeChangeEventDetail> -> unit,
             ?onIonKnobMoveEnd: CustomEvent<RangeKnobMoveEndEventDetail> -> unit,
             ?onIonKnobMoveStart: CustomEvent<RangeKnobMoveStartEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRange()
@@ -2369,6 +6699,40 @@ type Ion =
                     on:ionInput={onIonInput}
                     on:ionKnobMoveEnd={onIonKnobMoveEnd}
                     on:ionKnobMoveStart={onIonKnobMoveStart}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-range>"""
         )
@@ -2385,6 +6749,40 @@ type Ion =
             ?onIonPull: Browser.Types.Event -> unit,
             ?onIonRefresh: CustomEvent<RefresherEventDetail> -> unit,
             ?onIonStart: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRefresher()
@@ -2401,6 +6799,40 @@ type Ion =
                     on:ionPull={onIonPull}
                     on:ionRefresh={onIonRefresh}
                     on:ionStart={onIonStart}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-refresher>"""
         )
@@ -2411,6 +6843,40 @@ type Ion =
             ?pullingText: string,
             ?refreshingSpinner: string,
             ?refreshingText: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRefresherContent()
@@ -2421,16 +6887,122 @@ type Ion =
                     prop:pullingText={pullingText}
                     prop:refreshingSpinner={refreshingSpinner}
                     prop:refreshingText={refreshingText}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-refresher-content>"""
         )
 
     /// <summary></summary>
-    static member reorder (?ref': Browser.Types.Element -> unit) =
+    static member reorder (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonReorder()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-reorder ref={ref'}>{c}</ion-reorder>"""
+            JSX.html $"""<ion-reorder
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-reorder>"""
         )
 
     /// <summary></summary>
@@ -2440,6 +7012,40 @@ type Ion =
             ?onIonReorderEnd: CustomEvent<ReorderEndEventDetail> -> unit,
             ?onIonReorderMove: CustomEvent<ReorderMoveEventDetail> -> unit,
             ?onIonReorderStart: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonReorderGroup()
@@ -2451,16 +7057,124 @@ type Ion =
                     on:ionReorderEnd={onIonReorderEnd}
                     on:ionReorderMove={onIonReorderMove}
                     on:ionReorderStart={onIonReorderStart}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-reorder-group>"""
         )
 
     /// <summary></summary>
-    static member rippleEffect (?``type``: string, ?ref': Browser.Types.Element -> unit) =
+    static member rippleEffect (
+            ?``type``: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonRippleEffect()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-ripple-effect prop:type={``type``} ref={ref'}>{c}</ion-ripple-effect>"""
+            JSX.html $"""<ion-ripple-effect
+                    prop:type={``type``}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-ripple-effect>"""
         )
 
     /// <summary></summary>
@@ -2471,6 +7185,40 @@ type Ion =
             ?componentProps: obj,
             ?url: string,
             ?onIonRouteDataChanged: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRoute()
@@ -2483,6 +7231,40 @@ type Ion =
                     prop:componentProps={componentProps}
                     prop:url={url}
                     on:ionRouteDataChanged={onIonRouteDataChanged}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-route>"""
         )
@@ -2492,12 +7274,85 @@ type Ion =
             ?from: string,
             ?``to``: string,
             ?onIonRouteRedirectChanged: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRouteRedirect()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-route-redirect prop:from={from} prop:to={``to``} on:ionRouteRedirectChanged={onIonRouteRedirectChanged} ref={ref'}>{c}</ion-route-redirect>"""
+            JSX.html $"""<ion-route-redirect
+                    prop:from={from}
+                    prop:to={``to``}
+                    on:ionRouteRedirectChanged={onIonRouteRedirectChanged}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-route-redirect>"""
         )
 
     /// <summary></summary>
@@ -2506,6 +7361,40 @@ type Ion =
             ?useHash: bool,
             ?onIonRouteDidChange: CustomEvent<RouterEventDetail> -> unit,
             ?onIonRouteWillChange: CustomEvent<RouterEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRouter()
@@ -2516,6 +7405,40 @@ type Ion =
                     prop:useHash={useHash}
                     on:ionRouteDidChange={onIonRouteDidChange}
                     on:ionRouteWillChange={onIonRouteWillChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-router>"""
         )
@@ -2533,6 +7456,40 @@ type Ion =
             ?routerAnimation: obj,
             ?routerDirection: RouterDirection,
             ?target: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRouterLink()
@@ -2545,6 +7502,40 @@ type Ion =
                     prop:routerAnimation={routerAnimation}
                     prop:routerDirection={routerDirection}
                     prop:target={target}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-router-link>"""
         )
@@ -2554,20 +7545,165 @@ type Ion =
             ?animated: bool,
             ?animation: obj,
             ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonRouterOutlet()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-router-outlet prop:animated={animated} prop:animation={animation} prop:mode={mode} ref={ref'}>{c}</ion-router-outlet>"""
+            JSX.html $"""<ion-router-outlet
+                    prop:animated={animated}
+                    prop:animation={animation}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-router-outlet>"""
         )
 
     /// <summary></summary>
-    static member row (?ref': Browser.Types.Element -> unit) =
+    static member row (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonRow()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-row ref={ref'}>{c}</ion-row>"""
+            JSX.html $"""<ion-row
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-row>"""
         )
 
     /// <summary></summary>
@@ -2615,6 +7751,40 @@ type Ion =
             ?onIonClear: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
             ?onIonInput: CustomEvent<SearchbarInputEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSearchbar()
@@ -2650,6 +7820,40 @@ type Ion =
                     on:ionClear={onIonClear}
                     on:ionFocus={onIonFocus}
                     on:ionInput={onIonInput}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-searchbar>"""
         )
@@ -2668,6 +7872,40 @@ type Ion =
             ?swipeGesture: bool,
             ?value: float,
             ?onIonChange: CustomEvent<SegmentChangeEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSegment()
@@ -2682,6 +7920,40 @@ type Ion =
                     prop:swipeGesture={swipeGesture}
                     prop:value={value}
                     on:ionChange={onIonChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-segment>"""
         )
@@ -2708,6 +7980,40 @@ type Ion =
             ?mode: IonMode,
             ?``type``: string,
             ?value: float,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSegmentButton()
@@ -2720,24 +8026,206 @@ type Ion =
                     prop:mode={mode}
                     prop:type={``type``}
                     prop:value={value}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-segment-button>"""
         )
 
     /// <summary></summary>
-    static member segmentContent (?ref': Browser.Types.Element -> unit) =
+    static member segmentContent (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonSegmentContent()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-segment-content ref={ref'}>{c}</ion-segment-content>"""
+            JSX.html $"""<ion-segment-content
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-segment-content>"""
         )
 
     /// <summary></summary>
-    static member segmentView (?disabled: bool, ?onIonSegmentViewScroll: CustomEvent<SegmentViewScrollEvent> -> unit, ?ref': Browser.Types.Element -> unit) =
+    static member segmentView (
+            ?disabled: bool,
+            ?onIonSegmentViewScroll: CustomEvent<SegmentViewScrollEvent> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonSegmentView()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-segment-view prop:disabled={disabled} on:ionSegmentViewScroll={onIonSegmentViewScroll} ref={ref'}>{c}</ion-segment-view>"""
+            JSX.html $"""<ion-segment-view
+                    prop:disabled={disabled}
+                    on:ionSegmentViewScroll={onIonSegmentViewScroll}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-segment-view>"""
         )
 
     /// <summary></summary>
@@ -2784,6 +8272,40 @@ type Ion =
             ?onIonChange: CustomEvent<obj> -> unit,
             ?onIonDismiss: Browser.Types.Event -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSelect()
@@ -2818,6 +8340,40 @@ type Ion =
                     on:ionChange={onIonChange}
                     on:ionDismiss={onIonDismiss}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-select>"""
         )
@@ -2827,20 +8383,169 @@ type Ion =
             ?header: string,
             ?multiple: bool,
             ?options: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSelectModal()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-select-modal prop:header={header} prop:multiple={multiple} prop:options={options} ref={ref'}>{c}</ion-select-modal>"""
+            JSX.html $"""<ion-select-modal
+                    prop:header={header}
+                    prop:multiple={multiple}
+                    prop:options={options}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-select-modal>"""
         )
 
     /// <summary></summary>
-    static member selectOption (?disabled: bool, ?value: string, ?ref': Browser.Types.Element -> unit) =
+    static member selectOption (
+            ?disabled: bool,
+            ?value: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonSelectOption()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-select-option prop:disabled={disabled} prop:value={value} ref={ref'}>{c}</ion-select-option>"""
+            JSX.html $"""<ion-select-option
+                    prop:disabled={disabled}
+                    prop:value={value}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-select-option>"""
         )
 
     /// <summary></summary>
@@ -2850,11 +8555,85 @@ type Ion =
     /// <para>--background-rgb - Background of the skeleton text in rgb format</para>
     /// <para>--border-radius - Border radius of the skeleton text</para>
     /// </remarks>
-    static member skeletonText (?animated: bool, ?ref': Browser.Types.Element -> unit) =
+    static member skeletonText (
+            ?animated: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonSkeletonText()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-skeleton-text prop:animated={animated} ref={ref'}>{c}</ion-skeleton-text>"""
+            JSX.html $"""<ion-skeleton-text
+                    prop:animated={animated}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-skeleton-text>"""
         )
 
     /// <summary></summary>
@@ -2867,6 +8646,40 @@ type Ion =
             ?duration: float,
             ?name: SpinnerName,
             ?paused: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSpinner()
@@ -2877,6 +8690,40 @@ type Ion =
                     prop:duration={duration}
                     prop:name={name}
                     prop:paused={paused}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-spinner>"""
         )
@@ -2894,6 +8741,40 @@ type Ion =
             ?disabled: bool,
             ?``when``: bool,
             ?onIonSplitPaneVisible: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonSplitPane()
@@ -2904,16 +8785,126 @@ type Ion =
                     prop:disabled={disabled}
                     prop:when={``when``}
                     on:ionSplitPaneVisible={onIonSplitPaneVisible}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-split-pane>"""
         )
 
     /// <summary></summary>
-    static member tab (?``component``: Browser.Types.HTMLElement, ?tab: string, ?ref': Browser.Types.Element -> unit) =
+    static member tab (
+            ?``component``: Browser.Types.HTMLElement,
+            ?tab: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonTab()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-tab prop:component={``component``} prop:tab={tab} ref={ref'}>{c}</ion-tab>"""
+            JSX.html $"""<ion-tab
+                    prop:component={``component``}
+                    prop:tab={tab}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-tab>"""
         )
 
     /// <summary></summary>
@@ -2928,6 +8919,40 @@ type Ion =
             ?mode: IonMode,
             ?selectedTab: string,
             ?translucent: bool,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonTabBar()
@@ -2938,6 +8963,40 @@ type Ion =
                     prop:mode={mode}
                     prop:selectedTab={selectedTab}
                     prop:translucent={translucent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-tab-bar>"""
         )
@@ -2967,6 +9026,40 @@ type Ion =
             ?selected: bool,
             ?tab: string,
             ?target: string,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonTabButton()
@@ -2982,24 +9075,210 @@ type Ion =
                     prop:selected={selected}
                     prop:tab={tab}
                     prop:target={target}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-tab-button>"""
         )
 
     /// <summary></summary>
-    static member tabs (?onIonTabsDidChange: CustomEvent<obj> -> unit, ?onIonTabsWillChange: CustomEvent<obj> -> unit, ?ref': Browser.Types.Element -> unit) =
+    static member tabs (
+            ?onIonTabsDidChange: CustomEvent<obj> -> unit,
+            ?onIonTabsWillChange: CustomEvent<obj> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonTabs()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-tabs on:ionTabsDidChange={onIonTabsDidChange} on:ionTabsWillChange={onIonTabsWillChange} ref={ref'}>{c}</ion-tabs>"""
+            JSX.html $"""<ion-tabs
+                    on:ionTabsDidChange={onIonTabsDidChange}
+                    on:ionTabsWillChange={onIonTabsWillChange}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-tabs>"""
         )
 
     /// <summary></summary>
-    static member text (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member text (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonText()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-text prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-text>"""
+            JSX.html $"""<ion-text
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-text>"""
         )
 
     /// <summary></summary>
@@ -3051,6 +9330,40 @@ type Ion =
             ?onIonChange: CustomEvent<TextareaChangeEventDetail> -> unit,
             ?onIonFocus: CustomEvent<Browser.Types.FocusEvent> -> unit,
             ?onIonInput: CustomEvent<TextareaInputEventDetail> -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonTextarea()
@@ -3090,6 +9403,40 @@ type Ion =
                     on:ionChange={onIonChange}
                     on:ionFocus={onIonFocus}
                     on:ionInput={onIonInput}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-textarea>"""
         )
@@ -3100,11 +9447,83 @@ type Ion =
     /// <para>--border-radius - Border radius of the thumbnail</para>
     /// <para>--size - Size of the thumbnail</para>
     /// </remarks>
-    static member thumbnail (?ref': Browser.Types.Element -> unit) =
+    static member thumbnail (
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonThumbnail()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-thumbnail ref={ref'}>{c}</ion-thumbnail>"""
+            JSX.html $"""<ion-thumbnail
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-thumbnail>"""
         )
 
     /// <summary></summary>
@@ -3112,11 +9531,87 @@ type Ion =
     /// CSS Custom Properties:
     /// <para>--color - Text color of the title</para>
     /// </remarks>
-    static member title (?color: string, ?size: IonSize, ?ref': Browser.Types.Element -> unit) =
+    static member title (
+            ?color: string,
+            ?size: IonSize,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonTitle()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-title prop:color={color} prop:size={size} ref={ref'}>{c}</ion-title>"""
+            JSX.html $"""<ion-title
+                    prop:color={color}
+                    prop:size={size}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-title>"""
         )
 
     /// <summary></summary>
@@ -3163,6 +9658,40 @@ type Ion =
             ?onIonToastWillPresent: Browser.Types.Event -> unit,
             ?onWillDismiss: CustomEvent<OverlayEventDetail<obj>> -> unit,
             ?onWillPresent: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonToast()
@@ -3197,6 +9726,40 @@ type Ion =
                     on:ionToastWillPresent={onIonToastWillPresent}
                     on:willDismiss={onWillDismiss}
                     on:willPresent={onWillPresent}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-toast>"""
         )
@@ -3233,6 +9796,40 @@ type Ion =
             ?onIonBlur: Browser.Types.Event -> unit,
             ?onIonChange: CustomEvent<obj> -> unit,
             ?onIonFocus: Browser.Types.Event -> unit,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
             ?ref': Browser.Types.Element -> unit
         ) =
         defineIonToggle()
@@ -3255,6 +9852,40 @@ type Ion =
                     on:ionBlur={onIonBlur}
                     on:ionChange={onIonChange}
                     on:ionFocus={onIonFocus}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
                     ref={ref'}
                 >{c}</ion-toggle>"""
         )
@@ -3274,10 +9905,86 @@ type Ion =
     /// <para>--padding-start - Left padding if direction is left-to-right, and right padding if direction is right-to-left of the toolbar</para>
     /// <para>... and 1 more CSS properties</para>
     /// </remarks>
-    static member toolbar (?color: string, ?mode: IonMode, ?ref': Browser.Types.Element -> unit) =
+    static member toolbar (
+            ?color: string,
+            ?mode: IonMode,
+            ?onClick: Browser.Types.MouseEvent -> unit,
+            ?onDblClick: Browser.Types.MouseEvent -> unit,
+            ?onMouseDown: Browser.Types.MouseEvent -> unit,
+            ?onMouseUp: Browser.Types.MouseEvent -> unit,
+            ?onMouseEnter: Browser.Types.MouseEvent -> unit,
+            ?onMouseLeave: Browser.Types.MouseEvent -> unit,
+            ?onMouseMove: Browser.Types.MouseEvent -> unit,
+            ?onMouseOver: Browser.Types.MouseEvent -> unit,
+            ?onMouseOut: Browser.Types.MouseEvent -> unit,
+            ?onContextMenu: Browser.Types.MouseEvent -> unit,
+            ?onKeyDown: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyUp: Browser.Types.KeyboardEvent -> unit,
+            ?onKeyPress: Browser.Types.KeyboardEvent -> unit,
+            ?onFocus: Browser.Types.FocusEvent -> unit,
+            ?onBlur: Browser.Types.FocusEvent -> unit,
+            ?onInput: Browser.Types.Event -> unit,
+            ?onChange: Browser.Types.Event -> unit,
+            ?onSubmit: Browser.Types.Event -> unit,
+            ?onScroll: Browser.Types.UIEvent -> unit,
+            ?onWheel: Browser.Types.WheelEvent -> unit,
+            ?onTouchStart: Browser.Types.TouchEvent -> unit,
+            ?onTouchMove: Browser.Types.TouchEvent -> unit,
+            ?onTouchEnd: Browser.Types.TouchEvent -> unit,
+            ?onTouchCancel: Browser.Types.TouchEvent -> unit,
+            ?onPointerDown: Browser.Types.PointerEvent -> unit,
+            ?onPointerUp: Browser.Types.PointerEvent -> unit,
+            ?onPointerMove: Browser.Types.PointerEvent -> unit,
+            ?onPointerEnter: Browser.Types.PointerEvent -> unit,
+            ?onPointerLeave: Browser.Types.PointerEvent -> unit,
+            ?onPointerCancel: Browser.Types.PointerEvent -> unit,
+            ?class': string,
+            ?style: string,
+            ?slot: string,
+            ?id: string,
+            ?ref': Browser.Types.Element -> unit
+        ) =
         defineIonToolbar()
         ElementBuilder(fun children ->
             let c = frag children
-            JSX.html $"""<ion-toolbar prop:color={color} prop:mode={mode} ref={ref'}>{c}</ion-toolbar>"""
+            JSX.html $"""<ion-toolbar
+                    prop:color={color}
+                    prop:mode={mode}
+                    onClick={onClick}
+                    onDblClick={onDblClick}
+                    onMouseDown={onMouseDown}
+                    onMouseUp={onMouseUp}
+                    onMouseEnter={onMouseEnter}
+                    onMouseLeave={onMouseLeave}
+                    onMouseMove={onMouseMove}
+                    onMouseOver={onMouseOver}
+                    onMouseOut={onMouseOut}
+                    onContextMenu={onContextMenu}
+                    onKeyDown={onKeyDown}
+                    onKeyUp={onKeyUp}
+                    onKeyPress={onKeyPress}
+                    onFocus={onFocus}
+                    onBlur={onBlur}
+                    onInput={onInput}
+                    onChange={onChange}
+                    onSubmit={onSubmit}
+                    onScroll={onScroll}
+                    onWheel={onWheel}
+                    onTouchStart={onTouchStart}
+                    onTouchMove={onTouchMove}
+                    onTouchEnd={onTouchEnd}
+                    onTouchCancel={onTouchCancel}
+                    onPointerDown={onPointerDown}
+                    onPointerUp={onPointerUp}
+                    onPointerMove={onPointerMove}
+                    onPointerEnter={onPointerEnter}
+                    onPointerLeave={onPointerLeave}
+                    onPointerCancel={onPointerCancel}
+                    class={class'}
+                    style={style}
+                    slot={slot}
+                    id={id}
+                    ref={ref'}
+                >{c}</ion-toolbar>"""
         )
 

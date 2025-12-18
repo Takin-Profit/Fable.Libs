@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "bun run --hot index.ts",
-    "build": "bun build index.ts --outdir ./dist",
-    "verify": "bun verify.ts"
+    "compile": "dotnet fable Example.fsproj --outDir fable_output --extension .js",
+    "dev": "bun run compile && bun run --hot fable_output/App.js",
+    "build": "bun run compile && bun build fable_output/App.js --outdir ./dist",
+    "watch": "dotnet fable watch Example.fsproj --outDir fable_output --extension .js --run bun run --hot fable_output/App.js"
   },
   "dependencies": {
     "@ionic/core": "^8.4.0",
