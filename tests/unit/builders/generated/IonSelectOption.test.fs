@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-select-option
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSelectOptionTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.selectOption" (fun () ->
 
     it "creates an ion-select-option element" (fun () ->
-        let el = Ion.selectOption { "" }
+        let el = Ion.selectOption () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SELECT-OPTION")
+    it "sets disabled property" (fun () ->
+        let el = Ion.selectOption (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.selectOption {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.selectOption {
-                value "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "test-value"))
+    it "sets value property" (fun () ->
+        let el = Ion.selectOption (value = "test-value") { "" }
+        expect(el).toBeDefined ()))

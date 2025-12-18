@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-datetime-button
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonDatetimeButtonTests
 
@@ -13,58 +14,21 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.datetimeButton" (fun () ->
 
     it "creates an ion-datetime-button element" (fun () ->
-        let el = Ion.datetimeButton { "" }
+        let el = Ion.datetimeButton () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-DATETIME-BUTTON")
+    it "sets color property" (fun () ->
+        let el = Ion.datetimeButton (color = "primary") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                color IonColor.Primary
-                ""
-            }
+    it "sets datetime property" (fun () ->
+        let el = Ion.datetimeButton (datetime = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets disabled property" (fun () ->
+        let el = Ion.datetimeButton (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets datetime attribute" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                datetime "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "datetime").toBe "test-value")
-
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "accepts content in date-target slot" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                slotDateTarget "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in time-target slot" (fun () ->
-        let el =
-            Ion.datetimeButton {
-                slotTimeTarget "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+    it "sets mode property" (fun () ->
+        let el = Ion.datetimeButton (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

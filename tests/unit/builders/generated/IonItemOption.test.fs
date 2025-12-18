@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-item-option
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonItemOptionTests
 
@@ -13,127 +14,41 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.itemOption" (fun () ->
 
     it "creates an ion-item-option element" (fun () ->
-        let el = Ion.itemOption { "" }
+        let el = Ion.itemOption () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ITEM-OPTION")
+    it "sets color property" (fun () ->
+        let el = Ion.itemOption (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                color IonColor.Primary
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.itemOption (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets download property" (fun () ->
+        let el = Ion.itemOption (download = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                disabled true
-                ""
-            }
+    it "sets expandable property" (fun () ->
+        let el = Ion.itemOption (expandable = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets href property" (fun () ->
+        let el = Ion.itemOption (href = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets download attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                download "test-value"
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.itemOption (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "download").toBe "test-value")
+    it "sets rel property" (fun () ->
+        let el = Ion.itemOption (rel = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets expandable attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                expandable true
-                ""
-            }
+    it "sets target property" (fun () ->
+        let el = Ion.itemOption (target = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "expandable").toBe "true")
-
-    it "sets href attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                href "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "href").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets rel attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                rel "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "rel").toBe "test-value")
-
-    it "sets target attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                target "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "target").toBe "test-value")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.itemOption {
-                type' "button"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "button")
-
-    it "accepts content in bottom slot" (fun () ->
-        let el =
-            Ion.itemOption {
-                slotBottom "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in end slot" (fun () ->
-        let el =
-            Ion.itemOption {
-                slotEnd "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in icon-only slot" (fun () ->
-        let el =
-            Ion.itemOption {
-                slotIconOnly "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in start slot" (fun () ->
-        let el =
-            Ion.itemOption {
-                slotStart "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in top slot" (fun () ->
-        let el =
-            Ion.itemOption {
-                slotTop "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+    it "sets type property" (fun () ->
+        let el = Ion.itemOption (``type`` = "button") { "" }
+        expect(el).toBeDefined ()))

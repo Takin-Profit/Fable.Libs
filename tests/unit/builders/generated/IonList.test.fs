@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-list
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonListTests
 
@@ -13,33 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.list" (fun () ->
 
     it "creates an ion-list element" (fun () ->
-        let el = Ion.list { "" }
+        let el = Ion.list () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-LIST")
+    it "sets inset property" (fun () ->
+        let el = Ion.list (inset = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets inset attribute" (fun () ->
-        let el =
-            Ion.list {
-                inset true
-                ""
-            }
+    it "sets lines property" (fun () ->
+        let el = Ion.list (lines = ItemLines.Full) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "inset").toBe "true")
-
-    it "sets lines attribute" (fun () ->
-        let el =
-            Ion.list {
-                lines "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "lines").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.list {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.list (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

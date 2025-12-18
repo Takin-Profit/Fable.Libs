@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-router-outlet
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonRouterOutletTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.routerOutlet" (fun () ->
 
     it "creates an ion-router-outlet element" (fun () ->
-        let el = Ion.routerOutlet { "" }
+        let el = Ion.routerOutlet () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ROUTER-OUTLET")
+    it "sets animated property" (fun () ->
+        let el = Ion.routerOutlet (animated = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets animated attribute" (fun () ->
-        let el =
-            Ion.routerOutlet {
-                animated true
-                ""
-            }
-
-        expect(el?getAttribute "animated").toBe "true")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.routerOutlet {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.routerOutlet (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

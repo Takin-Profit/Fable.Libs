@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-refresher
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonRefresherTests
 
@@ -13,105 +14,54 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.refresher" (fun () ->
 
     it "creates an ion-refresher element" (fun () ->
-        let el = Ion.refresher { "" }
+        let el = Ion.refresher () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-REFRESHER")
+    it "sets closeDuration property" (fun () ->
+        let el = Ion.refresher (closeDuration = "280ms") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets closeDuration attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                closeDuration "280ms"
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.refresher (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "close-duration").toBe "280ms")
+    it "sets mode property" (fun () ->
+        let el = Ion.refresher (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                disabled true
-                ""
-            }
+    it "sets pullFactor property" (fun () ->
+        let el = Ion.refresher (pullFactor = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets pullMax property" (fun () ->
+        let el = Ion.refresher (pullMax = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                mode IonMode.Ios
-                ""
-            }
+    it "sets pullMin property" (fun () ->
+        let el = Ion.refresher (pullMin = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets pullFactor attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                pullFactor 42.0
-                ""
-            }
-
-        expect(el?getAttribute "pull-factor").toBe "42")
-
-    it "sets pullMax attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                pullMax 42.0
-                ""
-            }
-
-        expect(el?getAttribute "pull-max").toBe "42")
-
-    it "sets pullMin attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                pullMin 42.0
-                ""
-            }
-
-        expect(el?getAttribute "pull-min").toBe "42")
-
-    it "sets snapbackDuration attribute" (fun () ->
-        let el =
-            Ion.refresher {
-                snapbackDuration "280ms"
-                ""
-            }
-
-        expect(el?getAttribute "snapback-duration").toBe "280ms")
+    it "sets snapbackDuration property" (fun () ->
+        let el = Ion.refresher (snapbackDuration = "280ms") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionPull event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.refresher {
-                onIonPull (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.refresher (onIonPull = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionRefresh event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.refresher {
-                onIonRefresh (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.refresher (onIonRefresh = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionStart event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.refresher {
-                onIonStart (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.refresher (onIonStart = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

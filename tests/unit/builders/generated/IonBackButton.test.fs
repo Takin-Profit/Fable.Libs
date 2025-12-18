@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-back-button
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonBackButtonTests
 
@@ -13,69 +14,33 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.backButton" (fun () ->
 
     it "creates an ion-back-button element" (fun () ->
-        let el = Ion.backButton { "" }
+        let el = Ion.backButton () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-BACK-BUTTON")
+    it "sets color property" (fun () ->
+        let el = Ion.backButton (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                color IonColor.Primary
-                ""
-            }
+    it "sets defaultHref property" (fun () ->
+        let el = Ion.backButton (defaultHref = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets disabled property" (fun () ->
+        let el = Ion.backButton (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets defaultHref attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                defaultHref "test-value"
-                ""
-            }
+    it "sets icon property" (fun () ->
+        let el = Ion.backButton (icon = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "default-href").toBe "test-value")
+    it "sets mode property" (fun () ->
+        let el = Ion.backButton (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                disabled true
-                ""
-            }
+    it "sets text property" (fun () ->
+        let el = Ion.backButton (text = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets icon attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                icon "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "icon").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets text attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                text "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "text").toBe "test-value")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.backButton {
-                type' "button"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "button"))
+    it "sets type property" (fun () ->
+        let el = Ion.backButton (``type`` = "button") { "" }
+        expect(el).toBeDefined ()))

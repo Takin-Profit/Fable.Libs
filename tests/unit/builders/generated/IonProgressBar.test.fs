@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-progress-bar
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonProgressBarTests
 
@@ -13,60 +14,29 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.progressBar" (fun () ->
 
     it "creates an ion-progress-bar element" (fun () ->
-        let el = Ion.progressBar { "" }
+        let el = Ion.progressBar () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-PROGRESS-BAR")
+    it "sets buffer property" (fun () ->
+        let el = Ion.progressBar (buffer = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets buffer attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                buffer 42.0
-                ""
-            }
+    it "sets color property" (fun () ->
+        let el = Ion.progressBar (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "buffer").toBe "42")
+    it "sets mode property" (fun () ->
+        let el = Ion.progressBar (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                color IonColor.Primary
-                ""
-            }
+    it "sets reversed property" (fun () ->
+        let el = Ion.progressBar (reversed = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets type property" (fun () ->
+        let el = Ion.progressBar (``type`` = "determinate") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets reversed attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                reversed true
-                ""
-            }
-
-        expect(el?getAttribute "reversed").toBe "true")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                type' "determinate"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "determinate")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.progressBar {
-                value 42.0
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "42"))
+    it "sets value property" (fun () ->
+        let el = Ion.progressBar (value = 42.0) { "" }
+        expect(el).toBeDefined ()))

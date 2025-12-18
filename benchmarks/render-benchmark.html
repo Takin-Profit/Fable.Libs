@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Solid JSX vs h() Benchmark</title>
+    <script type="importmap">
+    {
+        "imports": {
+            "solid-js": "https://esm.sh/solid-js@1.9.0",
+            "solid-js/web": "https://esm.sh/solid-js@1.9.0/web",
+            "solid-js/h": "https://esm.sh/solid-js@1.9.0/h",
+            "solid-js/html": "https://esm.sh/solid-js@1.9.0/html"
+        }
+    }
+    </script>
+</head>
+<body>
+    <h1>Solid.js Rendering Benchmark</h1>
+    <p>Open console to see results</p>
+    <div id="app1"></div>
+    <div id="app2"></div>
+    <div id="app3"></div>
+
+    <script type="module">
+        import { createSignal, createRoot } from 'solid-js';
+        import { render } from 'solid-js/web';
+        import { h } from 'solid-js/h';
+        import html from 'solid-js/html';
+
+        const ITERATIONS = 1000;
+        const UPDATES = 100;
+
+        // Benchmark 1: Using h() (hyperscript) - what our CE builders would use
+        function benchmarkH() {
+            const times = [];
+
+            createRoot(() => {
+                const [count, setCount] = createSignal(0);
+
+                // Measure initial render time
+                const start = performance.now();
+                for (let i = 0; i < ITERATIONS; i++) {
+                    h('div', { class: 'container' }, [
+                        h('button', {
+                            'prop:disabled': false,
+                            onClick: () => setCount(c => c + 1)
+                        }, 'Click'),
+                        h('span', {}, count())
+                    ]);
+                }
+                times.push(performance.now() - start);
+            });
+
+            return times[0];
+        }
+
+        // Benchmark 2: Using html tagged template (runtime, but optimized)
+        function benchmarkHtml() {
+            const times = [];
+
+            createRoot(() => {
+                const [count, setCount] = createSignal(0);
+
+                const start = performance.now();
+                for (let i = 0; i < ITERATIONS; i++) {
+                    html`
+                        <div class="container">
+                            <button disabled=${false} onClick=${() => setCount(c => c + 1)}>Click</button>
+                            <span>${count()}</span>
+                        </div>
+                    `;
+                }
+                times.push(performance.now() - start);
+            });
+
+            return times[0];
+        }
+
+        // Benchmark 3: Simulating many prop updates (reactive scenario)
+        function benchmarkReactiveH() {
+            return new Promise(resolve => {
+                createRoot(dispose => {
+                    const [count, setCount] = createSignal(0);
+                    const [color, setColor] = createSignal('primary');
+
+                    // Create element once
+                    const el = h('div', {
+                        'prop:color': () => color(),
+                        'prop:count': () => count()
+                    }, [
+                        h('span', {}, () => `Count: ${count()}`)
+                    ]);
+
+                    const start = performance.now();
+                    for (let i = 0; i < UPDATES; i++) {
+                        setCount(i);
+                        setColor(i % 2 === 0 ? 'primary' : 'secondary');
+                    }
+                    const time = performance.now() - start;
+
+                    dispose();
+                    resolve(time);
+                });
+            });
+        }
+
+        // Benchmark 4: Simulating many prop updates with html
+        function benchmarkReactiveHtml() {
+            return new Promise(resolve => {
+                createRoot(dispose => {
+                    const [count, setCount] = createSignal(0);
+                    const [color, setColor] = createSignal('primary');
+
+                    const el = html`
+                        <div prop:color=${() => color()} prop:count=${() => count()}>
+                            <span>${() => `Count: ${count()}`}</span>
+                        </div>
+                    `;
+
+                    const start = performance.now();
+                    for (let i = 0; i < UPDATES; i++) {
+                        setCount(i);
+                        setColor(i % 2 === 0 ? 'primary' : 'secondary');
+                    }
+                    const time = performance.now() - start;
+
+                    dispose();
+                    resolve(time);
+                });
+            });
+        }
+
+        // Run benchmarks
+        async function runBenchmarks() {
+            console.log('=== Solid.js Rendering Benchmark ===\n');
+
+            // Warm up
+            benchmarkH();
+            benchmarkHtml();
+
+            console.log(`Creating ${ITERATIONS} elements:\n`);
+
+            const hTime = benchmarkH();
+            console.log(`h() (hyperscript):     ${hTime.toFixed(2)}ms`);
+
+            const htmlTime = benchmarkHtml();
+            console.log(`html\`\` (tagged):       ${htmlTime.toFixed(2)}ms`);
+
+            console.log(`\nRatio: h() is ${(hTime / htmlTime).toFixed(2)}x compared to html\`\`\n`);
+
+            console.log(`\n${UPDATES} reactive updates:\n`);
+
+            const reactiveHTime = await benchmarkReactiveH();
+            console.log(`h() reactive updates:   ${reactiveHTime.toFixed(2)}ms`);
+
+            const reactiveHtmlTime = await benchmarkReactiveHtml();
+            console.log(`html\`\` reactive updates: ${reactiveHtmlTime.toFixed(2)}ms`);
+
+            console.log(`\nRatio: h() is ${(reactiveHTime / reactiveHtmlTime).toFixed(2)}x compared to html\`\`\n`);
+
+            console.log('\n=== Summary ===');
+            console.log('For Ionic (Web Components), the difference is likely negligible');
+            console.log('because the heavy rendering happens inside the custom element.');
+        }
+
+        runBenchmarks();
+    </script>
+</body>
+</html>

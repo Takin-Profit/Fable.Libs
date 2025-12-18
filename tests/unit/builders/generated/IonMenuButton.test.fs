@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-menu-button
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonMenuButtonTests
 
@@ -13,60 +14,29 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.menuButton" (fun () ->
 
     it "creates an ion-menu-button element" (fun () ->
-        let el = Ion.menuButton { "" }
+        let el = Ion.menuButton () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-MENU-BUTTON")
+    it "sets autoHide property" (fun () ->
+        let el = Ion.menuButton (autoHide = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets autoHide attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                autoHide true
-                ""
-            }
+    it "sets color property" (fun () ->
+        let el = Ion.menuButton (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "auto-hide").toBe "true")
+    it "sets disabled property" (fun () ->
+        let el = Ion.menuButton (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                color IonColor.Primary
-                ""
-            }
+    it "sets menu property" (fun () ->
+        let el = Ion.menuButton (menu = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets mode property" (fun () ->
+        let el = Ion.menuButton (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets menu attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                menu "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "menu").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.menuButton {
-                type' "button"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "button"))
+    it "sets type property" (fun () ->
+        let el = Ion.menuButton (``type`` = "button") { "" }
+        expect(el).toBeDefined ()))

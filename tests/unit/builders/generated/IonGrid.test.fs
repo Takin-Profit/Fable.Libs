@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-grid
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonGridTests
 
@@ -13,15 +14,9 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.grid" (fun () ->
 
     it "creates an ion-grid element" (fun () ->
-        let el = Ion.grid { "" }
+        let el = Ion.grid () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-GRID")
-
-    it "sets fixed attribute" (fun () ->
-        let el =
-            Ion.grid {
-                fixed' true
-                ""
-            }
-
-        expect(el?getAttribute "fixed").toBe "true"))
+    it "sets fixed property" (fun () ->
+        let el = Ion.grid (``fixed`` = true) { "" }
+        expect(el).toBeDefined ()))

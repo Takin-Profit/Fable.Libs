@@ -18,49 +18,16 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Core Infrastructure (Phase 1) -->
-    <Compile Include="src/Core.fs" />
+    <!-- Core Infrastructure -->
     <Compile Include="src/Types.fs" />
+    <Compile Include="src/Core.fs" />
     <Compile Include="src/Builder.fs" />
 
-    <!-- Generated Ionicons (Phase 1) -->
+    <!-- Generated Ionicons -->
     <Compile Include="src/Ionicons.g.fs" />
 
-    <!-- Generated Component Builders (from TypeScript API) -->
-    <Compile Include="src/Components/Generated/*.g.fs" />
-
-    <!-- Component Modules (will be added incrementally) -->
-    <!-- Phase 1 Components -->
-    <Compile Include="src/Components/App.fs" />
-
-    <!-- Phase 2: Layout & Navigation -->
-    <Compile Include="src/Components/Navigation.fs" />
-    <Compile Include="src/Components/Layout.fs" />
-    <Compile Include="src/Components/Cards.fs" />
-
-    <!-- Phase 3: Lists & Items -->
-    <!-- <Compile Include="src/Components/Lists.fs" /> -->
-
-    <!-- Phase 4: Forms -->
-    <!-- <Compile Include="src/Components/Forms.fs" /> -->
-
-    <!-- Phase 5: Overlays -->
-    <!-- <Compile Include="src/Components/Overlays.fs" /> -->
-    <!-- <Compile Include="src/Controllers.fs" /> -->
-
-    <!-- Phase 6: Progress & Media -->
-    <!-- <Compile Include="src/Components/Progress.fs" /> -->
-    <!-- <Compile Include="src/Components/Media.fs" /> -->
-
-    <!-- Phase 7: Router & Tabs -->
-    <!-- <Compile Include="src/Components/Router.fs" /> -->
-    <!-- <Compile Include="src/Components/Tabs.fs" /> -->
-
-    <!-- Phase 8: Remaining Components -->
-    <!-- <Compile Include="src/Components/Misc.fs" /> -->
-
-    <!-- Main Ion Module (re-exports all builders) -->
-    <Compile Include="src/Ion.fs" />
+    <!-- Generated Ion Module (function-based components) -->
+    <Compile Include="src/Ion.g.fs" />
   </ItemGroup>
 
   <ItemGroup>

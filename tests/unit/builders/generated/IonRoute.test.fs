@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-route
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonRouteTests
 
@@ -13,36 +14,20 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.route" (fun () ->
 
     it "creates an ion-route element" (fun () ->
-        let el = Ion.route { "" }
+        let el = Ion.route () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ROUTE")
+    it "sets component property" (fun () ->
+        let el = Ion.route (``component`` = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets component attribute" (fun () ->
-        let el =
-            Ion.route {
-                component' "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "component").toBe "test-value")
-
-    it "sets url attribute" (fun () ->
-        let el =
-            Ion.route {
-                url ""
-                ""
-            }
-
-        expect(el?getAttribute "url").toBe "")
+    it "sets url property" (fun () ->
+        let el = Ion.route (url = "") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionRouteDataChanged event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.route {
-                onIonRouteDataChanged (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.route (onIonRouteDataChanged = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

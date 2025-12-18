@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-toggle
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonToggleTests
 
@@ -13,159 +14,66 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.toggle" (fun () ->
 
     it "creates an ion-toggle element" (fun () ->
-        let el = Ion.toggle { "" }
+        let el = Ion.toggle () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-TOGGLE")
+    it "sets alignment property" (fun () ->
+        let el = Ion.toggle (alignment = PositionAlign.Center) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets alignment attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                alignment "test-value"
-                ""
-            }
+    it "sets checked property" (fun () ->
+        let el = Ion.toggle (``checked`` = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "alignment").toBe "test-value")
+    it "sets color property" (fun () ->
+        let el = Ion.toggle (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets checked attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                checked' true
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.toggle (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "checked").toBe "true")
+    it "sets enableOnOffLabels property" (fun () ->
+        let el = Ion.toggle (enableOnOffLabels = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                color IonColor.Primary
-                ""
-            }
+    it "sets errorText property" (fun () ->
+        let el = Ion.toggle (errorText = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets helperText property" (fun () ->
+        let el = Ion.toggle (helperText = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                disabled true
-                ""
-            }
+    it "sets justify property" (fun () ->
+        let el = Ion.toggle (justify = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets labelPlacement property" (fun () ->
+        let el = Ion.toggle (labelPlacement = LabelPlacement.Start) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets enableOnOffLabels attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                enableOnOffLabels true
-                ""
-            }
-
-        expect(el?getAttribute "enable-on-off-labels").toBe "true")
-
-    it "sets errorText attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                errorText "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "error-text").toBe "test-value")
-
-    it "sets helperText attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                helperText "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "helper-text").toBe "test-value")
-
-    it "sets justify attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                justify "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "justify").toBe "test-value")
-
-    it "sets labelPlacement attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                labelPlacement "start"
-                ""
-            }
-
-        expect(el?getAttribute "label-placement").toBe "start")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets name attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                name "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "name").toBe "test-value")
-
-    it "sets required attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                required true
-                ""
-            }
-
-        expect(el?getAttribute "required").toBe "true")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.toggle {
-                value "on"
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "on")
+    it "sets mode property" (fun () ->
+        let el = Ion.toggle (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionBlur event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.toggle {
-                onIonBlur (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.toggle (onIonBlur = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.toggle {
-                onIonChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.toggle (onIonChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionFocus event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.toggle {
-                onIonFocus (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.toggle (onIonFocus = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-item-options
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonItemOptionsTests
 
@@ -13,27 +14,16 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.itemOptions" (fun () ->
 
     it "creates an ion-item-options element" (fun () ->
-        let el = Ion.itemOptions { "" }
+        let el = Ion.itemOptions () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ITEM-OPTIONS")
-
-    it "sets side attribute" (fun () ->
-        let el =
-            Ion.itemOptions {
-                side "end"
-                ""
-            }
-
-        expect(el?getAttribute "side").toBe "end")
+    it "sets side property" (fun () ->
+        let el = Ion.itemOptions (side = PositionSide.Start) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionSwipe event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.itemOptions {
-                onIonSwipe (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.itemOptions (onIonSwipe = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

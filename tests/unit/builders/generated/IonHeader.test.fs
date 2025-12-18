@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-header
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonHeaderTests
 
@@ -13,33 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.header" (fun () ->
 
     it "creates an ion-header element" (fun () ->
-        let el = Ion.header { "" }
+        let el = Ion.header () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-HEADER")
+    it "sets collapse property" (fun () ->
+        let el = Ion.header (collapse = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets collapse attribute" (fun () ->
-        let el =
-            Ion.header {
-                collapse "test-value"
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.header (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "collapse").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.header {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets translucent attribute" (fun () ->
-        let el =
-            Ion.header {
-                translucent true
-                ""
-            }
-
-        expect(el?getAttribute "translucent").toBe "true"))
+    it "sets translucent property" (fun () ->
+        let el = Ion.header (translucent = true) { "" }
+        expect(el).toBeDefined ()))

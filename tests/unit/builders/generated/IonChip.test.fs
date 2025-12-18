@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-chip
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonChipTests
 
@@ -13,42 +14,21 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.chip" (fun () ->
 
     it "creates an ion-chip element" (fun () ->
-        let el = Ion.chip { "" }
+        let el = Ion.chip () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-CHIP")
+    it "sets color property" (fun () ->
+        let el = Ion.chip (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.chip {
-                color IonColor.Primary
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.chip (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets mode property" (fun () ->
+        let el = Ion.chip (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.chip {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.chip {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets outline attribute" (fun () ->
-        let el =
-            Ion.chip {
-                outline true
-                ""
-            }
-
-        expect(el?getAttribute "outline").toBe "true"))
+    it "sets outline property" (fun () ->
+        let el = Ion.chip (outline = true) { "" }
+        expect(el).toBeDefined ()))

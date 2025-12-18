@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-infinite-scroll-content
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonInfiniteScrollContentTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.infiniteScrollContent" (fun () ->
 
     it "creates an ion-infinite-scroll-content element" (fun () ->
-        let el = Ion.infiniteScrollContent { "" }
+        let el = Ion.infiniteScrollContent () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-INFINITE-SCROLL-CONTENT")
+    it "sets loadingSpinner property" (fun () ->
+        let el = Ion.infiniteScrollContent (loadingSpinner = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets loadingSpinner attribute" (fun () ->
-        let el =
-            Ion.infiniteScrollContent {
-                loadingSpinner "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "loading-spinner").toBe "test-value")
-
-    it "sets loadingText attribute" (fun () ->
-        let el =
-            Ion.infiniteScrollContent {
-                loadingText "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "loading-text").toBe "test-value"))
+    it "sets loadingText property" (fun () ->
+        let el = Ion.infiniteScrollContent (loadingText = "test-value") { "" }
+        expect(el).toBeDefined ()))

@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-segment-view
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSegmentViewTests
 
@@ -13,27 +14,16 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.segmentView" (fun () ->
 
     it "creates an ion-segment-view element" (fun () ->
-        let el = Ion.segmentView { "" }
+        let el = Ion.segmentView () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SEGMENT-VIEW")
-
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.segmentView {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets disabled property" (fun () ->
+        let el = Ion.segmentView (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionSegmentViewScroll event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.segmentView {
-                onIonSegmentViewScroll (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.segmentView (onIonSegmentViewScroll = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

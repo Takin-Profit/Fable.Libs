@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-item-sliding
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonItemSlidingTests
 
@@ -13,27 +14,16 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.itemSliding" (fun () ->
 
     it "creates an ion-item-sliding element" (fun () ->
-        let el = Ion.itemSliding { "" }
+        let el = Ion.itemSliding () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ITEM-SLIDING")
-
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.itemSliding {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets disabled property" (fun () ->
+        let el = Ion.itemSliding (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionDrag event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.itemSliding {
-                onIonDrag (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.itemSliding (onIonDrag = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-tab-bar
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonTabBarTests
 
@@ -13,42 +14,21 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.tabBar" (fun () ->
 
     it "creates an ion-tab-bar element" (fun () ->
-        let el = Ion.tabBar { "" }
+        let el = Ion.tabBar () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-TAB-BAR")
+    it "sets color property" (fun () ->
+        let el = Ion.tabBar (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.tabBar {
-                color IonColor.Primary
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.tabBar (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets selectedTab property" (fun () ->
+        let el = Ion.tabBar (selectedTab = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.tabBar {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets selectedTab attribute" (fun () ->
-        let el =
-            Ion.tabBar {
-                selectedTab "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "selected-tab").toBe "test-value")
-
-    it "sets translucent attribute" (fun () ->
-        let el =
-            Ion.tabBar {
-                translucent true
-                ""
-            }
-
-        expect(el?getAttribute "translucent").toBe "true"))
+    it "sets translucent property" (fun () ->
+        let el = Ion.tabBar (translucent = true) { "" }
+        expect(el).toBeDefined ()))

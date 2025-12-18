@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-spinner
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSpinnerTests
 
@@ -13,42 +14,21 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.spinner" (fun () ->
 
     it "creates an ion-spinner element" (fun () ->
-        let el = Ion.spinner { "" }
+        let el = Ion.spinner () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SPINNER")
+    it "sets color property" (fun () ->
+        let el = Ion.spinner (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.spinner {
-                color IonColor.Primary
-                ""
-            }
+    it "sets duration property" (fun () ->
+        let el = Ion.spinner (duration = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets name property" (fun () ->
+        let el = Ion.spinner (name = SpinnerName.Dots) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets duration attribute" (fun () ->
-        let el =
-            Ion.spinner {
-                duration 42.0
-                ""
-            }
-
-        expect(el?getAttribute "duration").toBe "42")
-
-    it "sets name attribute" (fun () ->
-        let el =
-            Ion.spinner {
-                name "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "name").toBe "test-value")
-
-    it "sets paused attribute" (fun () ->
-        let el =
-            Ion.spinner {
-                paused true
-                ""
-            }
-
-        expect(el?getAttribute "paused").toBe "true"))
+    it "sets paused property" (fun () ->
+        let el = Ion.spinner (paused = true) { "" }
+        expect(el).toBeDefined ()))

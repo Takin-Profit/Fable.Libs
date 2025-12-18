@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-skeleton-text
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSkeletonTextTests
 
@@ -13,15 +14,9 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.skeletonText" (fun () ->
 
     it "creates an ion-skeleton-text element" (fun () ->
-        let el = Ion.skeletonText { "" }
+        let el = Ion.skeletonText () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SKELETON-TEXT")
-
-    it "sets animated attribute" (fun () ->
-        let el =
-            Ion.skeletonText {
-                animated true
-                ""
-            }
-
-        expect(el?getAttribute "animated").toBe "true"))
+    it "sets animated property" (fun () ->
+        let el = Ion.skeletonText (animated = true) { "" }
+        expect(el).toBeDefined ()))

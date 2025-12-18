@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-router-link
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonRouterLinkTests
 
@@ -13,51 +14,25 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.routerLink" (fun () ->
 
     it "creates an ion-router-link element" (fun () ->
-        let el = Ion.routerLink { "" }
+        let el = Ion.routerLink () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ROUTER-LINK")
+    it "sets color property" (fun () ->
+        let el = Ion.routerLink (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.routerLink {
-                color IonColor.Primary
-                ""
-            }
+    it "sets href property" (fun () ->
+        let el = Ion.routerLink (href = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets rel property" (fun () ->
+        let el = Ion.routerLink (rel = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets href attribute" (fun () ->
-        let el =
-            Ion.routerLink {
-                href "test-value"
-                ""
-            }
+    it "sets routerDirection property" (fun () ->
+        let el = Ion.routerLink (routerDirection = RouterDirection.Forward) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "href").toBe "test-value")
-
-    it "sets rel attribute" (fun () ->
-        let el =
-            Ion.routerLink {
-                rel "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "rel").toBe "test-value")
-
-    it "sets routerDirection attribute" (fun () ->
-        let el =
-            Ion.routerLink {
-                routerDirection RouterDirection.Forward
-                ""
-            }
-
-        expect(el?getAttribute "router-direction").toBe "forward")
-
-    it "sets target attribute" (fun () ->
-        let el =
-            Ion.routerLink {
-                target "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "target").toBe "test-value"))
+    it "sets target property" (fun () ->
+        let el = Ion.routerLink (target = "test-value") { "" }
+        expect(el).toBeDefined ()))

@@ -1,6 +1,6 @@
 #!/usr/bin/env dotnet fsi
-// GenerateComponentsFull.fsx - Generate COMPLETE type-safe F# component builders
-// Includes: properties, events (typed), methods, slots
+// GenerateComponentsFull.fsx - Generate function-based Ion module
+// Produces: src/Ion.g.fs with static methods using ElementBuilder pattern
 // Run with: dotnet fsi scripts/GenerateComponentsFull.fsx
 
 #r "nuget: System.Text.Json"
@@ -42,13 +42,16 @@ type MethodInfo =
 
 type SlotInfo = { name: string; description: string }
 
+type CssVarInfo = { name: string; description: string }
+
 type ComponentAPI =
     { tag: string
       description: string
       props: PropInfo array
       events: EventInfo array
       methods: MethodInfo array
-      slots: SlotInfo array }
+      slots: SlotInfo array
+      cssVars: CssVarInfo array }
 
 // ============================================================================
 // F# NAME HELPERS
@@ -73,114 +76,116 @@ let toCamelCase (s: string) =
 
 let fsharpKeywords =
     Set.ofList
-        [ "type"
-          "class"
-          "module"
-          "open"
-          "let"
-          "in"
-          "for"
-          "while"
-          "do"
-          "done"
-          "if"
-          "then"
-          "else"
-          "elif"
-          "match"
-          "with"
-          "function"
-          "fun"
-          "try"
-          "finally"
-          "raise"
-          "exception"
-          "val"
-          "mutable"
-          "override"
-          "abstract"
-          "virtual"
-          "default"
-          "static"
-          "member"
-          "interface"
-          "inherit"
-          "base"
-          "as"
-          "when"
-          "true"
-          "false"
-          "null"
-          "and"
-          "or"
-          "not"
-          "of"
-          "rec"
-          "use"
-          "yield"
-          "return"
-          "to"
-          "downto"
-          "begin"
-          "end"
-          "new"
-          "lazy"
-          "assert"
-          "upcast"
-          "downcast"
-          "namespace"
-          "extern"
-          "void"
-          "public"
-          "private"
-          "internal"
-          "global"
-          // Special keywords that require escaping for computation expressions
-          "fixed"
-          "checked"
-          "component" ]
+        [ "type"; "class"; "module"; "open"; "let"; "in"; "for"; "while"; "do"; "done"
+          "if"; "then"; "else"; "elif"; "match"; "with"; "function"; "fun"; "try"
+          "finally"; "raise"; "exception"; "val"; "mutable"; "override"; "abstract"
+          "virtual"; "default"; "static"; "member"; "interface"; "inherit"; "base"
+          "as"; "when"; "true"; "false"; "null"; "and"; "or"; "not"; "of"; "rec"
+          "use"; "yield"; "return"; "to"; "downto"; "begin"; "end"; "new"; "lazy"
+          "assert"; "upcast"; "downcast"; "namespace"; "extern"; "void"; "public"
+          "private"; "internal"; "global"; "fixed"; "checked"; "component"; "class'" ]
 
-let escapeName (name: string) =
-    if fsharpKeywords.Contains name then name + "'" else name
+let escapeParamName (name: string) =
+    let camel = toCamelCase name
+    if fsharpKeywords.Contains camel then
+        sprintf "``%s``" camel
+    else
+        camel
 
 // ============================================================================
-// TYPE MAPPING
+// TYPE MAPPING - Updated for StringEnum types
 // ============================================================================
 
-/// Map TypeScript type to F# type
+/// Map TypeScript type to F# type for function parameters
 let rec mapType (tsType: string) (propName: string) : string =
     let t = tsType.Trim()
 
     // Boolean types
     if t = "boolean" || t.StartsWith("boolean") then
         "bool"
-    // Number types
+    // Number types - use int for integer-like props, float otherwise
     elif t = "number" || t.StartsWith("number") then
-        "float"
-    // String literal union for mode
+        if propName.EndsWith("Count") || propName.EndsWith("Index") || propName = "length" then
+            "int"
+        else
+            "float"
+    // Mode type
     elif t = "\"ios\" | \"md\"" || t.Contains("\"ios\"") && t.Contains("\"md\"") then
         "IonMode"
     // Color type
-    elif propName = "color" && t.Contains("Color") then
+    elif propName = "color" && (t.Contains("Color") || t = "string") then
         "IonColor"
     // RouterDirection
     elif propName = "routerDirection" then
         "RouterDirection"
-    // Size literals
-    elif t.Contains("'small'") && t.Contains("'large'") then
+    // Fill type
+    elif propName = "fill" && (t.Contains("clear") || t.Contains("solid")) then
+        "ButtonFill"
+    // Size type
+    elif propName = "size" && (t.Contains("small") || t.Contains("large")) then
         "IonSize"
-    // Fill literals
-    elif t.Contains("'clear'") && t.Contains("'solid'") then
-        "IonFill"
-    // Expand literals
-    elif t.Contains("'block'") && t.Contains("'full'") then
+    // Expand type
+    elif propName = "expand" && (t.Contains("block") || t.Contains("full")) then
         "ButtonExpand"
-    // Shape literals
-    elif t = "\"round\" | undefined" || t = "'round' | undefined" then
+    // Shape type
+    elif propName = "shape" && t.Contains("round") then
         "ButtonShape"
     // Handle behavior
-    elif t.Contains("\"cycle\"") && t.Contains("\"none\"") then
+    elif propName = "handleBehavior" && (t.Contains("cycle") || t.Contains("none")) then
         "HandleBehavior"
+    // Label placement (for ion-label position prop and other labelPlacement props)
+    elif propName = "labelPlacement" then
+        "LabelPlacement"
+    elif propName = "position" && (t.Contains("fixed") || t.Contains("floating") || t.Contains("stacked")) then
+        "LabelPlacement"
+    // Input type
+    elif propName = "type" && t.Contains("text") && t.Contains("email") then
+        "TextFieldType"
+    // Spinner
+    elif propName = "spinner" || propName = "name" && t.Contains("bubbles") then
+        "SpinnerName"
+    // Toast position
+    elif propName = "position" && t.Contains("top") && t.Contains("bottom") then
+        "ToastPosition"
+    // Fab position vertical
+    elif propName = "vertical" && (t.Contains("top") || t.Contains("bottom") || t.Contains("center")) then
+        "VerticalPosition"
+    // Fab position horizontal
+    elif propName = "horizontal" && (t.Contains("start") || t.Contains("end") || t.Contains("center")) then
+        "HorizontalPosition"
+    // Toast layout
+    elif propName = "layout" && t.Contains("stacked") then
+        "ToastLayout"
+    // Segment layout
+    elif propName = "layout" && t.Contains("icon-top") then
+        "SegmentButtonLayout"
+    // Tab button layout
+    elif propName = "layout" && t.Contains("icon-start") then
+        "TabButtonLayout"
+    // Select interface
+    elif propName = "interface" && t.Contains("alert") then
+        "SelectInterface"
+    // Popover size
+    elif propName = "size" && t.Contains("cover") && t.Contains("auto") then
+        "PopoverSize"
+    // Trigger action
+    elif propName = "triggerAction" then
+        "TriggerAction"
+    // Position side
+    elif propName = "side" && (t.Contains("start") || t.Contains("end") || t.Contains("top")) then
+        "PositionSide"
+    // Position align
+    elif propName = "alignment" || propName = "align" then
+        "PositionAlign"
+    // Lines type
+    elif propName = "lines" && (t.Contains("full") || t.Contains("inset") || t.Contains("none")) then
+        "ItemLines"
+    // Datetime presentation
+    elif propName = "presentation" && t.Contains("date") then
+        "DatetimePresentation"
+    // Autocomplete
+    elif propName = "autocomplete" then
+        "AutocompleteType"
     // Breakpoints array
     elif t = "number[] | undefined" || t = "number[]" then
         "float array"
@@ -245,148 +250,145 @@ let mapEventDetailType (detail: string) : string =
     | _ -> "obj"
 
 // ============================================================================
-// CODE GENERATION
+// CODE GENERATION - Function-based pattern
 // ============================================================================
 
-/// Enum types that should have string overloads
-let enumTypes =
-    Set.ofList
-        [ "IonMode"
-          "IonColor"
-          "IonSize"
-          "IonFill"
-          "ButtonExpand"
-          "ButtonShape"
-          "HandleBehavior"
-          "RouterDirection"
-          "IonSlot"
-          "LabelPlacement"
-          "InputType"
-          "SpinnerName"
-          "ToastPosition"
-          "SelectInterface"
-          "AlertButtonRole"
-          "Justification"
-          "AnimationDirection"
-          "TextAlign"
-          "ListLines"
-          "ItemLines"
-          "SegmentButtonLayout"
-          "PopoverSize"
-          "SearchbarType" ]
+/// Generate method name from tag (ion-button -> button)
+let tagToMethodName (tag: string) : string =
+    let withoutIon =
+        if tag.StartsWith("ion-") then tag.Substring(4)
+        else tag
+    toCamelCase withoutIon
 
-/// Generate property custom operation
-let generateProp (prop: PropInfo) : string list =
-    let opName = escapeName (toCamelCase prop.name)
-    let methodName = toPascalCase prop.name
-    let fsharpType = mapType prop.type_ prop.name
-    let attrName = prop.attribute |> Option.defaultValue prop.name
+/// Generate define function name from tag
+let tagToDefineName (tag: string) : string =
+    "define" + toPascalCase tag
 
-    let lines =
-        [ sprintf "    /// %s" (prop.description.Replace("\n", " ").Substring(0, min 80 prop.description.Length))
-          sprintf "    [<CustomOperation(\"%s\")>]" opName
-          sprintf "    member _.%s(state: BuilderState, value: %s) =" methodName fsharpType
-          sprintf "        state.Attrs.Add(\"%s\", box value)" attrName
-          "        state"
-          "" ]
+/// Generate parameter list for a component
+let generateParams (api: ComponentAPI) : string =
+    let props =
+        api.props
+        |> Array.filter (fun p ->
+            // Skip internal/deprecated props
+            not (p.name.StartsWith("_")) &&
+            not (p.description.Contains("deprecated")))
+        |> Array.map (fun p ->
+            let paramName = escapeParamName p.name
+            let fsharpType = mapType p.type_ p.name
+            sprintf "?%s: %s" paramName fsharpType)
 
-    // Add string overload for enum types (with different operation name for Fable compatibility)
-    let withStringOverload =
-        if enumTypes.Contains fsharpType then
-            lines
-            @ [ sprintf "    [<CustomOperation(\"%sStr\")>]" opName
-                sprintf "    member _.%sStr(state: BuilderState, value: string) =" methodName
-                sprintf "        state.Attrs.Add(\"%s\", box value)" attrName
-                "        state"
-                "" ]
-        else
-            lines
+    let events =
+        api.events
+        |> Array.map (fun e ->
+            let paramName = "on" + toPascalCase e.name
+            let detailType = mapEventDetailType e.detail
+            let handlerType =
+                if detailType = "unit" then
+                    "Browser.Types.Event -> unit"
+                else
+                    sprintf "CustomEvent<%s> -> unit" detailType
+            sprintf "?%s: %s" paramName handlerType)
 
-    // Add reactive variant for bool/color
-    if fsharpType = "bool" || fsharpType = "IonColor" then
-        withStringOverload
-        @ [ sprintf "    [<CustomOperation(\"%s'\")>]" opName
-            sprintf "    member _.%sReactive(state: BuilderState, accessor: unit -> %s) =" methodName fsharpType
-            sprintf "        state.Attrs.Add(\"%s\", box accessor)" attrName
-            "        state"
-            "" ]
+    // Add ref parameter
+    let refParam = [| "?ref': Browser.Types.Element -> unit" |]
+
+    let allParams = Array.concat [| props; events; refParam |]
+
+    if allParams.Length = 0 then
+        "()"
     else
-        withStringOverload
-
-/// Generate event custom operation
-let generateEvent (event: EventInfo) : string list =
-    let eventName = "on" + toPascalCase event.name
-    let opName = toCamelCase eventName
-    let detailType = mapEventDetailType event.detail
-
-    let handlerType =
-        if detailType = "unit" then
-            "(Browser.Types.Event -> unit)"
+        // Format with line breaks for readability when > 3 params
+        if allParams.Length <= 3 then
+            "(" + String.Join(", ", allParams) + ")"
         else
-            sprintf "(CustomEvent<%s> -> unit)" detailType
+            let indent = "            "
+            sprintf "(\n%s%s\n        )" indent (String.Join(",\n" + indent, allParams))
 
-    [ sprintf "    /// %s" (event.description.Replace("\n", " ").Substring(0, min 80 event.description.Length))
-      sprintf "    [<CustomOperation(\"%s\")>]" opName
-      sprintf "    member _.%s(state: BuilderState, handler: %s) =" (toPascalCase eventName) handlerType
-      sprintf "        state.Attrs.Add(\"%s\", box handler)" opName
-      "        state"
-      "" ]
+/// Generate JSX.html template with prop: and on: prefixes
+let generateJsxTemplate (api: ComponentAPI) : string =
+    let tag = api.tag
 
-/// Generate slot helper operation
-/// Instead of wrapping with JSX.create (which needs compile-time props),
-/// we add a helper that consumers can use with the slot attribute pattern
-let generateSlot (slot: SlotInfo) : string list =
-    if String.IsNullOrEmpty(slot.name) then
-        [] // Default slot doesn't need explicit operation
+    let propBindings =
+        api.props
+        |> Array.filter (fun p ->
+            not (p.name.StartsWith("_")) &&
+            not (p.description.Contains("deprecated")))
+        |> Array.map (fun p ->
+            let paramName = escapeParamName p.name
+            sprintf "prop:%s={%s}" p.name paramName)
+
+    let eventBindings =
+        api.events
+        |> Array.map (fun e ->
+            let paramName = "on" + toPascalCase e.name
+            sprintf "on:%s={%s}" e.name paramName)
+
+    let refBinding = [| "ref={ref'}" |]
+
+    let allBindings = Array.concat [| propBindings; eventBindings; refBinding |]
+
+    if allBindings.Length <= 4 then
+        // Single line
+        let attrs = String.Join(" ", allBindings)
+        sprintf "<%s %s>{c}</%s>" tag attrs tag
     else
-        let slotName = slot.name
-        let opName = "slot" + toPascalCase slotName
+        // Multi-line
+        let indent = "                    "
+        let attrs = String.Join("\n" + indent, allBindings)
+        sprintf "<%s\n%s%s\n                >{c}</%s>" tag indent attrs tag
 
-        // Generate a simple slot marker - consumers use standard slot attribute
-        [ sprintf "    /// Slot: %s - %s" slotName (slot.description.Replace("\n", " "))
-          sprintf "    /// Usage: Add slot=\"%s\" attribute to child element" slotName
-          sprintf "    [<CustomOperation(\"%s\")>]" opName
-          sprintf "    member _.%s(state: BuilderState, content: obj) =" (toPascalCase opName)
-          sprintf "        // Add content to children - user should add slot=\"%s\" to the child" slotName
-          sprintf "        state.Children.Add(content)"
-          "        state"
-          "" ]
+/// Generate a single component static method
+/// Escape XML special characters for doc comments
+let escapeXml (s: string) =
+    s.Replace("&", "&amp;")
+     .Replace("<", "&lt;")
+     .Replace(">", "&gt;")
+     .Replace("\"", "&quot;")
 
-/// Generate complete component builder
-let generateBuilder (api: ComponentAPI) : string =
-    let builderName = (toPascalCase api.tag).Replace("Ion", "Ion") + "Builder"
-    let tagName = api.tag
+/// Generate CSS custom properties documentation
+let generateCssVarsDoc (cssVars: CssVarInfo array) : string =
+    if cssVars.Length = 0 then ""
+    else
+        let sb = System.Text.StringBuilder()
+        sb.AppendLine("    /// <remarks>") |> ignore
+        sb.AppendLine("    /// CSS Custom Properties:") |> ignore
+        // Limit to first 10 for readability
+        let varsToShow = if cssVars.Length > 10 then Array.take 10 cssVars else cssVars
+        for v in varsToShow do
+            let desc = escapeXml v.description
+            sb.AppendLine(sprintf "    /// <para>%s - %s</para>" v.name desc) |> ignore
+        if cssVars.Length > 10 then
+            sb.AppendLine(sprintf "    /// <para>... and %d more CSS properties</para>" (cssVars.Length - 10)) |> ignore
+        sb.AppendLine("    /// </remarks>") |> ignore
+        sb.ToString()
 
-    let header =
-        [ sprintf "/// Builder for <%s>" tagName
-          sprintf "/// %s" (api.description.Replace("\n", " "))
-          sprintf "type %s() =" builderName
-          sprintf "    inherit IonBuilderBase(\"%s\")" tagName
-          "" ]
+let generateComponent (api: ComponentAPI) : string =
+    let methodName = tagToMethodName api.tag
+    let defineName = tagToDefineName api.tag
+    let paramList = generateParams api
+    let template = generateJsxTemplate api
 
-    let props = api.props |> Array.toList |> List.collect generateProp
-    let events = api.events |> Array.toList |> List.collect generateEvent
-    let slots = api.slots |> Array.toList |> List.collect generateSlot
+    // Truncate description
+    let desc =
+        let d = api.description.Replace("\n", " ").Replace("\r", "")
+        if d.Length > 80 then d.Substring(0, 77) + "..." else d
 
-    String.concat nl (header @ props @ events @ slots)
+    // Generate CSS vars doc
+    let cssVarsDoc = generateCssVarsDoc api.cssVars
 
-/// Generate module file
-let generateModuleFile (api: ComponentAPI) : string =
-    let header =
-        [ "// Auto-generated from @ionic/core docs.json"
-          "// Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx"
-          ""
-          "namespace TakinProfit.Fable.Solid.Ionic.Components"
-          ""
-          "open Fable.Core"
-          "open Fable.Core.JsInterop"
-          "open Browser.Types"
-          "open TakinProfit.Fable.Solid.Ionic"
-          "" ]
-
-    let builder = generateBuilder api
-
-    String.concat nl (header @ [ builder ])
+    // Build the method string
+    let sb = System.Text.StringBuilder()
+    sb.AppendLine(sprintf "    /// <summary>%s</summary>" (escapeXml desc)) |> ignore
+    if cssVarsDoc.Length > 0 then
+        sb.Append(cssVarsDoc) |> ignore
+    sb.AppendLine(sprintf "    static member %s %s =" methodName paramList) |> ignore
+    sb.AppendLine(sprintf "        %s()" defineName) |> ignore
+    sb.AppendLine("        ElementBuilder(fun children ->") |> ignore
+    sb.AppendLine("            let c = frag children") |> ignore
+    sb.AppendLine(sprintf "            JSX.html $\"\"\"%s\"\"\"" template) |> ignore
+    sb.AppendLine("        )") |> ignore
+    sb.AppendLine() |> ignore
+    sb.ToString()
 
 // ============================================================================
 // JSON PARSING
@@ -394,36 +396,21 @@ let generateModuleFile (api: ComponentAPI) : string =
 
 let tryGetString (element: JsonElement) (propName: string) : string option =
     let mutable result = Unchecked.defaultof<JsonElement>
-
     if element.TryGetProperty(propName, &result) then
-        try
-            Some(result.GetString())
-        with _ ->
-            None
-    else
-        None
+        try Some(result.GetString()) with _ -> None
+    else None
 
 let tryGetBool (element: JsonElement) (propName: string) : bool =
     let mutable result = Unchecked.defaultof<JsonElement>
-
     if element.TryGetProperty(propName, &result) then
-        try
-            result.GetBoolean()
-        with _ ->
-            false
-    else
-        false
+        try result.GetBoolean() with _ -> false
+    else false
 
 let tryGetArray (element: JsonElement) (propName: string) : JsonElement array =
     let mutable result = Unchecked.defaultof<JsonElement>
-
-    if
-        element.TryGetProperty(propName, &result)
-        && result.ValueKind = JsonValueKind.Array
-    then
+    if element.TryGetProperty(propName, &result) && result.ValueKind = JsonValueKind.Array then
         [| for item in result.EnumerateArray() -> item |]
-    else
-        [||]
+    else [||]
 
 let parseComponent (filePath: string) : ComponentAPI option =
     try
@@ -465,27 +452,73 @@ let parseComponent (filePath: string) : ComponentAPI option =
                           description = tryGetString p "description" |> Option.defaultValue "" })
                   returns =
                     let ret = tryGetArray m "returns" |> Array.tryHead
-
-                    ret
-                    |> Option.bind (fun r -> tryGetString r "type")
-                    |> Option.defaultValue "unit" })
+                    ret |> Option.bind (fun r -> tryGetString r "type") |> Option.defaultValue "unit" })
 
         let slots =
             tryGetArray root "slots"
             |> Array.map (fun s ->
-                { name = tryGetString s "name" |> Option.defaultValue ""
+                { SlotInfo.name = tryGetString s "name" |> Option.defaultValue ""
                   description = tryGetString s "description" |> Option.defaultValue "" })
 
-        Some
-            { tag = tag
-              description = description
-              props = props
-              events = events
-              methods = methods
-              slots = slots }
+        let cssVars =
+            tryGetArray root "cssVars"
+            |> Array.map (fun c ->
+                { CssVarInfo.name = tryGetString c "name" |> Option.defaultValue ""
+                  description = tryGetString c "description" |> Option.defaultValue "" })
+            |> Array.distinctBy (fun c -> c.name) // Remove duplicates
+
+        Some { tag = tag; description = description; props = props; events = events; methods = methods; slots = slots; cssVars = cssVars }
     with ex ->
         printfn "Error parsing %s: %s" filePath ex.Message
         None
+
+// ============================================================================
+// FILE GENERATION
+// ============================================================================
+
+let generateFile (apis: ComponentAPI array) : string =
+    let sb = System.Text.StringBuilder()
+
+    // Header
+    sb.AppendLine("// Auto-generated from @ionic/core docs.json") |> ignore
+    sb.AppendLine("// Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx") |> ignore
+    sb.AppendLine(sprintf "// Generated: %s" (DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"))) |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("namespace TakinProfit.Fable.Solid.Ionic") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("open Fable.Core") |> ignore
+    sb.AppendLine("open Fable.Core.JsInterop") |> ignore
+    sb.AppendLine("open Browser.Types") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("// ============================================================================") |> ignore
+    sb.AppendLine("// DEFINE CUSTOM ELEMENT IMPORTS") |> ignore
+    sb.AppendLine("// ============================================================================") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("[<AutoOpen>]") |> ignore
+    sb.AppendLine("module private IonInternal =") |> ignore
+
+    // Define imports (indented inside module)
+    for api in apis do
+        let defineName = tagToDefineName api.tag
+        sb.AppendLine(sprintf "    [<Import(\"defineCustomElement\", \"@ionic/core/components/%s\")>]" api.tag) |> ignore
+        sb.AppendLine(sprintf "    let %s: unit -> unit = jsNative" defineName) |> ignore
+        sb.AppendLine() |> ignore
+
+    // Ion type header
+    sb.AppendLine("// ============================================================================") |> ignore
+    sb.AppendLine("// ION MODULE - Function-based component builders") |> ignore
+    sb.AppendLine("// ============================================================================") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("/// Ionic components using function-based API with optional parameters.") |> ignore
+    sb.AppendLine("/// Props are passed as function params to preserve SolidJS reactivity.") |> ignore
+    sb.AppendLine("/// Children are collected via ElementBuilder computation expression.") |> ignore
+    sb.AppendLine("type Ion =") |> ignore
+
+    // Components
+    for api in apis do
+        sb.Append(generateComponent api) |> ignore
+
+    sb.ToString()
 
 // ============================================================================
 // MAIN
@@ -494,40 +527,35 @@ let parseComponent (filePath: string) : ComponentAPI option =
 let main () =
     let scriptDir = __SOURCE_DIRECTORY__
     let apiDir = Path.Combine(scriptDir, "api-full")
-    let outputDir = Path.Combine(scriptDir, "..", "src", "Components", "Generated")
-
-    // Create output directory
-    Directory.CreateDirectory(outputDir) |> ignore
+    let outputPath = Path.Combine(scriptDir, "..", "src", "Ion.g.fs")
 
     // Get all JSON files (excluding index.json)
     let jsonFiles =
         Directory.GetFiles(apiDir, "*.json")
         |> Array.filter (fun f -> not (f.EndsWith("index.json")))
+        |> Array.sort
 
     printfn "Found %d component API files" jsonFiles.Length
 
-    // Parse and generate
-    let mutable generated = 0
+    // Parse all components
+    let apis =
+        jsonFiles
+        |> Array.choose parseComponent
+        |> Array.sortBy (fun api -> api.tag)
 
-    for file in jsonFiles do
-        match parseComponent file with
-        | Some api ->
-            let fileName = sprintf "%s.g.fs" (toPascalCase api.tag)
-            let filePath = Path.Combine(outputDir, fileName)
-            let content = generateModuleFile api
-            File.WriteAllText(filePath, content)
+    printfn "Successfully parsed %d components" apis.Length
 
-            printfn
-                "✓ %s: %d props, %d events, %d methods, %d slots"
-                api.tag
-                api.props.Length
-                api.events.Length
-                api.methods.Length
-                api.slots.Length
+    // Generate the file
+    let content = generateFile apis
+    File.WriteAllText(outputPath, content)
 
-            generated <- generated + 1
-        | None -> ()
+    printfn "✓ Generated %s" outputPath
+    printfn "  Components: %d" apis.Length
 
-    printfn "\nDone! Generated %d component builder files" generated
+    // Summary stats
+    let totalProps = apis |> Array.sumBy (fun a -> a.props.Length)
+    let totalEvents = apis |> Array.sumBy (fun a -> a.events.Length)
+    printfn "  Total props: %d" totalProps
+    printfn "  Total events: %d" totalEvents
 
 main ()

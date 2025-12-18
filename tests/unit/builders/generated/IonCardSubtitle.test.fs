@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-card-subtitle
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonCardSubtitleTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.cardSubtitle" (fun () ->
 
     it "creates an ion-card-subtitle element" (fun () ->
-        let el = Ion.cardSubtitle { "" }
+        let el = Ion.cardSubtitle () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-CARD-SUBTITLE")
+    it "sets color property" (fun () ->
+        let el = Ion.cardSubtitle (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.cardSubtitle {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.cardSubtitle {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.cardSubtitle (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

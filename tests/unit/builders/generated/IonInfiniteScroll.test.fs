@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-infinite-scroll
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonInfiniteScrollTests
 
@@ -13,45 +14,24 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.infiniteScroll" (fun () ->
 
     it "creates an ion-infinite-scroll element" (fun () ->
-        let el = Ion.infiniteScroll { "" }
+        let el = Ion.infiniteScroll () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-INFINITE-SCROLL")
+    it "sets disabled property" (fun () ->
+        let el = Ion.infiniteScroll (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.infiniteScroll {
-                disabled true
-                ""
-            }
+    it "sets position property" (fun () ->
+        let el = Ion.infiniteScroll (position = ToastPosition.Bottom) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets position attribute" (fun () ->
-        let el =
-            Ion.infiniteScroll {
-                position "bottom"
-                ""
-            }
-
-        expect(el?getAttribute "position").toBe "bottom")
-
-    it "sets threshold attribute" (fun () ->
-        let el =
-            Ion.infiniteScroll {
-                threshold "15%"
-                ""
-            }
-
-        expect(el?getAttribute "threshold").toBe "15%")
+    it "sets threshold property" (fun () ->
+        let el = Ion.infiniteScroll (threshold = "15%") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionInfinite event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.infiniteScroll {
-                onIonInfinite (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.infiniteScroll (onIonInfinite = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

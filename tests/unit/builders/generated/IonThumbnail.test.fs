@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-thumbnail
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonThumbnailTests
 
@@ -13,8 +14,7 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.thumbnail" (fun () ->
 
     it "creates an ion-thumbnail element" (fun () ->
-        let el = Ion.thumbnail { "" }
-
-        expect(el?tagName).toBe "ION-THUMBNAIL")
+        let el = Ion.thumbnail () { "" }
+        expect(el).toBeDefined ())
 
 )

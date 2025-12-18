@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-input-otp
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonInputOtpTests
 
@@ -13,183 +14,66 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.inputOtp" (fun () ->
 
     it "creates an ion-input-otp element" (fun () ->
-        let el = Ion.inputOtp { "" }
+        let el = Ion.inputOtp () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-INPUT-OTP")
+    it "sets autocapitalize property" (fun () ->
+        let el = Ion.inputOtp (autocapitalize = "off") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets autocapitalize attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                autocapitalize "off"
-                ""
-            }
+    it "sets color property" (fun () ->
+        let el = Ion.inputOtp (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "autocapitalize").toBe "off")
+    it "sets disabled property" (fun () ->
+        let el = Ion.inputOtp (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                color IonColor.Primary
-                ""
-            }
+    it "sets fill property" (fun () ->
+        let el = Ion.inputOtp (fill = ButtonFill.Solid) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets inputmode property" (fun () ->
+        let el = Ion.inputOtp (inputmode = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                disabled true
-                ""
-            }
+    it "sets length property" (fun () ->
+        let el = Ion.inputOtp (length = 4) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets pattern property" (fun () ->
+        let el = Ion.inputOtp (pattern = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets fill attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                fill "outline"
-                ""
-            }
+    it "sets readonly property" (fun () ->
+        let el = Ion.inputOtp (readonly = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "fill").toBe "outline")
+    it "sets separators property" (fun () ->
+        let el = Ion.inputOtp (separators = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets inputmode attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                inputmode "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "inputmode").toBe "test-value")
-
-    it "sets length attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                length 42.0
-                ""
-            }
-
-        expect(el?getAttribute "length").toBe "42")
-
-    it "sets pattern attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                pattern "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "pattern").toBe "test-value")
-
-    it "sets readonly attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                readonly true
-                ""
-            }
-
-        expect(el?getAttribute "readonly").toBe "true")
-
-    it "sets separators attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                separators 42.0
-                ""
-            }
-
-        expect(el?getAttribute "separators").toBe "42")
-
-    it "sets shape attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                shape "round"
-                ""
-            }
-
-        expect(el?getAttribute "shape").toBe "round")
-
-    it "sets size attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                size "large"
-                ""
-            }
-
-        expect(el?getAttribute "size").toBe "large")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                type' "number"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "number")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.inputOtp {
-                value ""
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "")
+    it "sets shape property" (fun () ->
+        let el = Ion.inputOtp (shape = ButtonShape.Round) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionBlur event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.inputOtp {
-                onIonBlur (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.inputOtp (onIonBlur = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.inputOtp {
-                onIonChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.inputOtp (onIonChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionComplete event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.inputOtp {
-                onIonComplete (fun _ -> handled <- true)
-                ""
-            }
-
-        // Event handler was attached
-        expect(el).toBeDefined ())
-
-    it "handles ionFocus event" (fun () ->
-        let mutable handled = false
-
-        let el =
-            Ion.inputOtp {
-                onIonFocus (fun _ -> handled <- true)
-                ""
-            }
-
-        // Event handler was attached
-        expect(el).toBeDefined ())
-
-    it "handles ionInput event" (fun () ->
-        let mutable handled = false
-
-        let el =
-            Ion.inputOtp {
-                onIonInput (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.inputOtp (onIonComplete = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

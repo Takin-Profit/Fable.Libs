@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-tab
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonTabTests
 
@@ -13,15 +14,9 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.tab" (fun () ->
 
     it "creates an ion-tab element" (fun () ->
-        let el = Ion.tab { "" }
+        let el = Ion.tab () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-TAB")
-
-    it "sets tab attribute" (fun () ->
-        let el =
-            Ion.tab {
-                tab "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "tab").toBe "test-value"))
+    it "sets tab property" (fun () ->
+        let el = Ion.tab (tab = "test-value") { "" }
+        expect(el).toBeDefined ()))

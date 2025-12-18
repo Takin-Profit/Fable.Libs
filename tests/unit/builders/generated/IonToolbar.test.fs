@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-toolbar
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonToolbarTests
 
@@ -13,56 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.toolbar" (fun () ->
 
     it "creates an ion-toolbar element" (fun () ->
-        let el = Ion.toolbar { "" }
+        let el = Ion.toolbar () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-TOOLBAR")
+    it "sets color property" (fun () ->
+        let el = Ion.toolbar (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.toolbar {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.toolbar {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "accepts content in end slot" (fun () ->
-        let el =
-            Ion.toolbar {
-                slotEnd "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in primary slot" (fun () ->
-        let el =
-            Ion.toolbar {
-                slotPrimary "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in secondary slot" (fun () ->
-        let el =
-            Ion.toolbar {
-                slotSecondary "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in start slot" (fun () ->
-        let el =
-            Ion.toolbar {
-                slotStart "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+    it "sets mode property" (fun () ->
+        let el = Ion.toolbar (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

@@ -110,10 +110,24 @@ type ToastPosition =
     | Bottom
     | Middle
 
+/// Vertical position for FAB components
+[<StringEnum>]
+type VerticalPosition =
+    | Top
+    | Bottom
+    | Center
+
+/// Horizontal position for FAB components
+[<StringEnum>]
+type HorizontalPosition =
+    | Start
+    | End
+    | Center
+
 /// Modal handle behavior
 [<StringEnum>]
 type HandleBehavior =
-    | None
+    | [<CompiledName("none")>] NoBehavior
     | Cycle
 
 /// Select interface type
@@ -161,14 +175,14 @@ type TextAlign =
 type ListLines =
     | Full
     | Inset
-    | None
+    | [<CompiledName("none")>] NoLines
 
 /// Item lines style
 [<StringEnum>]
 type ItemLines =
     | Full
     | Inset
-    | None
+    | [<CompiledName("none")>] NoLines
 
 /// Segment button layout
 [<StringEnum>]
@@ -202,6 +216,243 @@ type SearchbarType =
 type ScrollDetail =
     | [<CompiledName("scroll-start")>] ScrollStart
     | [<CompiledName("scroll-end")>] ScrollEnd
+
+// ============================================================================
+// ERASED UNION TYPES
+// ============================================================================
+// Type aliases for properties that accept multiple types.
+// Use with Fable's U2/U3 erased unions and the !^ operator.
+// Example: Ion.modal (cssClass = !^"my-class") or Ion.modal (cssClass = !^[|"a"; "b"|])
+
+/// CSS class value that can be a single string or an array of strings
+type CssClassValue = U2<string, string array>
+
+/// Element reference that can be a CSS selector string or an HTMLElement
+type ElementReference = U2<string, Browser.Types.HTMLElement>
+
+/// Callback function for canDismiss prop on overlays
+/// Returns Promise<bool> indicating whether dismiss should proceed
+type CanDismissCallback = obj option -> string option -> JS.Promise<bool>
+
+/// Value type for canDismiss that accepts either a boolean or a callback
+type CanDismissValue = U2<bool, CanDismissCallback>
+
+/// Range value with lower and upper bounds
+type RangeValue = {| lower: float; upper: float |}
+
+/// Range knob value that can be a single number or a range with bounds
+type RangeKnobValue = U2<float, RangeValue>
+
+/// Value that can be a string or null/undefined
+type NullableString = string option
+
+/// Datetime value that can be a string or an array of strings
+type DatetimeValue = U2<string, string array>
+
+/// Button type that can be a string or an array of buttons
+type ButtonsValue<'T> = U2<'T array, 'T array array>
+
+// ============================================================================
+// CONFIGURATION TYPES
+// ============================================================================
+
+/// Log levels for Ionic logging configuration
+[<StringEnum>]
+type LogLevel =
+    | [<CompiledName("OFF")>] Off
+    | [<CompiledName("ERROR")>] Error
+    | [<CompiledName("WARN")>] Warn
+
+/// Tab button layout options
+[<StringEnum>]
+type TabButtonLayout =
+    | [<CompiledName("icon-top")>] IconTop
+    | [<CompiledName("icon-start")>] IconStart
+    | [<CompiledName("icon-end")>] IconEnd
+    | [<CompiledName("icon-bottom")>] IconBottom
+    | [<CompiledName("icon-hide")>] IconHide
+    | [<CompiledName("label-hide")>] LabelHide
+
+/// Menu types
+[<StringEnum>]
+type MenuType =
+    | Overlay
+    | Reveal
+    | Push
+
+/// Swipe gesture directions
+[<StringEnum>]
+type SwipeGestureDirection = | Vertical
+
+// ============================================================================
+// INPUT TYPES
+// ============================================================================
+
+/// Text field input types (comprehensive list from Ionic)
+[<StringEnum>]
+type TextFieldType =
+    | Date
+    | Email
+    | Number
+    | Password
+    | Search
+    | Tel
+    | Text
+    | Url
+    | Time
+    | Week
+    | Month
+    | [<CompiledName("datetime-local")>] DatetimeLocal
+
+/// Autocomplete attribute values
+[<StringEnum>]
+type AutocompleteType =
+    | On
+    | Off
+    | Name
+    | [<CompiledName("honorific-prefix")>] HonorificPrefix
+    | [<CompiledName("given-name")>] GivenName
+    | [<CompiledName("additional-name")>] AdditionalName
+    | [<CompiledName("family-name")>] FamilyName
+    | [<CompiledName("honorific-suffix")>] HonorificSuffix
+    | Nickname
+    | Email
+    | Username
+    | [<CompiledName("new-password")>] NewPassword
+    | [<CompiledName("current-password")>] CurrentPassword
+    | [<CompiledName("one-time-code")>] OneTimeCode
+    | [<CompiledName("organization-title")>] OrganizationTitle
+    | Organization
+    | [<CompiledName("street-address")>] StreetAddress
+    | [<CompiledName("address-line1")>] AddressLine1
+    | [<CompiledName("address-line2")>] AddressLine2
+    | [<CompiledName("address-line3")>] AddressLine3
+    | Country
+    | [<CompiledName("country-name")>] CountryName
+    | [<CompiledName("postal-code")>] PostalCode
+    | [<CompiledName("cc-name")>] CcName
+    | [<CompiledName("cc-number")>] CcNumber
+    | [<CompiledName("cc-exp")>] CcExp
+    | [<CompiledName("cc-exp-month")>] CcExpMonth
+    | [<CompiledName("cc-exp-year")>] CcExpYear
+    | [<CompiledName("cc-csc")>] CcCsc
+    | [<CompiledName("cc-type")>] CcType
+    | Tel
+    | [<CompiledName("tel-country-code")>] TelCountryCode
+    | [<CompiledName("tel-national")>] TelNational
+    | [<CompiledName("tel-area-code")>] TelAreaCode
+    | [<CompiledName("tel-local")>] TelLocal
+    | Url
+    | Photo
+    | Bday
+    | Sex
+
+// ============================================================================
+// TOAST TYPES
+// ============================================================================
+
+/// Toast layout options
+[<StringEnum>]
+type ToastLayout =
+    | Baseline
+    | Stacked
+
+/// Toast swipe gesture directions
+[<StringEnum>]
+type ToastSwipeGestureDirection = | Vertical
+
+// ============================================================================
+// POPOVER TYPES
+// ============================================================================
+
+/// Popover trigger actions
+[<StringEnum>]
+type TriggerAction =
+    | Click
+    | Hover
+    | [<CompiledName("context-menu")>] ContextMenu
+
+/// Popover position reference
+[<StringEnum>]
+type PositionReference =
+    | Trigger
+    | Event
+
+/// Popover/tooltip position side
+[<StringEnum>]
+type PositionSide =
+    | Top
+    | Right
+    | Bottom
+    | Left
+    | Start
+    | End
+
+/// Popover/tooltip position alignment
+[<StringEnum>]
+type PositionAlign =
+    | Start
+    | Center
+    | End
+
+// ============================================================================
+// MODAL TYPES
+// ============================================================================
+
+/// Modal handle behavior
+[<StringEnum>]
+type ModalHandleBehavior =
+    | [<CompiledName("none")>] NoBehavior
+    | Cycle
+
+// ============================================================================
+// NAVIGATION TYPES
+// ============================================================================
+
+/// Navigation direction
+[<StringEnum>]
+type NavDirection =
+    | Back
+    | Forward
+    | Root
+
+// ============================================================================
+// BUTTON TYPES
+// ============================================================================
+
+/// Button fill styles
+[<StringEnum>]
+type ButtonFill =
+    | Clear
+    | Outline
+    | Solid
+    | Default
+
+// ============================================================================
+// DATETIME TYPES
+// ============================================================================
+
+/// Datetime presentation modes
+[<StringEnum>]
+type DatetimePresentation =
+    | Date
+    | Time
+    | [<CompiledName("date-time")>] DateTime
+    | [<CompiledName("time-date")>] TimeDate
+    | Month
+    | Year
+    | [<CompiledName("month-year")>] MonthYear
+
+// ============================================================================
+// ACTION SHEET TYPES
+// ============================================================================
+
+/// Action sheet button roles
+[<StringEnum>]
+type ActionSheetButtonRole =
+    | Cancel
+    | Destructive
+    | Selected
 
 // ============================================================================
 // BUILDER STATE
@@ -402,3 +653,233 @@ type IonGestureDetail =
       deltaY: float
       velocityX: float
       velocityY: float }
+
+// ============================================================================
+// IONIC CONFIGURATION
+// ============================================================================
+
+/// Focus manager priority for accessibility
+[<StringEnum>]
+type FocusManagerPriority =
+    | Content
+    | Heading
+    | Banner
+
+/// Ionic global configuration options
+/// Used with setupIonicSolid to configure the Ionic framework
+[<AllowNullLiteral>]
+type IonicConfig =
+    /// When false, disables all animation and transition across the app
+    abstract animated: bool option with get, set
+    /// When false, disables all material-design ripple-effects. Defaults to true
+    abstract rippleEffect: bool option with get, set
+    /// The mode determines which platform styles to use for the whole application
+    abstract mode: IonMode option with get, set
+    /// Whether to respond to hardware back button on Android. Defaults to true on mobile
+    abstract hardwareBackButton: bool option with get, set
+    /// Whether clicking the top status bar should scroll to top. Defaults to true on mobile
+    abstract statusTap: bool option with get, set
+    /// Overrides the default icon in all ion-back-button components
+    abstract backButtonIcon: string option with get, set
+    /// Overrides the default text in all ion-back-button components
+    abstract backButtonText: string option with get, set
+    /// Overrides the default defaultHref in all ion-back-button components
+    abstract backButtonDefaultHref: string option with get, set
+    /// Overrides the default icon in all ion-menu-button components
+    abstract menuIcon: string option with get, set
+    /// Overrides the default menu type for all ion-menu components
+    abstract menuType: MenuType option with get, set
+    /// Overrides the default spinner in all ion-spinner components
+    abstract spinner: SpinnerName option with get, set
+    /// Overrides the default enableOnOffLabels in all ion-toggle components
+    abstract toggleOnOffLabels: bool option with get, set
+    /// Overrides the default spinner for all ion-loading overlays
+    abstract loadingSpinner: SpinnerName option with get, set
+    /// Overrides the default icon in all ion-refresh-content components
+    abstract refreshingIcon: string option with get, set
+    /// Overrides the default spinner type in all ion-refresh-content components
+    abstract refreshingSpinner: SpinnerName option with get, set
+    /// Overrides the default spinner type in all ion-infinite-scroll-content components
+    abstract infiniteLoadingSpinner: SpinnerName option with get, set
+    /// Global switch that enables/disables swipe-to-go-back gesture across all ion-nav
+    abstract swipeBackEnabled: bool option with get, set
+    /// Overrides the default layout of all ion-bar-button
+    abstract tabButtonLayout: TabButtonLayout option with get, set
+    /// Overrides the default duration for all ion-toast components
+    abstract toastDuration: float option with get, set
+    /// If true, Ionic will enable a basic DOM sanitizer on component properties
+    abstract sanitizerEnabled: bool option with get, set
+    /// If true, innerHTML usage will be enabled in Ionic components
+    abstract innerHTMLTemplatesEnabled: bool option with get, set
+    /// If true, the CloseWatcher API will be used for Escape and hardware back button
+    abstract experimentalCloseWatcher: bool option with get, set
+    /// Configures the logging level for Ionic Framework
+    abstract logLevel: LogLevel option with get, set
+    /// Keyboard height configuration
+    abstract keyboardHeight: float option with get, set
+    /// Enable input shims
+    abstract inputShims: bool option with get, set
+    /// Enable scroll padding
+    abstract scrollPadding: bool option with get, set
+    /// Enable input blurring
+    abstract inputBlurring: bool option with get, set
+    /// Enable scroll assist
+    abstract scrollAssist: bool option with get, set
+    /// Hide caret on scroll
+    abstract hideCaretOnScroll: bool option with get, set
+    /// Persist configuration
+    abstract persistConfig: bool option with get, set
+    /// Focus manager priority for accessibility (experimental)
+    abstract focusManagerPriority: FocusManagerPriority array option with get, set
+    // Animation builders - typed as obj since they're complex function types
+    /// Custom animation for all ion-nav and ion-router-outlet
+    abstract navAnimation: obj option with get, set
+    /// Custom enter animation for all ion-action-sheet
+    abstract actionSheetEnter: obj option with get, set
+    /// Custom enter animation for all ion-alert
+    abstract alertEnter: obj option with get, set
+    /// Custom enter animation for all ion-loading
+    abstract loadingEnter: obj option with get, set
+    /// Custom enter animation for all ion-modal
+    abstract modalEnter: obj option with get, set
+    /// Custom enter animation for all ion-popover
+    abstract popoverEnter: obj option with get, set
+    /// Custom enter animation for all ion-toast
+    abstract toastEnter: obj option with get, set
+    /// Custom enter animation for all ion-picker-legacy
+    abstract pickerEnter: obj option with get, set
+    /// Custom leave animation for all ion-action-sheet
+    abstract actionSheetLeave: obj option with get, set
+    /// Custom leave animation for all ion-alert
+    abstract alertLeave: obj option with get, set
+    /// Custom leave animation for all ion-loading
+    abstract loadingLeave: obj option with get, set
+    /// Custom leave animation for all ion-modal
+    abstract modalLeave: obj option with get, set
+    /// Custom leave animation for all ion-popover
+    abstract popoverLeave: obj option with get, set
+    /// Custom leave animation for all ion-toast
+    abstract toastLeave: obj option with get, set
+    /// Custom leave animation for all ion-picker-legacy
+    abstract pickerLeave: obj option with get, set
+
+// ============================================================================
+// Overlay Element Interfaces
+// ============================================================================
+// These interfaces provide typed access to overlay component methods via refs.
+// Usage:
+//   let modalRef = ref Unchecked.defaultof<IonModalElement>
+//   Ion.modal (ref' = (fun el -> modalRef.Value <- unbox el)) { ... }
+//   modalRef.Value.present() |> Promise.start
+
+/// Base interface for all overlay elements
+[<AllowNullLiteral>]
+type IonOverlayElement =
+    inherit Browser.Types.HTMLElement
+    /// The index of the overlay in the overlay stack
+    abstract overlayIndex: int with get
+    /// Whether the overlay is currently presented
+    abstract presented: bool with get
+    /// Whether to dismiss when backdrop is clicked
+    abstract backdropDismiss: bool option with get, set
+    /// Present the overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+
+/// IonModal element interface for typed ref access
+[<AllowNullLiteral>]
+type IonModalElement =
+    inherit IonOverlayElement
+    /// Present the modal overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the modal overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the modal did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the modal will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Move a sheet style modal to a specific breakpoint
+    abstract setCurrentBreakpoint: breakpoint: float -> JS.Promise<unit>
+    /// Returns the current breakpoint of a sheet style modal
+    abstract getCurrentBreakpoint: unit -> JS.Promise<float option>
+
+/// IonAlert element interface for typed ref access
+[<AllowNullLiteral>]
+type IonAlertElement =
+    inherit IonOverlayElement
+    /// Present the alert overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the alert overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the alert did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the alert will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+
+/// IonActionSheet element interface for typed ref access
+[<AllowNullLiteral>]
+type IonActionSheetElement =
+    inherit IonOverlayElement
+    /// Present the action sheet overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the action sheet overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the action sheet did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the action sheet will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+
+/// IonLoading element interface for typed ref access
+[<AllowNullLiteral>]
+type IonLoadingElement =
+    inherit IonOverlayElement
+    /// Present the loading overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the loading overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the loading did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the loading will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+
+/// IonToast element interface for typed ref access
+[<AllowNullLiteral>]
+type IonToastElement =
+    inherit IonOverlayElement
+    /// Present the toast overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the toast overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the toast did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the toast will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+
+/// IonPopover element interface for typed ref access
+[<AllowNullLiteral>]
+type IonPopoverElement =
+    inherit IonOverlayElement
+    /// Present the popover overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the popover overlay (with optional dismissParentPopover flag)
+    abstract dismiss: ?data: obj * ?role: string * ?dismissParentPopover: bool -> JS.Promise<bool>
+    /// Returns a promise that resolves when the popover did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the popover will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+
+/// IonPickerLegacy element interface for typed ref access
+[<AllowNullLiteral>]
+type IonPickerLegacyElement =
+    inherit IonOverlayElement
+    /// Present the picker overlay
+    abstract present: unit -> JS.Promise<unit>
+    /// Dismiss the picker overlay
+    abstract dismiss: ?data: obj * ?role: string -> JS.Promise<bool>
+    /// Returns a promise that resolves when the picker did dismiss
+    abstract onDidDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Returns a promise that resolves when the picker will dismiss
+    abstract onWillDismiss: unit -> JS.Promise<OverlayEventDetail<obj>>
+    /// Get the column that matches the specified name
+    abstract getColumn: name: string -> JS.Promise<obj option>

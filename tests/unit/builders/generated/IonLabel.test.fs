@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-label
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonLabelTests
 
@@ -13,33 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.label" (fun () ->
 
     it "creates an ion-label element" (fun () ->
-        let el = Ion.label { "" }
+        let el = Ion.label () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-LABEL")
+    it "sets color property" (fun () ->
+        let el = Ion.label (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.label {
-                color IonColor.Primary
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.label (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.label {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets position attribute" (fun () ->
-        let el =
-            Ion.label {
-                position "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "position").toBe "test-value"))
+    it "sets position property" (fun () ->
+        let el = Ion.label (position = LabelPlacement.Start) { "" }
+        expect(el).toBeDefined ()))

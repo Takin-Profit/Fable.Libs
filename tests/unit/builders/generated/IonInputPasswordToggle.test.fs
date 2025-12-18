@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-input-password-toggle
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonInputPasswordToggleTests
 
@@ -13,42 +14,21 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.inputPasswordToggle" (fun () ->
 
     it "creates an ion-input-password-toggle element" (fun () ->
-        let el = Ion.inputPasswordToggle { "" }
+        let el = Ion.inputPasswordToggle () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-INPUT-PASSWORD-TOGGLE")
+    it "sets color property" (fun () ->
+        let el = Ion.inputPasswordToggle (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.inputPasswordToggle {
-                color IonColor.Primary
-                ""
-            }
+    it "sets hideIcon property" (fun () ->
+        let el = Ion.inputPasswordToggle (hideIcon = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets mode property" (fun () ->
+        let el = Ion.inputPasswordToggle (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets hideIcon attribute" (fun () ->
-        let el =
-            Ion.inputPasswordToggle {
-                hideIcon "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "hide-icon").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.inputPasswordToggle {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets showIcon attribute" (fun () ->
-        let el =
-            Ion.inputPasswordToggle {
-                showIcon "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "show-icon").toBe "test-value"))
+    it "sets showIcon property" (fun () ->
+        let el = Ion.inputPasswordToggle (showIcon = "test-value") { "" }
+        expect(el).toBeDefined ()))

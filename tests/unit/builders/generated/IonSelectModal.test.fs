@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-select-modal
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSelectModalTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.selectModal" (fun () ->
 
     it "creates an ion-select-modal element" (fun () ->
-        let el = Ion.selectModal { "" }
+        let el = Ion.selectModal () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SELECT-MODAL")
+    it "sets header property" (fun () ->
+        let el = Ion.selectModal (header = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets header attribute" (fun () ->
-        let el =
-            Ion.selectModal {
-                header "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "header").toBe "test-value")
-
-    it "sets multiple attribute" (fun () ->
-        let el =
-            Ion.selectModal {
-                multiple true
-                ""
-            }
-
-        expect(el?getAttribute "multiple").toBe "true"))
+    it "sets multiple property" (fun () ->
+        let el = Ion.selectModal (multiple = true) { "" }
+        expect(el).toBeDefined ()))

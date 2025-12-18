@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-footer
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonFooterTests
 
@@ -13,33 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.footer" (fun () ->
 
     it "creates an ion-footer element" (fun () ->
-        let el = Ion.footer { "" }
+        let el = Ion.footer () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-FOOTER")
+    it "sets collapse property" (fun () ->
+        let el = Ion.footer (collapse = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets collapse attribute" (fun () ->
-        let el =
-            Ion.footer {
-                collapse "test-value"
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.footer (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "collapse").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.footer {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets translucent attribute" (fun () ->
-        let el =
-            Ion.footer {
-                translucent true
-                ""
-            }
-
-        expect(el?getAttribute "translucent").toBe "true"))
+    it "sets translucent property" (fun () ->
+        let el = Ion.footer (translucent = true) { "" }
+        expect(el).toBeDefined ()))

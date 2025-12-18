@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-item-divider
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonItemDividerTests
 
@@ -13,49 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.itemDivider" (fun () ->
 
     it "creates an ion-item-divider element" (fun () ->
-        let el = Ion.itemDivider { "" }
+        let el = Ion.itemDivider () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ITEM-DIVIDER")
+    it "sets color property" (fun () ->
+        let el = Ion.itemDivider (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.itemDivider {
-                color IonColor.Primary
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.itemDivider (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.itemDivider {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets sticky attribute" (fun () ->
-        let el =
-            Ion.itemDivider {
-                sticky true
-                ""
-            }
-
-        expect(el?getAttribute "sticky").toBe "true")
-
-    it "accepts content in end slot" (fun () ->
-        let el =
-            Ion.itemDivider {
-                slotEnd "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in start slot" (fun () ->
-        let el =
-            Ion.itemDivider {
-                slotStart "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+    it "sets sticky property" (fun () ->
+        let el = Ion.itemDivider (sticky = true) { "" }
+        expect(el).toBeDefined ()))

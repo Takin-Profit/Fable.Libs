@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-reorder
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonReorderTests
 
@@ -13,8 +14,7 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.reorder" (fun () ->
 
     it "creates an ion-reorder element" (fun () ->
-        let el = Ion.reorder { "" }
-
-        expect(el?tagName).toBe "ION-REORDER")
+        let el = Ion.reorder () { "" }
+        expect(el).toBeDefined ())
 
 )

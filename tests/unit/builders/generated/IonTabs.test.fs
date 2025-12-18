@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-tabs
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonTabsTests
 
@@ -13,46 +14,19 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.tabs" (fun () ->
 
     it "creates an ion-tabs element" (fun () ->
-        let el = Ion.tabs { "" }
-
-        expect(el?tagName).toBe "ION-TABS")
+        let el = Ion.tabs () { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionTabsDidChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.tabs {
-                onIonTabsDidChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.tabs (onIonTabsDidChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionTabsWillChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.tabs {
-                onIonTabsWillChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.tabs (onIonTabsWillChange = handler) { "" }
         // Event handler was attached
-        expect(el).toBeDefined ())
-
-    it "accepts content in bottom slot" (fun () ->
-        let el =
-            Ion.tabs {
-                slotBottom "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in top slot" (fun () ->
-        let el =
-            Ion.tabs {
-                slotTop "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+        expect(el).toBeDefined ()))

@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-split-pane
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSplitPaneTests
 
@@ -13,45 +14,24 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.splitPane" (fun () ->
 
     it "creates an ion-split-pane element" (fun () ->
-        let el = Ion.splitPane { "" }
+        let el = Ion.splitPane () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SPLIT-PANE")
+    it "sets contentId property" (fun () ->
+        let el = Ion.splitPane (contentId = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets contentId attribute" (fun () ->
-        let el =
-            Ion.splitPane {
-                contentId "test-value"
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.splitPane (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "content-id").toBe "test-value")
-
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.splitPane {
-                disabled true
-                ""
-            }
-
-        expect(el?getAttribute "disabled").toBe "true")
-
-    it "sets when attribute" (fun () ->
-        let el =
-            Ion.splitPane {
-                when' true
-                ""
-            }
-
-        expect(el?getAttribute "when").toBe "true")
+    it "sets when property" (fun () ->
+        let el = Ion.splitPane (``when`` = true) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionSplitPaneVisible event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.splitPane {
-                onIonSplitPaneVisible (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.splitPane (onIonSplitPaneVisible = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

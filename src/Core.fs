@@ -13,9 +13,26 @@ module Core =
     // IONIC INITIALIZATION
     // ============================================================================
 
-    /// Initialize Ionic (call once at app startup)
-    [<Import("initialize", "@ionic/core")>]
+    /// Initialize Ionic with configuration
+    [<Import("initialize", "@ionic/core/components")>]
+    let private initializeCore: IonicConfig -> unit = jsNative
+
+    /// Initialize Ionic (call once at app startup) - no config
+    [<Import("initialize", "@ionic/core/components")>]
     let initialize: unit -> unit = jsNative
+
+    /// Setup Ionic for SolidJS applications
+    /// Adds the 'ion-ce' class to document for custom elements build
+    /// and initializes Ionic with the provided configuration
+    let setupIonicSolid (config: IonicConfig option) : unit =
+        // Add ion-ce class for custom elements build
+        // This ensures elements are visible (CE build has no hydration)
+        if not (isNull document) && not (isNull document.documentElement) then
+            document.documentElement.classList.add("ion-ce")
+        // Initialize Ionic with config
+        match config with
+        | Some cfg -> initializeCore cfg
+        | None -> initialize ()
 
     // ============================================================================
     // CSS IMPORTS
@@ -47,7 +64,14 @@ module Core =
     /// Initializes Ionic, imports CSS/icons, and renders the app
     let startApp (root: Browser.Types.Element) (app: unit -> obj) =
         ensureImports ()
-        initialize ()
+        setupIonicSolid None
+        solidRender app root
+
+    /// App entry point helper with Ionic configuration
+    /// Initializes Ionic with config, imports CSS/icons, and renders the app
+    let startAppWithConfig (config: IonicConfig) (root: Browser.Types.Element) (app: unit -> obj) =
+        ensureImports ()
+        setupIonicSolid (Some config)
         solidRender app root
 
     // ============================================================================
@@ -69,3 +93,6 @@ module Core =
 
     /// Convert string enum to lowercase string
     let inline enumToLower (value: 'T) : string = value.ToString().ToLowerInvariant()
+
+    /// Create an empty IonicConfig for customization
+    let createConfig () : IonicConfig = createEmpty<IonicConfig>

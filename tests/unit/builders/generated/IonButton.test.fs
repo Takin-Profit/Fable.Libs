@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-button
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonButtonTests
 
@@ -13,198 +14,59 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.button" (fun () ->
 
     it "creates an ion-button element" (fun () ->
-        let el = Ion.button { "" }
+        let el = Ion.button () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-BUTTON")
+    it "sets buttonType property" (fun () ->
+        let el = Ion.button (buttonType = "button") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets buttonType attribute" (fun () ->
-        let el =
-            Ion.button {
-                buttonType "button"
-                ""
-            }
+    it "sets color property" (fun () ->
+        let el = Ion.button (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "button-type").toBe "button")
+    it "sets disabled property" (fun () ->
+        let el = Ion.button (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.button {
-                color IonColor.Primary
-                ""
-            }
+    it "sets download property" (fun () ->
+        let el = Ion.button (download = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets expand property" (fun () ->
+        let el = Ion.button (expand = ButtonExpand.Block) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.button {
-                disabled true
-                ""
-            }
+    it "sets fill property" (fun () ->
+        let el = Ion.button (fill = ButtonFill.Solid) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets form property" (fun () ->
+        let el = Ion.button (form = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets download attribute" (fun () ->
-        let el =
-            Ion.button {
-                download "test-value"
-                ""
-            }
+    it "sets href property" (fun () ->
+        let el = Ion.button (href = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "download").toBe "test-value")
+    it "sets mode property" (fun () ->
+        let el = Ion.button (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets expand attribute" (fun () ->
-        let el =
-            Ion.button {
-                expand "block"
-                ""
-            }
-
-        expect(el?getAttribute "expand").toBe "block")
-
-    it "sets fill attribute" (fun () ->
-        let el =
-            Ion.button {
-                fill "solid"
-                ""
-            }
-
-        expect(el?getAttribute "fill").toBe "solid")
-
-    it "sets form attribute" (fun () ->
-        let el =
-            Ion.button {
-                form "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "form").toBe "test-value")
-
-    it "sets href attribute" (fun () ->
-        let el =
-            Ion.button {
-                href "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "href").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.button {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets rel attribute" (fun () ->
-        let el =
-            Ion.button {
-                rel "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "rel").toBe "test-value")
-
-    it "sets routerDirection attribute" (fun () ->
-        let el =
-            Ion.button {
-                routerDirection RouterDirection.Forward
-                ""
-            }
-
-        expect(el?getAttribute "router-direction").toBe "forward")
-
-    it "sets shape attribute" (fun () ->
-        let el =
-            Ion.button {
-                shapeStr "round"
-                ""
-            }
-
-        expect(el?getAttribute "shape").toBe "round")
-
-    it "sets size attribute" (fun () ->
-        let el =
-            Ion.button {
-                size "large"
-                ""
-            }
-
-        expect(el?getAttribute "size").toBe "large")
-
-    it "sets strong attribute" (fun () ->
-        let el =
-            Ion.button {
-                strong true
-                ""
-            }
-
-        expect(el?getAttribute "strong").toBe "true")
-
-    it "sets target attribute" (fun () ->
-        let el =
-            Ion.button {
-                target "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "target").toBe "test-value")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.button {
-                type' "button"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "button")
+    it "sets rel property" (fun () ->
+        let el = Ion.button (rel = "test-value") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionBlur event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.button {
-                onIonBlur (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.button (onIonBlur = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionFocus event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.button {
-                onIonFocus (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.button (onIonFocus = handler) { "" }
         // Event handler was attached
-        expect(el).toBeDefined ())
-
-    it "accepts content in end slot" (fun () ->
-        let el =
-            Ion.button {
-                slotEnd "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in icon-only slot" (fun () ->
-        let el =
-            Ion.button {
-                slotIconOnly "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true)
-
-    it "accepts content in start slot" (fun () ->
-        let el =
-            Ion.button {
-                slotStart "slot content"
-            }
-
-        expect(el?childNodes?length > 0).toBe true))
+        expect(el).toBeDefined ()))

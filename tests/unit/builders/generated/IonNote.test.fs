@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-note
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonNoteTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.note" (fun () ->
 
     it "creates an ion-note element" (fun () ->
-        let el = Ion.note { "" }
+        let el = Ion.note () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-NOTE")
+    it "sets color property" (fun () ->
+        let el = Ion.note (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.note {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.note {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.note (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

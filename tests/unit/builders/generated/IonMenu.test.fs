@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-menu
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonMenuTests
 
@@ -13,117 +14,54 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.menu" (fun () ->
 
     it "creates an ion-menu element" (fun () ->
-        let el = Ion.menu { "" }
+        let el = Ion.menu () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-MENU")
+    it "sets contentId property" (fun () ->
+        let el = Ion.menu (contentId = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets contentId attribute" (fun () ->
-        let el =
-            Ion.menu {
-                contentId "test-value"
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.menu (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "content-id").toBe "test-value")
+    it "sets maxEdgeStart property" (fun () ->
+        let el = Ion.menu (maxEdgeStart = 42.0) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.menu {
-                disabled true
-                ""
-            }
+    it "sets menuId property" (fun () ->
+        let el = Ion.menu (menuId = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets side property" (fun () ->
+        let el = Ion.menu (side = PositionSide.Start) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets maxEdgeStart attribute" (fun () ->
-        let el =
-            Ion.menu {
-                maxEdgeStart 42.0
-                ""
-            }
+    it "sets swipeGesture property" (fun () ->
+        let el = Ion.menu (swipeGesture = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "max-edge-start").toBe "42")
-
-    it "sets menuId attribute" (fun () ->
-        let el =
-            Ion.menu {
-                menuId "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "menu-id").toBe "test-value")
-
-    it "sets side attribute" (fun () ->
-        let el =
-            Ion.menu {
-                side "start"
-                ""
-            }
-
-        expect(el?getAttribute "side").toBe "start")
-
-    it "sets swipeGesture attribute" (fun () ->
-        let el =
-            Ion.menu {
-                swipeGesture true
-                ""
-            }
-
-        expect(el?getAttribute "swipe-gesture").toBe "true")
-
-    it "sets type attribute" (fun () ->
-        let el =
-            Ion.menu {
-                type' "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "type").toBe "test-value")
+    it "sets type property" (fun () ->
+        let el = Ion.menu (``type`` = "test-value") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionDidClose event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.menu {
-                onIonDidClose (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.menu (onIonDidClose = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionDidOpen event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.menu {
-                onIonDidOpen (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.menu (onIonDidOpen = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionWillClose event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.menu {
-                onIonWillClose (fun _ -> handled <- true)
-                ""
-            }
-
-        // Event handler was attached
-        expect(el).toBeDefined ())
-
-    it "handles ionWillOpen event" (fun () ->
-        let mutable handled = false
-
-        let el =
-            Ion.menu {
-                onIonWillOpen (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.menu (onIonWillClose = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

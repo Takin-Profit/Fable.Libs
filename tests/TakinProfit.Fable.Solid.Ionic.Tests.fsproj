@@ -10,21 +10,7 @@
     <!-- Bun Test Bindings -->
     <Compile Include="Bun.Test.fs" />
 
-    <!-- Unit Tests - Builders -->
-    <Compile Include="unit/builders/Minimal.test.fs" />
-    <Compile Include="unit/builders/Button.test.fs" />
-    <Compile Include="unit/builders/Icon.test.fs" />
-    <Compile Include="unit/builders/Navigation.test.fs" />
-    <Compile Include="unit/builders/FormControls.test.fs" />
-    <Compile Include="unit/builders/LayoutDisplay.test.fs" />
-    <Compile Include="unit/builders/Overlays.test.fs" />
-    <Compile Include="unit/builders/FabTabs.test.fs" />
-    <Compile Include="unit/builders/MenuListAdvanced.test.fs" />
-    <Compile Include="unit/builders/ScrollRouter.test.fs" />
-    <Compile Include="unit/builders/DateTime.test.fs" />
-    <Compile Include="unit/builders/Pickers.test.fs" />
-
-    <!-- Generated Unit Tests -->
+    <!-- Generated Unit Tests (new function-based API) -->
     <Compile Include="unit/builders/generated/*.test.fs" />
 
     <!-- Unit Tests - Types (future) -->

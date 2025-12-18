@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-backdrop
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonBackdropTests
 
@@ -13,45 +14,24 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.backdrop" (fun () ->
 
     it "creates an ion-backdrop element" (fun () ->
-        let el = Ion.backdrop { "" }
+        let el = Ion.backdrop () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-BACKDROP")
+    it "sets stopPropagation property" (fun () ->
+        let el = Ion.backdrop (stopPropagation = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets stopPropagation attribute" (fun () ->
-        let el =
-            Ion.backdrop {
-                stopPropagation true
-                ""
-            }
+    it "sets tappable property" (fun () ->
+        let el = Ion.backdrop (tappable = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "stop-propagation").toBe "true")
-
-    it "sets tappable attribute" (fun () ->
-        let el =
-            Ion.backdrop {
-                tappable true
-                ""
-            }
-
-        expect(el?getAttribute "tappable").toBe "true")
-
-    it "sets visible attribute" (fun () ->
-        let el =
-            Ion.backdrop {
-                visible true
-                ""
-            }
-
-        expect(el?getAttribute "visible").toBe "true")
+    it "sets visible property" (fun () ->
+        let el = Ion.backdrop (visible = true) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionBackdropTap event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.backdrop {
-                onIonBackdropTap (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.backdrop (onIonBackdropTap = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

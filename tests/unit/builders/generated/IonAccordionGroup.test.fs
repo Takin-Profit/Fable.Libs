@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-accordion-group
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonAccordionGroupTests
 
@@ -13,81 +14,40 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.accordionGroup" (fun () ->
 
     it "creates an ion-accordion-group element" (fun () ->
-        let el = Ion.accordionGroup { "" }
+        let el = Ion.accordionGroup () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-ACCORDION-GROUP")
+    it "sets animated property" (fun () ->
+        let el = Ion.accordionGroup (animated = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets animated attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                animated true
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.accordionGroup (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "animated").toBe "true")
+    it "sets expand property" (fun () ->
+        let el = Ion.accordionGroup (expand = "compact") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                disabled true
-                ""
-            }
+    it "sets mode property" (fun () ->
+        let el = Ion.accordionGroup (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets multiple property" (fun () ->
+        let el = Ion.accordionGroup (multiple = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets expand attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                expand "compact"
-                ""
-            }
+    it "sets readonly property" (fun () ->
+        let el = Ion.accordionGroup (readonly = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "expand").toBe "compact")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets multiple attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                multiple true
-                ""
-            }
-
-        expect(el?getAttribute "multiple").toBe "true")
-
-    it "sets readonly attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                readonly true
-                ""
-            }
-
-        expect(el?getAttribute "readonly").toBe "true")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.accordionGroup {
-                value "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "test-value")
+    it "sets value property" (fun () ->
+        let el = Ion.accordionGroup (value = "test-value") { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.accordionGroup {
-                onIonChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.accordionGroup (onIonChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

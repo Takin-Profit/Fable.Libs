@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-segment
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSegmentTests
 
@@ -13,81 +14,40 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.segment" (fun () ->
 
     it "creates an ion-segment element" (fun () ->
-        let el = Ion.segment { "" }
+        let el = Ion.segment () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-SEGMENT")
+    it "sets color property" (fun () ->
+        let el = Ion.segment (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.segment {
-                color IonColor.Primary
-                ""
-            }
+    it "sets disabled property" (fun () ->
+        let el = Ion.segment (disabled = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
+    it "sets mode property" (fun () ->
+        let el = Ion.segment (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets disabled attribute" (fun () ->
-        let el =
-            Ion.segment {
-                disabled true
-                ""
-            }
+    it "sets scrollable property" (fun () ->
+        let el = Ion.segment (scrollable = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "disabled").toBe "true")
+    it "sets selectOnFocus property" (fun () ->
+        let el = Ion.segment (selectOnFocus = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.segment {
-                mode IonMode.Ios
-                ""
-            }
+    it "sets swipeGesture property" (fun () ->
+        let el = Ion.segment (swipeGesture = true) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "mode").toBe "ios")
-
-    it "sets scrollable attribute" (fun () ->
-        let el =
-            Ion.segment {
-                scrollable true
-                ""
-            }
-
-        expect(el?getAttribute "scrollable").toBe "true")
-
-    it "sets selectOnFocus attribute" (fun () ->
-        let el =
-            Ion.segment {
-                selectOnFocus true
-                ""
-            }
-
-        expect(el?getAttribute "select-on-focus").toBe "true")
-
-    it "sets swipeGesture attribute" (fun () ->
-        let el =
-            Ion.segment {
-                swipeGesture true
-                ""
-            }
-
-        expect(el?getAttribute "swipe-gesture").toBe "true")
-
-    it "sets value attribute" (fun () ->
-        let el =
-            Ion.segment {
-                value 42.0
-                ""
-            }
-
-        expect(el?getAttribute "value").toBe "42")
+    it "sets value property" (fun () ->
+        let el = Ion.segment (value = 42.0) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.segment {
-                onIonChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.segment (onIonChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

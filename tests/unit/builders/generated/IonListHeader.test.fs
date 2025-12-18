@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-list-header
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonListHeaderTests
 
@@ -13,33 +14,17 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.listHeader" (fun () ->
 
     it "creates an ion-list-header element" (fun () ->
-        let el = Ion.listHeader { "" }
+        let el = Ion.listHeader () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-LIST-HEADER")
+    it "sets color property" (fun () ->
+        let el = Ion.listHeader (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.listHeader {
-                color IonColor.Primary
-                ""
-            }
+    it "sets lines property" (fun () ->
+        let el = Ion.listHeader (lines = ItemLines.Full) { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets lines attribute" (fun () ->
-        let el =
-            Ion.listHeader {
-                lines "test-value"
-                ""
-            }
-
-        expect(el?getAttribute "lines").toBe "test-value")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.listHeader {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.listHeader (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

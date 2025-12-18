@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-nav-link
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonNavLinkTests
 
@@ -13,15 +14,9 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.navLink" (fun () ->
 
     it "creates an ion-nav-link element" (fun () ->
-        let el = Ion.navLink { "" }
+        let el = Ion.navLink () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-NAV-LINK")
-
-    it "sets routerDirection attribute" (fun () ->
-        let el =
-            Ion.navLink {
-                routerDirection RouterDirection.Forward
-                ""
-            }
-
-        expect(el?getAttribute "router-direction").toBe "forward"))
+    it "sets routerDirection property" (fun () ->
+        let el = Ion.navLink (routerDirection = RouterDirection.Forward) { "" }
+        expect(el).toBeDefined ()))

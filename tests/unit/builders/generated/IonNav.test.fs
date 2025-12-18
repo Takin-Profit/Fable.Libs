@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-nav
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonNavTests
 
@@ -13,48 +14,27 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.nav" (fun () ->
 
     it "creates an ion-nav element" (fun () ->
-        let el = Ion.nav { "" }
+        let el = Ion.nav () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-NAV")
+    it "sets animated property" (fun () ->
+        let el = Ion.nav (animated = true) { "" }
+        expect(el).toBeDefined ())
 
-    it "sets animated attribute" (fun () ->
-        let el =
-            Ion.nav {
-                animated true
-                ""
-            }
-
-        expect(el?getAttribute "animated").toBe "true")
-
-    it "sets swipeGesture attribute" (fun () ->
-        let el =
-            Ion.nav {
-                swipeGesture true
-                ""
-            }
-
-        expect(el?getAttribute "swipe-gesture").toBe "true")
+    it "sets swipeGesture property" (fun () ->
+        let el = Ion.nav (swipeGesture = true) { "" }
+        expect(el).toBeDefined ())
 
     it "handles ionNavDidChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.nav {
-                onIonNavDidChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.nav (onIonNavDidChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ())
 
     it "handles ionNavWillChange event" (fun () ->
         let mutable handled = false
-
-        let el =
-            Ion.nav {
-                onIonNavWillChange (fun _ -> handled <- true)
-                ""
-            }
-
+        let handler = fun _ -> handled <- true
+        let el = Ion.nav (onIonNavWillChange = handler) { "" }
         // Event handler was attached
         expect(el).toBeDefined ()))

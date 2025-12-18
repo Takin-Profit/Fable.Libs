@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-text
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonTextTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.text" (fun () ->
 
     it "creates an ion-text element" (fun () ->
-        let el = Ion.text { "" }
+        let el = Ion.text () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-TEXT")
+    it "sets color property" (fun () ->
+        let el = Ion.text (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.text {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.text {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.text (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

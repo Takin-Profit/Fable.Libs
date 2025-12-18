@@ -1,0 +1,4768 @@
+Tip
+If you're not aware of Fable, and/or are new to F#, then I suggest you visit their website to familiarise yourself with the technology.
+Introduction
+
+Partas.Solid is a plugin for the F# to JS transpiler Fable.
+
+Partas.Solid differs from other front end plugins in F# in its overarching goal:
+
+To define a DSL that allows building HTML/JSX trees for native, imported, and user defined components
+What this means
+
+You can define a component and use it within the same DSL
+This means User defined components are indistinguishable from native or library imported components in their usage. Forming DOM trees is consistently uniform in syntax, making it easier to read, understand, refactor, and use.
+
+When creating a UI element, you can inherit the ability to receive children or not, have classes, have event signatures, all by interfacing a single type. No need to overload. No need to define optional signatures. Just go.
+Creating components with optional properties/attributes are as intuitive as the source material.
+These are unique goals for Partas.Solid.
+
+Contents
+
+This documentation is organised (or disorganised) in the following manner:
+
+About
+Context/History of the plugin/fork
+Advantages of JSX
+Documentation
+Features of the Plugin and general introduction to Solid-JS
+Bindings and signatures for bindings where relevant
+Dev
+Minor plugin details (the source is better documented)
+Troubleshooting
+Further examples and recipes are to come.
+
+A separate section is available for the Ecosystem
+
+Getting Started
+
+Benefits of JSX Output
+
+Learn More About Us
+
+Isn't This Oxpecker.Solid?
+Partas.Solid is an opinionated fork of Lanayx's Oxpecker.Solid, the plugin aggressively transforms the Fable AST to produce Solid-js compatible JSX with lots of syntactic sugar sprinkled in for a smooth developer experience.
+
+There are fundamental differences with the goals of each plugin, which is why the fork exists. Where possible, everything is done to simultaneously support and contribute to Oxpecker.Solid.
+
+
+JSX Compiled Output
+
+clean-ish™
+JSX: Output
+F#: Source
+export function RootApp(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["children"]);
+    return <SidebarProvider mobileBreakpoint={1023}
+        style={{
+            "--navbar-size": `calc(var(--spacing)*${12}`,
+        }}>
+        <NavigationShell header={<NavigationBar />}
+            sidebar={<SidebarShell footer={GithubVisit()} />}>
+            <MainViewPort>
+                {PARTAS_LOCAL.children}
+            </MainViewPort>
+        </NavigationShell>
+    </SidebarProvider>;
+}
+
+[<Erase>]
+type RootApp() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.__ =
+        SidebarProvider(
+            mobileBreakpoint = 1023
+            ).style'([
+            "--navbar-size" ==> $"calc(var(--spacing)*{12}"
+            ]) {
+
+            NavigationShell(
+                header = NavigationBar(),
+                sidebar = SidebarShell(footer = GithubVisit())
+                ) {
+                MainViewPort() {
+                    props.children
+                }
+            }
+        }
+
+
+
+Clean JSX output provides several benefits over compiling straight to JS:
+
+JSX Compiled Output
+Onboarding JavaScript Developers to F#
+Enabling and Supporting Enterprise Migrations to F#/Fable
+Usability and Distributability as a JavaScript package
+Taking Advantage of Solid-JS Optimisations and Helpers
+Less Surprises while Debugging
+Masquerading as a JavaScript Developer
+Better Coexistence of F# and JavaScript Developers
+OTHER MUSINGS
+Comparing Output of Fable/Feliz to Oxpecker/Partas
+Onboarding JavaScript Developers to F#
+
+By taking advantage of the Oxpecker CE style of DOM templating, we are already reducing the cognitive load of learning F# by having a DSL that is closer to what a JavaScript developer would be familiar with.
+
+Much like JSX, the constructors act as the opening tag with properties for attributes, and the following computation expression mimic the scope between the opening and closing tags.
+
+F#
+JSX
+div(class' = "flex") {
+    button(onClick = fun _ -> console.log "Clicked!")
+}
+
+A JavaScript developer can also familiarise themselves with the nuances of F#/Fable by checking what their output looks like in a language more familiar to them.
+
+With the power of F#, it's not hard to show how we can drop dependencies by using superior language primitives and constructs.
+
+<div class="flex">
+    <button onClick={(e_1) => { console.log("Clicked!") }}/>
+</div>
+
+Convince a JS developer to drop a 22.1kb dependency on CVA with F# features
+F#
+JSX
+[<Erase>]
+type Button() =
+    inherit Kobalte.Button()
+    static member variants (?variant: Button.Variant, ?size: Button.Size) : string =
+        let variant = defaultArg variant Button.Variant.Default
+        let size = defaultArg size Button.Size.Default
+        "cursor-pointer disabled:cursor-default inline-flex items-center justify-center
+        [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 " +
+        match variant with
+        | Button.Variant.Default ->     "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90"
+        | Button.Variant.Link ->        "text-primary underline-offset-4 hover:underline"
+        + " " +
+        match size with
+        | Button.Size.Default ->        "h-9 px-4 py-2"
+
+
+export function Button_variants_40457300(variant, size) {
+    const variant_1 = defaultArg(variant, "default");
+    const size_1 = defaultArg(size, "default");
+    return (("cursor-pointer disabled:cursor-default inline-flex items-center justify-center\r\n        gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors\r\n        focus-visible:outline-hidden focus-visible:ring-1 focus-visible:ring-ring\r\n        disabled:pointer-events-none disabled:opacity-50\r\n        [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 " + ((variant_1 === "destructive") ? "bg-destructive text-destructive-foreground shadow-xs hover:bg-destructive/90" : ((variant_1 === "outline") ? "border border-input bg-background shadow-xs hover:bg-accent hover:text-accent-foreground" : ((variant_1 === "secondary") ? "bg-secondary text-secondary-foreground shadow-xs hover:bg-secondary/80" : ((variant_1 === "ghost") ? "hover:bg-accent hover:text-accent-foreground" : ((variant_1 === "link") ? "text-primary underline-offset-4 hover:underline" : "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90")))))) + " ") + ((size_1 === "small") ? "h-8 rounded-md px-3 text-xs" : ((size_1 === "large") ? "h-10 rounded-md px-8" : ((size_1 === "icon") ? "h-9 w-9" : "h-9 px-4 py-2")));
+}
+
+Enabling and Supporting Enterprise Migrations to F#/Fable
+
+Components can quickly and easily be migrated to Fable, or new components can be written in Fable, while having an output that is recognisable and usable by the legacy team.
+
+In combination with storybook (with soon to come Data Contract-like abstractions), there is nothing holding you and your team back.
+
+Usability and Distributability as a JavaScript package
+
+Within enterprise or open-source circles, having a readable source can be a deciding factor in whether your product is used or not. Having a source code that users can help maintain through pulls/issues etc is a massive boon.
+
+Since our DSL is so close to the native JSX, there is minimal cognitive load in translating any pull to the F# source.
+
+Hopefully, the advent of our over-hyped useless AI janitors will assist in this area.
+
+Taking Advantage of Solid-JS Optimisations and Helpers
+
+With JSX being the new default method of writing the web, many libraries and frameworks are investing into performing their optimisations from parsed JSX. Similarly, there are utilities which are designed for use in JSX that may not be easily portable to Fable otherwise.
+
+Less Surprises while Debugging
+
+When you're making your UI, it is not uncommon for something to go awry.
+
+By compiling to a clean JSX output, you have an exponentially greater chance of honing in on the fix.
+
+You're not limited to the size of the F# or Fable community. You now are capable of asking for help from the massive pool of front end developers with a reproducible example in hand.
+
+You also won't be surprised by a Fable, F# or Plugin bug, because you can easily determine whether your intention has been reflected in your output.
+
+Should work tm
+// ...
+and [<StringEnum(CaseRules.KebabCase)>] ControlType =
+    | Object
+    // ...
+    | [<CompiledValue(false)>] DoNotRender
+// ...
+ArgTypes.make "onClick" <| ArgType(control = !!ControlType.DoNotRender)
+
+Well that wasn't what I expected
+onClick: {
+    control: "do-not-render", // should be `false`
+},
+
+Note
+This is being fixed with Fable 5.0
+Masquerading as a JavaScript Developer
+
+I mean... It's possible. But why?
+
+Better Coexistence of F# and JavaScript Developers
+
+A moot point after previous sections; but it's worth mentioning again.
+
+There will be far less pushback to adopting F# and Fable with all the safety and Domain Modeling advantages it brings if existing JavaScript developers can easily grok and use your output.
+
+If you're working with a design team, its advantageous when the output is in a syntax they are familiar with.
+
+OTHER MUSINGS
+
+Plenty of development tools out there can take advantage of source code in JSX. I've never had luck making any of them work with Feliz Javascript output. But that's very likely my own failings. That's the point though, I find it much easier to solve those problems when I have something readable to cross-reference against examples.
+
+Also plenty of tools might output to JSX. The gap between making a context for an LLM to parse JSX to Oxpecker syntax is far smaller than Feliz.
+
+Comparing Output of Fable/Feliz to Oxpecker/Partas
+
+Example code from compiling similar designed sidebars using Feliz and Partas.Solid.
+
+Note
+Recent efforts to make a Feliz version that uses the newer JSX helpers provided by Fable is underway which would make clean compiled code)
+
+Feliz
+Partas.Solid
+function AppSideBar() {
+    let el, el_2, el_4, el_6, children_1_4, children_1_2, children_1_1, children_1, children_1_3;
+    const items = ofArray([{
+        icon: (el = House, createElement(el, {})),
+        title: "Home",
+        url: "#",
+    }, {
+        icon: (el_2 = Inbox, createElement(el_2, {})),
+        title: "Inbox",
+        url: "#",
+    }, {
+        icon: (el_4 = Search, createElement(el_4, {})),
+        title: "Calendar",
+        url: "#",
+    }, {
+        icon: (el_6 = Settings, createElement(el_6, {})),
+        title: "Settings",
+        url: "#",
+    }]);
+    return createElement(Sidebar_1, {
+        collapsible: "icon",
+        children: (children_1_4 = ofArray([(children_1_2 = ofArray([createElement(SidebarGroupLabel_1, {
+            children: "Application",
+        }), (children_1_1 = singleton((children_1 = toList(delay(() => map((item) => {
+            let elems_1, elems;
+            return createElement(SidebarMenuItem_1, createObj(ofArray([["key", item.title], (elems_1 = [createElement(SidebarMenuButton_1, {
+                asChild: true,
+                tooltip: item.title,
+                children: createElement("a", createObj(ofArray([["href", item.url], (elems = [item.icon, createElement("span", {
+                    children: [item.title],
+                })], ["children", reactApi.Children.toArray(Array.from(elems))])]))),
+            })], ["children", reactApi_1.Children.toArray(Array.from(elems_1))])])));
+        }, items))), createElement(SidebarMenu_1, {
+            children: reactApi.Children.toArray(Array.from(children_1)),
+        }))), createElement(SidebarGroupContent_1, {
+            children: reactApi.Children.toArray(Array.from(children_1_1)),
+        }))]), createElement(SidebarGroup_1, {
+            children: reactApi.Children.toArray(Array.from(children_1_2)),
+        })), (children_1_3 = singleton(defaultOf()), createElement(SidebarRail, {
+            children: reactApi.Children.toArray(Array.from(children_1_3)),
+        }))]), createElement(SidebarContent_1, {
+            children: reactApi.Children.toArray(Array.from(children_1_4)),
+        })),
+    });
+}
+
+export function NavSidebarContent(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, []);
+    const ctx = SidebarModule_Context_useSidebar();
+    return <For each={Data_Navigation_data}>
+        {(group, index) => <SidebarGroup>
+            <SidebarGroupLabel>
+                {group.Title}
+            </SidebarGroupLabel>
+            <SidebarGroupContent>
+                <SidebarMenu>
+                    <For each={group.Items}>
+                        {(item, itemIndex) => <SidebarMenuItem>
+                            <SidebarMenuButton tooltip={item.Title}
+                                class="group/mbutton disabled:cursor-default"
+                                onClick={(_arg) => {
+                                    if (Data_Window_isMobile() && ctx.openMobile()) {
+                                        ctx.setOpenMobile(false);
+                                    }
+                                }}
+                                as={(PARTAS_POLYPROPS) => <A {...PARTAS_POLYPROPS} on:n$={false}
+                                    href={item.Path} />}>
+                                {(item.Icon != null) ? <item.Icon /> : <Separator orientation="vertical"
+                                    class="group-hover/mbutton:bg-black/20 in-aria-[current=page]:bg-black transition-colors group-hover/mbutton:in-aria-[current=page]:bg-black" />}
+                                <span>
+                                    {item.Title}
+                                </span>
+                            </SidebarMenuButton>
+                        </SidebarMenuItem>}
+                    </For>
+                </SidebarMenu>
+            </SidebarGroupContent>
+        </SidebarGroup>}
+    </For>;
+}
+
+Installation
+
+You can either manually install and setup or use the dotnet templates.
+
+
+Partas.SolidStart
+
+Tip
+If you quickly just want to get started and give the framework a try, then we recommend using the Partas.SolidStart Templates.
+
+Templates using solid-start can be used to quickly spin up a preconfigured environment1.
+
+Warning
+The SolidStart templates use the Solid-JS meta framework of the same name.
+
+It is a preconfigured full-stack framework.
+
+We are able to plugin a dotnet backend to make the best of both worlds, but that is outside the scope of these docs.
+
+Template Quick Start
+
+Install the templates
+dotnet new install Partas.Solid.Start.Templates
+
+Template Quick Start
+
+Install the templates
+dotnet new install Partas.Solid.Start.Templates
+
+This will provide you quick access to several templates:
+
+Bare
+Tailwind
+SolidBase
+Mdx
+dotnet new bare-devtools
+
+Template Name	Included libraries	Description
+bare-devtools	solid-devtools	Barebones template with devtools pre-setup
+tailwind-devtools	tailwind v4; solid-devtools	Barebones template with tailwindcss v4 and devtools
+solidbase-devtools	solidbase; solid-devtools	SolidBase static website framework with devtools
+mdx-devtools	solid-mdx; solid-devtools	MDX based site template with devtools
+
+
+Build Scripts
+
+Due to the nature of the SolidStart meta framework, using Fable with a run command would cause vinxi to start up a production server which wouldn't work.
+
+To remediate this, we use the SAFE-Stack build project based on FAKE to run Fable and vinxi in parallel.
+
+Available Commands:
+
+Setup
+Dev
+Restore
+dotnet run setup
+
+Setup
+
+After creating your template, navigate to the root of the solution and run:
+
+Terminal window
+dotnet run setup
+
+This will:
+
+Install Fable2
+Install all NPM & Dotnet dependencies
+Start the Development Server
+Warning
+The NPM dependency installation can take up to 5 minutes (varies) on the first run.
+
+Be patient!
+Dev Server
+
+To startup the dev server, just run:
+
+Terminal window
+dotnet run dev
+
+Custom Scripts
+
+See Program.fs in the Build.fsproj to see how the scripts work.
+
+Info
+Since the templates rely on .js and .jsx config files, the build system compiles to .fs.jsx by default.
+
+When running dev mode, all .fs.jsx files are cleaned out.
+Manual
+
+Fable 5
+
+Ensure you have Fable 5.0+ installed3.
+
+Terminal window
+// Create your dotnet tool manifest in a new solution
+dotnet new tool-manifest
+
+// Install fable to solution
+dotnet tool install Fable
+
+Partas.Solid
+
+Dotnet
+Paket
+dotnet add package Partas.Solid
+
+NPM
+
+This gives you everything you need to start (ie you can compile with fable and see the output JSX).
+
+But to actually run the output, you'll need to setup your JavaScript runtime using Vite or whatever bundler/process you choose. You'll then need to fulfill the JS dependencies such as solid-js to start.
+
+Terminal window
+npm install solid-js
+
+Bindings
+
+Femto
+
+When installing or using the bindings I've crafted, you can use femto to also manage the NPM dependencies. However, for some libraries this might not be possible (as they may have components packaged in versioned libraries themselves).
+
+Compiling/Usage
+
+Compile with the following flags passed to fable:
+
+Terminal window
+-e .fs.jsx -c Release [--typedArrays false]
+
+Release vs Debug AST
+
+F# & Fable give different AST trees between Release and Debug mode. The plugin was developed with Release mode in mind. This is a non-issue until you try to compile with fable watch.
+
+When compiling with fable watch or in debug mode, use the release flag
+
+Typed arrays
+
+Fable uses the most optimised/performant primitives when compiling to js (ie not ts). This means integer arrays are compiled into the Int32Array primitives in js.
+
+This becomes an issue when you're passing arrays of integers to libraries like ApexCharts.
+
+There are two solutions to the problem, you can either disable typed arrays using a fable flag, or you can cast the integers into a different type box 5.
+
+
+Info
+The API and usage of Solid-JS is not discussed in this documentation. Please visit the Solid-js website for reference on Solid-JS.
+
+Overview
+
+Solid-js operates under the modus operandi of everything is a function.
+
+Partas.Solid provides two methods to create functions which are compiled into HtmlElements.
+
+SolidComponentAttribute
+SolidTypeComponentAttribute
+SolidComponent
+
+The first is applicable to any let binding:
+
+F#: SolidComponent
+JSX: Compiled output
+MDX: Usage
+open Partas.Solid
+open Fable.Core
+
+[<Erase>]
+type ButtonVariant =
+    | Primary
+    | Ghost
+
+[<SolidComponent>]
+let Button (title: string) (variant: ButtonVariant) =
+    button(style = match variant with
+                    | Primary -> "background-color: var(--sb-important-background-color)"
+                    | Ghost -> "") { title }
+
+[<SolidComponent>]
+let ButtonExample () =
+    let variant, setVariant = createSignal(Ghost)
+    div() {
+        Button "Primary" Primary
+        Button "Ghost" Ghost
+        Button "Responsive" (variant())
+        button(onClick = fun _ ->
+            if variant() = Primary
+            then Ghost
+            else Primary
+            |> setVariant) { "Click me" }
+    }
+    
+import { createSignal } from "solid-js";
+import { equals } from "../fable_modules/fable-library-js.5.0.0-alpha.13/Util.js";
+
+export function Button(title, variant) {
+    return <button style={(variant === "ghost") ? "" : "background-color: var(--sb-important-background-color)"}>
+        {title}
+    </button>;
+}
+
+export function ButtonExample() {
+    const patternInput = createSignal("ghost");
+    const variant = patternInput[0];
+    return <div>
+        {Button("Primary", "primary")}
+        {Button("Ghost", "ghost")}
+        {Button("Responsive", variant())}
+        <button onClick={(_arg) => {
+                patternInput[1](equals(variant(), "primary") ? "ghost" : "primary");
+            }}>
+            Click me
+        </button>
+    </div>;
+}
+
+
+MDX: Usage
+import { ButtonExample } from "~/examples/overview.fs.jsx";
+//...
+<ButtonExample></ButtonExample>
+
+PrimaryGhostResponsiveClick me
+SolidTypeComponent
+
+The second is applied to custom tags.
+
+In Partas.Solid, you can define a custom tag which interfaces with RegularNode (if the element accepts children), or VoidNode (if the element does not accept children).
+
+To be valid, the tags must be defined within a namespace that begins with Partas.Solid.
+
+SolidTypeComponent
+module Partas.Solid.MyComponent
+
+open Fable.Core
+open Partas.Solid
+
+[<Erase>]
+type MyComponent() =
+    interface RegularNode
+    [<Erase>] member val myAttribute: bool = false with get,set
+
+These can then be used like the predefined tags:
+
+MyComponent(myAttribute = true, class' = "MyClass") { "text" }
+
+This allows you to interop with other JS libraries using Fables ImportAttribute.
+
+SolidTypeComponent allows you to compile a function that shares the type name, allowing you to define the attributes of a component and its implementation in the same type definition. This allows you to define a component usable in the Oxpecker DSL.
+
+F#: SolidTypeComponent
+JSX: Compiled Output
+MDX: Usage
+namespace Partas.Solid.MyComponent
+open Partas.Solid
+open Fable.Core
+
+[<Erase>]
+type MyComponent() =
+    interface RegularNode
+    [<DefaultValue>]
+    val mutable myAttribute: bool
+    [<SolidTypeComponent>]
+    member props.__ =
+        let buttonText () =
+            if props.myAttribute then
+                "MyComponent"
+            else "Button"
+        button() { buttonText() }
+
+[<SolidComponent>]
+let MyComponentExample() =
+    let sign,setSign = createSignal false
+    div() {
+        button(onClick = (fun _ -> sign() |> not |> setSign)) { "Click me!" }
+        MyComponent(myAttribute = sign())
+    }
+    
+    
+ JSX: Compiled Output
+MDX: Usage
+import { splitProps, createSignal } from "solid-js";
+
+export function MyComponent(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["myAttribute"]);
+    return <button>
+        {PARTAS_LOCAL.myAttribute ? ("MyComponent") : ("Button")}
+    </button>;
+}
+
+export function MyComponentExample() {
+    const patternInput = createSignal(false);
+    const sign = patternInput[0];
+    return <div>
+        <button onClick={(_arg) => {
+                patternInput[1](!sign());
+            }}>
+            Click me!
+        </button>
+        <MyComponent myAttribute={sign()} />
+    </div>;
+}
+
+MDX: Usage
+import { MyComponentExample} from "~/examples/overview.fs.jsx";
+// ...
+<MyComponentExample/>
+
+Click me!Button
+There are plenty of things Partas.Solid does under the hood to help you out, such as providing an easy abstraction over merging props, and automated prop splitting.
+
+
+
+Oxpecker DSL
+
+Partas.Solid, as a derivative of Oxpecker.Solid, has the same foundational DSL.
+
+Advantage
+The advantage of this DSL is the ease with which you can distinguish attributes from children, and the similarity to XML with opening and closing identifiers.
+Disadvantage
+It has been argued that the disadvantage is the obstruction to programmatically building attributes with lists.
+HOWEVER, this is not an issue in Partas.Solid, as you can spread any object into the attributes using the spread extension method.
+
+This gives you freedom to construct attributes however you wish, and pass them to native elements.
+
+
+
+Spread
+
+Spreading Objects
+[<SolidComponent>]
+let MyComponent () =
+    let myObj = {| ``class`` = "bg-primary" |}
+    div().spread myObj { "Primary BG" }
+
+Any identifier can be spread within a tag using the special extension method .spread.
+
+Spreading Props
+// ...
+    [<SolidTypeComponent>]
+    member props.constructor =
+        props.class' <- "bg-accent"
+        div().spread props { "Accent BG" }
+
+This is most commonly used in building complex components where the properties of a parent component are passed to a nested child component.
+
+namespace Partas.Solid.MyCenteredButton
+open Fable.Core
+open Partas.Solid
+
+[<Erase>]
+type MyCenteredButton() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+        div(class' = "flex justify-center w-full") {
+            button().spread props
+        }
+
+// usage
+[<SolidComponent>]
+let SpreadExampleOne () =
+    MyCenteredButton(class' = "bg-primary hover:bg-background") { "Centered" }
+
+Gotchas
+
+When used with SolidTypeComponent's properties, one must remember that any reads from the props identifier before or after the spread will result in the plugin splitting that property from the identifier.
+
+namespace Partas.Solid.MyCenteredButton
+open Fable.Core
+open Partas.Solid
+
+[<Erase>]
+type MyCenteredButtonTwo() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+    div(class' = "flex justify-center w-full") {
+        div(class' = props.class') { "Div" }
+        button().spread props
+    }
+
+// usage
+[<SolidComponent>]
+let SpreadExampleTwo () =
+    MyCenteredButtonTwo(class' = "bg-primary hover:bg-background") { "Centered" }
+
+In the above example, the div receives the classes that we pass to MyCenteredButtonTwo, but the button does not receive it because it was removed from the props identifier when it was read by the div.
+
+In cases like this, if you want to pass these split properties with the spread, you have to manually pass the properties to the child along with the spread:
+
+[<Erase>]
+type MyCenteredButtonThree() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+        div(class' = "flex w-full justify-center") {
+            div(class' = props.class') { "Div" }
+            button(class' = props.class').spread props
+        }
+        
+ Element DSL
+
+The Oxpecker view DSL uses class constructors with optional parameters to build elements.
+
+[<SolidComponent>]
+let Example() =
+    button(onClick = fun _ -> console.log "Clicked!")
+
+Reserved names such for attributes such as class are apostraphised:
+
+button(class' = "btn btn-primary")
+
+Computation Expressions (CE) are used to construct the children of the element.
+
+You can pass multiple integers, strings, other elements into the CE.
+
+Strings
+
+button() {
+    "Button!"
+ }
+
+Ints
+
+button() {
+    "ButtonNum:"
+    5
+}
+
+ Elements
+div() {
+    "Button Label"
+    button() {
+        "Button"
+    }
+    span() { "Button Caption" }
+}
+
+Embedded JSX
+
+You can also pass embedded JSX using a helper converter:
+
+let inline toHtmlElement (func: string -> JSX.Element) (value: string): HtmlElement =
+    unbox(func value)
+
+div() {
+    toHtmlElement JSX.jsx "<button>Button</button>"
+}
+
+Note
+The F# Compiler seems to consider JSX.Element as a non-concrete type that collides with HtmlElement, and prevents us having both #HtmlElement and JSX.Element as overloads for the computation expression.
+
+When this is resolved, JSX.Element types will be inherently accepted
+Lambda Elements
+
+Library components, and native solid-js components, have components which require a function as a child.
+
+An example of this is the For component, which is used for building components iteratively while maintaining reactivity.
+
+Important
+To pass a lambda function as a child of an element, you must ensure you yield the function.
+
+If your IDE is not able to type the function parameters, it is likely you have not done this.
+For(each = [| 1;2;3 |]) {
+    yield fun item idx ->
+        button() {
+            $"Button Number {item}"
+        }
+}
+
+Binding Libraries With Lambda Constructors
+If you are binding a library that requires a lambda constructor such as the one above, you can use specialised interfaces to automatically enable this behavior.
+
+See tag interfaces ChildLambdaProvider for more.
+Extension Methods
+
+Auxiliary methods that supplement the API with the ability to spread objects in the tag constructor, or to add custom attributes.
+
+
+
+Extension Methods
+
+These methods are provided as method calls to an element constructor.
+
+They either provide native functionality through directives provided by solid-js such as with bool: or on:, or javascript functionality such as object spreading through the extension method .spread.
+
+On
+
+.on(eventName: string, eventHandler: Event -> unit)
+
+Uses the solid-js on: directive to handle events for the given name.
+
+div().on("click", fun event -> JS.console.log "Clicked!)
+
+Important
+Also supports the new syntax which uses an object handler
+Object Handler
+
+type OnHandler(
+    handleEvent: Event -> unit,
+    ?once: bool,
+    ?passive: bool,
+    ?capture: bool
+    )
+
+.on(OnHandler(ignore, capture = true))
+
+Bool
+
+.bool(name: string, value: bool)
+
+Adds or removes the given attribute using the solid-js bool: directive.
+
+div().bool("keyed", true)
+
+Ref
+
+.ref(el: #Element) | .ref(el: #Element -> unit)
+
+Reference a native HTML element type before connecting to the DOM by passing a reactive signal setter, or by passing a mutable value.
+
+Mutable Value
+Reactive Signal
+let mutable containerRef: HTMLElement = null
+div().ref(containerRef)
+
+Attr
+
+.attr(name: string, value: obj)
+
+Adds an attribute to the element.
+
+div().attr("someAttribute", 100)
+
+ClassList
+
+.classList(classListObj: obj)
+
+Conditional classes, like clsx and related libraries, through the respective solid-js directive.
+
+div().classList(createObj [ "absolute" ==> true; "disabled" ==> false ])
+
+Data
+
+.data(name: string, value: string)
+
+Adds a data-[name] attribute.
+
+div().data("visible", "false")
+
+Style
+
+.style'(value: obj) | .style'(value: (string * obj) list)
+
+Passes the value to the style attribute as an object, or creates the object in place if provided a key,value list.
+
+div().style'([ "--primary-color" ==> "#FFFFFF" ])
+
+Spread
+
+Spreading Objects
+[<SolidComponent>]
+let MyComponent () =
+    let myObj = {| ``class`` = "bg-primary" |}
+    div().spread myObj { "Primary BG" }
+
+Any identifier can be spread within a tag using the special extension method .spread.
+
+Spreading Props
+// ...
+    [<SolidTypeComponent>]
+    member props.constructor =
+        props.class' <- "bg-accent"
+        div().spread props { "Accent BG" }
+
+This is most commonly used in building complex components where the properties of a parent component are passed to a nested child component.
+
+namespace Partas.Solid.MyCenteredButton
+open Fable.Core
+open Partas.Solid
+
+[<Erase>]
+type MyCenteredButton() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+        div(class' = "flex justify-center w-full") {
+            button().spread props
+        }
+
+// usage
+[<SolidComponent>]
+let SpreadExampleOne () =
+    MyCenteredButton(class' = "bg-primary hover:bg-background") { "Centered" }
+
+Gotchas
+
+When used with SolidTypeComponent's properties, one must remember that any reads from the props identifier before or after the spread will result in the plugin splitting that property from the identifier.
+
+namespace Partas.Solid.MyCenteredButton
+open Fable.Core
+open Partas.Solid
+
+[<Erase>]
+type MyCenteredButtonTwo() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+    div(class' = "flex justify-center w-full") {
+        div(class' = props.class') { "Div" }
+        button().spread props
+    }
+
+// usage
+[<SolidComponent>]
+let SpreadExampleTwo () =
+    MyCenteredButtonTwo(class' = "bg-primary hover:bg-background") { "Centered" }
+
+In the above example, the div receives the classes that we pass to MyCenteredButtonTwo, but the button does not receive it because it was removed from the props identifier when it was read by the div.
+
+In cases like this, if you want to pass these split properties with the spread, you have to manually pass the properties to the child along with the spread:
+
+[<Erase>]
+type MyCenteredButtonThree() =
+    interface RegularNode
+    [<SolidTypeComponent>]
+    member props.constructor =
+        div(class' = "flex w-full justify-center") {
+            div(class' = props.class') { "Div" }
+            button(class' = props.class').spread props
+        }
+
+
+SolidComponentAttribute
+
+Overview
+
+Apply this to bindings you are compiling into tag/element bindings:
+
+[<SolidComponent>]
+let Button (label: string) =
+    button(class' = "btn") { label }
+
+Requirements
+
+The Attribute is only required when transformation of the body/content is required for elements in the DSL.
+
+Can compose bindings without the SolidComponentAttribute
+[<SolidComponent>]
+let WrapDiv (btn: button) =
+    div() { btn }
+
+let Render () =
+    "Button"
+    |> Button
+    |> WrapDiv
+
+Note
+Solid-js works under the modus operandi 'everything is a function'. This means you can use your bindings as components if they are functions.
+
+Ensure your component has a unit parameter/argument if you want to use it as a component.
+How does it work
+
+This attribute recursively transforms the body of a member/function. It recursively searches the AST for tags, collects these tags into Elements, and compiles them as a Fable.Core call to JSX.create.
+
+There are a few other optimisations and tricks that the plugin does with the AST, such as removing CE calls in lists etc to prevent obscuring Solid-JSs reactivity system. This was before Fable included these optimisations internally.
+
+When else to use it
+
+A common case is when you are referring to a Tag element value when constructing a record or tuple to pass or store for the UI to access (such as an icon).
+
+Without being in a scope accessible by the plugin (a binding or member with a SolidComponent or SolidTypeComponent attribute) the !@ operator would not work.
+
+However, if your icon/tag/element was a function binding (as opposed to a TypeComponent binding) then this wouldn't be an issue, and you can refer to the icon/tag/element directly.
+
+// Define a SolidTypeComponent for example
+[<Erase>]
+type LucideActivity() =
+    inherit Lucide.Activity()
+// Define a SolidComponent for example
+[<SolidComponent>]
+let MyIcon () =
+    Lucide.Activity()
+
+Invalid
+Valid
+Alt Valid
+// Notice this is not in a Plugin scope
+for item in titles do
+    match item with
+    | "Sports" -> // v---- This won't work
+        item, Some !@LucideActivity
+
+Signatures
+
+type SolidComponentAttribute(flag: int)
+new()
+new(compileOptions: ComponentFlag)
+
+See Attribute Flags for the available ComponentFlags
+
+
+SolidTypeComponentAttribute
+
+Overview
+
+Apply this to the member of a class to make a tag constructor.
+
+[<Erase>]
+type MyComponent() =
+    interface VoidNode
+    [<SolidTypeComponent>]
+    member props.__ =
+        let clicked,setClicked = createSignal false
+        let handler = fun _ ->
+            if clicked() |> not then
+                console.log("Clicked")
+                setClicked false
+
+        div(class' = props.class') {
+            button(onClick = handler) { "Click me!" }
+        }
+
+There are significant magics that are performed in the transformation of members with this attribute. The most significant are:
+
+Default Property Setting
+Automated Property Splitting
+These are discussed further below.
+
+Requirements
+
+Public Access
+
+The transformed constructor function inherits the accessibility of the member.
+
+props self identifier
+
+This enforces component idioms by referencing to the collection of attributes as props. It also simplifies the transformation sequence. You will receive errors or warnings when attempting to compile a member with this attribute that does not have the props self identifier.
+
+No parameters
+
+You will receive errors or warnings when attempting to compile a member with this attribute if it is a method binding.
+
+Info
+This is enforced since JSX compiles all the attributes into a single object parameter
+Same File as Type Declaration
+
+The usages of the component will import from the type declaration rather than the location of the constructor.
+
+Explanation
+Let look at an example where your type is declared in MyComponent.fs, but you define the constructor in Extensions.fs.
+
+Partas.Solid would compile the component function in Extensions.fs.jsx, but any usage of the type constructor would instead refer to MyComponent.fs.jsx which would have no function of the same name declared.
+
+You will therefore receive a runtime error.
+Defining Component Properties
+
+Style 1
+Style 2
+Style 3
+[<DefaultValue>]
+val mutable myAttribute: int
+
+Use Style 3 with inline when making aliases.
+
+Aliasing properties
+[<Erase>]
+member val ``type``: string = JS.undefined with get,set
+member this.type'
+    with inline get(): string = this.``type``
+    and inline set(value: string) = this.``type`` <-- value
+
+Using Component Properties
+
+To maintain reactivity in Solid-JS, you must use explicit utilities to merge and split props. This is a major difference to React.
+
+The Plugin automates this for the most common use cases, which is setting defaults, and splitting properties that are directly referenced before spreading the rest of the props object into a child element.
+
+Setting Defaults
+
+Whenever you assign a property a value, the relevant AST is excised from the output, and lifted into a mergeProps call at the beginning of the component constructor.
+
+[<SolidTypeComponent>]
+member props.__ =
+    props.class' <- "defaultClass"
+    props.children <- "Button"
+
+You will receive an error/warning when compiling if you have attempted to assign a property more than once.
+
+The location where you set the property is irrelevant, and will be lifted to the beginning of the constructor either way.
+
+Automated Splitting
+
+Whenever you reference a property (whether to directly access its value or as part of an access path) the property name is cached in the transformation sequence.
+
+After transforming the AST of the constructor, the plugin compiles all the cached property accesses into a splitProps call at beginning of, or after a mergeProps, of the constructor.
+
+In this example, the class property will be cached by the plugin when traversing the AST
+
+F#
+
+let finalisedClass =  props.class' + " bg-primary"
+
+JSX
+
+const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+const finalisedClass = PARTAS_LOCAL.class + " bg-primary";
+
+Essentially, you can imagine that in the case where you are applying a .spread to the props object, the spread object has already had all directly referenced properties excised from the object for you.
+
+F#
+
+div().spread props
+
+JSX
+
+<div {...PARTAS_OTHERS} />
+
+There are few situations where you intend to also pass a directly referenced property to a child element via object spreading, and in these situations you will have to account for this and directly pass the property to the child.
+
+[<SolidTypeComponent>]
+member props.__ = // v--- direct reference of class prop
+    div(class' = props.class') {
+        button().spread props // <-- inherits all but class prop
+    }
+
+Danger
+To prevent name collisions, the compiled names for property access and spreading are PARTAS_LOCAL and PARTAS_OTHERS.
+
+If you use these identifiers in your code and cause a name collision, I would question your sanity.
+Passing Components as Values
+
+See Tag Values
+
+Signatures
+
+type SolidTypeComponentAttribute(flag: int)
+new()
+new(compileOptions: ComponentFlag)
+
+See Attribute Flags for the available ComponentFlags
+
+
+Building the DOM
+
+With the ability to compose the DOM using either functions or type constructors, you can mix and match them to suit your needs.
+
+If building and distributing components or elements, then it is recommended to use the SolidTypeComponent - type constructor - syntax.
+
+For F# users, this means consumption uses the same DSL for a uniform experience. You also retain the flexibility of optional properties.
+
+For JS consumers, this means consumption as a an XML tag will not miss any arguments (since attributes are packed into the first parameter of a function).
+
+Large vs Small Components
+
+Unlike React, there is negligible consideration as to whether compose smaller components into large components to avoid re-rendering due to the fine-grained reactive system.
+
+Reactivity
+
+Solid-JS reactive system is amazing to work with, but is disjointing if you come from having used React extensively.
+
+Unfortunately, there is no amount of documentation that I could provide which would exceed the work already done on the solid-js website.
+
+I would suggest having a look through their documentation on reactivity.
+
+Happy to answer any specific questions on the community discord if you are running into issues.
+
+Unreactive
+[<Erase>]
+type UnreactiveComponent() =
+    interface RegularNode
+    [<DefaultValue>]
+    val mutable myAttribute: bool
+    [<SolidTypeComponent>]
+    member props.__ =
+        let buttonText =
+            if props.myAttribute then
+                "MyComponent"
+            else "Button"
+        button() { buttonText }
+
+[<SolidComponent>]
+let MyUnreactiveComponentExample() =
+    let sign,setSign = createSignal false
+    div() {
+        button(onClick = (fun _ -> sign() |> not |> setSign)) { "Click me!" }
+        UnreactiveComponent(myAttribute = sign())
+    }
+
+Reactive
+
+[<Erase>]
+type ReactiveComponent() =
+    interface RegularNode
+    [<DefaultValue>]
+    val mutable myAttribute: bool
+    [<SolidTypeComponent>]
+    member props.__ =
+        let buttonText () =
+            if props.myAttribute then
+                "MyComponent"
+            else "Button"
+        button() { buttonText() }
+
+[<SolidComponent>]
+let MyReactiveComponentExample() =
+    let sign,setSign = createSignal false
+    div() {
+        button(onClick = (fun _ -> sign() |> not |> setSign)) { "Click me!" }
+        ReactiveComponent(myAttribute = sign())
+    }
+    
+Compiled Output
+Unreactive
+
+export function UnreactiveComponent(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["myAttribute"]);
+    const buttonText = PARTAS_LOCAL.myAttribute ? "MyComponent" : "Button";
+    return <button>
+        {buttonText}
+    </button>;
+}
+
+export function MyUnreactiveComponentExample() {
+    const patternInput = createSignal(false);
+    const sign = patternInput[0];
+    return <div>
+        <button onClick={(_arg) => {
+                patternInput[1](!sign());
+            }}>
+            Click me!
+        </button>
+        <UnreactiveComponent myAttribute={sign()} />
+    </div>;
+}   
+
+
+Reactive
+
+export function ReactiveComponent(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["myAttribute"]);
+    return <button>
+        {PARTAS_LOCAL.myAttribute ? ("MyComponent") : ("Button")}
+    </button>;
+}
+
+export function MyReactiveComponentExample() {
+    const patternInput = createSignal(false);
+    const sign = patternInput[0];
+    return <div>
+        <button onClick={(_arg) => {
+                patternInput[1](!sign());
+            }}>
+            Click me!
+        </button>
+        <ReactiveComponent myAttribute={sign()} />
+    </div>;
+}
+
+Conditional Rendering
+
+The Show component is an explicit version of a conditional ternary, with some additional benefit in how it is handled by some libraries in the ecosystem.
+
+F#
+
+[<SolidComponent>]
+let Conditional () =
+    let truthy,setTruthy = createSignal false
+    div() {
+        button(onClick = fun _ -> setTruthy(truthy() |> not)) { "Click me!" }
+        if truthy() then
+            "Boo!"
+        Show(when'=not (truthy())) {
+            "Do you hear that?"
+        }
+    }
+
+Conditional Rendering
+
+The Show component is an explicit version of a conditional ternary, with some additional benefit in how it is handled by some libraries in the ecosystem.
+
+JSX
+export function Conditional() {
+    const patternInput = createSignal(false);
+    const truthy = patternInput[0];
+    return <div>
+        <button onClick={(_arg) => {
+                patternInput[1](!truthy());
+            }}>
+            Click me!
+        </button>
+        {truthy() ? ("Boo!") : (undefined)}
+        <Show when={!truthy()}>
+            Do you hear that?
+        </Show>
+    </div>;
+} 
+               
+
+Click me!Do you hear that?
+There is a similar Switch and Match component for case based rendering.
+
+Note
+There is consideration to abstract Switch and Match injection when using pattern matches in CEs.
+
+There is similar consideration to abstract Show, and Index/For.
+Handling Streams and Errors
+
+The ErrorBoundary and Suspense components are used in handling async and errors within the DOM. The relevant sections in the solid-js documentation are suggested reading.
+
+
+Tag Interfaces
+
+The following interfaces are exposed by the Partas.Solid library to provide inheritance for common component structures and properties.
+
+Beyond this, feel free to inherit from any of the concrete classes such as div.
+
+Foundation Interfaces
+
+HtmlElement
+
+Base type for all elements.
+
+To allow a class/type to be accepted as a child node in the computation expressions, the type must derive from HtmlElement, or one of it's subsequent derivatives.
+
+HtmlTag
+
+Implementation of HtmlElement with common/global solid-js attributes.
+
+Interface provides the support for extension methods.
+
+HtmlContainer
+
+Interface enables the computation expression to construct child elements.
+
+Derivative Interfaces
+
+RegularNode
+
+An interface which provides common/global solid-js attributes, extension methods, and accepts children nodes.
+
+This is essentially just a convenient interface to both HtmlContainer and HtmlTag
+
+VoidNode
+
+An interface which provides common/global solid-js attributes, extension methods, but does not accept any children nodes.
+
+This is essentially just an alias to HtmlTag.
+
+Historically, the Derivative Interfaces were concrete classes. The change to interfaces make this more-or-less redundant.
+
+FragmentNode
+
+Special interface which renders <> </> in the plugin.
+
+At face value, it is just a derivative of HtmlContainer. It is implemented by the concrete class Fragment().
+
+Special Interfaces
+
+ChildLambdaProvider
+
+Provides interfaces which implement the lambda constructor functionality that is already existing in components such as For and Index.
+
+A numeric suffix to the interface name provides more explicit type parameter numbers.
+
+The plugin uncurries the lambda function that is passed as a child to the element.
+
+ChildLambdaProviderStrict
+
+An implementation of the ChildLambdaProvider family of interfaces, with the addendum that you can specify the exact type that the child must be.
+
+An example use is for elements like the solidjs/router Router, which can only accept children of type Route.
+
+Polymorph
+
+Library support for polymorphic elements from Kobalte and ArkUI.
+
+Usage is best described in the Partas.Solid.Kobalte binding library documentation.
+
+
+Solid-JS
+
+The intention here will be to provide an overview of all bound functions and types from solid-js.
+
+Depending on the level of motivation when I write this, and until I complete my SolidBase.DocGen, the level of detail varies. Best resource is to visit the solid-js docs.
+
+In cases where we have 'unique' calls/signatures, that will be documented here and/or in the 'API Differences' section.
+
+When drawing up a type signature, if referencing a component that takes children, the type will interface HtmlContainer. Otherwise interface HtmlElement.
+
+Optional constructor properties/parameters are val declarations. An interface object uses member declarations.
+
+Components which only take a specific signature or type of children will declare a val children.
+
+Methods will use let to provide syntax highlighting. To provide overloads, they are actually static members on a type marked with [<AutoOpen>].
+
+Help!
+See something missing?
+
+Please submit an issue and we will update the bindings within a day or two.
+Signal
+
+type Signal<'T> = Accessor<'T> * Setter<'T>
+
+See createSignal
+
+Accessor
+
+type Accessor<'T> = unit -> 'T
+
+Setter
+
+Calling the setter updates the signal, triggering dependents to rerun (if the value actually changed).
+
+type Setter<'T> = 'T -> unit
+
+You can optionally .Invoke a setter to pass it a handler, which will be expected to provide the new value from the previous value.
+
+There is an overload which resembles the normal behaviour too.
+
+[<Extension; Erase>]
+static member inline Invoke(setter: Setter<'T>, handler: 'T -> 'T): unit
+[<Extension; Erase>]
+static member inline Invoke(setter: Setter<'T>, value: 'T): unit
+
+To access the new value that is set, you can use .InvokeAndGet.
+
+[<Extension; Erase>]
+static member inline InvokeAndGet(setter: Setter<'T>, handler: 'T -> 'T): 'T
+[<Extension; Erase>]
+static member inline InvokeAndGet(setter: Setter<'T>, value: 'T): 'T
+
+Context
+
+type Context<'T> = 'T -> ContextProvider
+type ContextProvider = inherit HtmlContainer
+
+Created by passing a JS.Pojo (recommended) to a createContext call as a type arg or value.
+
+The default is set by calling the given Context function with the value.
+
+The plugin transpiles the 'T -> ContextProvider function call with the identifier suffixed by .Provider as per the solid-js spec
+
+Dynamic
+
+type Dynamic<'T>() = interface HtmlElement
+
+val component': TagValue
+
+val componentAsString: string
+
+Overload to component' accepting a string for native components.
+
+For
+
+type For<'T>() = interface HtmlElement
+
+val each: 'T[]
+
+The array of items that are accessible within the child function.
+
+val fallback: HtmlElement
+
+Fallback element to render while the list is loading.
+
+val children: (item: 'T) -> (index: Accessor<int>) -> #HtmlElement
+
+Similar to passing an array to an Array.mapi call. The array passed to each has each member acted on by the given function.
+
+The parameters of the lambda are the item of the array, and a reactive getter for theindex of that item.
+
+Use Index for the item to be a reactive getter instead.
+
+Index
+
+type Index<'T>() = interface HtmlElement
+
+val each: 'T[]
+
+val fallback: HtmlElement
+
+val children: (item: Accessor<'T>) -> (index: int) -> #HtmlElement
+
+NoHydration
+
+type NoHydration() = interface FragmentNode
+
+Show
+
+type Show() = interface HtmlContainer
+
+val when': bool
+
+val fallback: HtmlElement
+
+val keyed: bool
+
+Render Function
+Alternate typed syntax for using a render function:
+
+type Show<'T>() =
+    interface HtmlElement
+    interface ChildLambdaProvider<'T>
+
+val when': 'T
+
+Match
+
+type Match() = interface HtmlContainer
+
+val when': bool
+
+Switch
+
+type Switch() = interface HtmlElement
+
+val children: Match
+
+Suspense
+
+type Suspense() = interface HtmlContainer
+
+val fallback: HtmlElement
+
+SuspenseList
+
+type SuspenseList() = interface HtmlContainer
+
+module SuspenseList =
+    [<StringEnum>]
+    type RevealOrder =
+        | Forwards
+        | Backwards
+        | Together
+
+val revealOrder: SuspenseList.RevealOrder
+
+module SuspenseList =
+    [<StringEnum>]
+    type Tail =
+        | Collapsed
+        | Hidden
+
+val tail: SuspenseList.Tail
+
+val fallback: HtmlElement
+
+Portal
+
+type Portal() = interface HtmlContainer
+
+val mount: Element
+
+val useShadow: bool
+
+val isSVG: bool
+
+ErrorBoundary
+
+type ErrorBoundary() = interface HtmlContainer
+
+module ErrorBoundary =
+    type Fallback = delegate of err: obj * reset: (unit -> unit) -> HtmlElement
+
+val fallback: ErrorBoundary.Fallback
+
+val plainFallback: HtmlElement
+
+Overload for fallback which accepts a simple HtmlElement when you don't need to introspect the error or reset the boundary.
+
+Functions
+
+children
+
+let children(value: unit -> #HtmlElement): Accessor<#HtmlElement>
+
+mergeProps
+
+let mergeProps([<ParamList>] values: 'T[]): 'T
+
+Important
+Typical usage of this is abstracted away for you when making components using the [<SolidTypeComponent>] attribute.
+splitProps
+
+let splitProps(
+    o: 'T,
+    properties: string[],
+    ?otherProperties: string[]
+    ): 'T * 'T
+
+Important
+Typical usage of this is abstracted away for you when making components using the [<SolidTypeComponent>] attribute.
+render
+
+let render(
+    code: unit -> #HtmlElement,
+    element: #Element
+    ): unit
+
+renderToString
+
+let renderToString(fn: unit -> #HtmlElement): string
+
+createSignal
+
+let createSignal(
+    value: 'T,
+    ?equals: oldVal: 'T -> newVal: 'T -> bool,
+    ?name: string,
+    ?``internal``: bool
+    ): Signal<'T>
+
+See Signal<'T>
+
+Working With Functions
+To store a function, you will have to keep in mind that subsequent setting of the signal will have to be in function form (except during initial assignment):
+
+let myFunc () = console.log("myFunc")
+let accessor,setter = createSignal(unbox<unit -> (unit -> unit)> myFunc)
+let myNewFunc () = console.log("newFunc")
+setter (fun () -> myNewFunc)
+
+createMemo
+
+let createMemo(value: unit -> 'T): Accessor<'T>
+
+let createMemo(value: 'T -> 'T, initialValue: 'T): Accessor<'T>
+
+Experimental CE
+open Partas.Solid.Experimental
+memo { ... }
+
+createEffect
+
+let createEffect(effect: unit -> unit): unit
+
+Experimental CE
+open Partas.Solid.Experimental
+effect { ... }
+
+let createEffect(
+    effect: 'T -> 'T,
+    initialValue: 'T
+    ): unit
+
+createContext
+
+let createContext<'T>(?value: 'T): Context<'T>
+
+See Context<'T>
+
+useContext
+
+let useContext(context: Context<'T>): 'T
+
+See Context<'T>
+
+
+createResource
+
+Signature 1
+
+let createResource(
+    fetcher: unit -> JS.Promise<'T>,
+    ?initialValue: 'T
+    // Using Async<'T> will have Async.StartAsPromise injected
+    ) = SolidResource<'T> * SolidResourceManager<'T>               
+    
+
+Signature 2
+
+// Fetcher only called when 'U is Some
+let createResource(
+    source: unit -> 'U option,
+    fetcher: 'U -> JS.Promise<'T>,
+    ?initialValue: 'T
+    // Using Async<'T> will have Async.StartAsPromise injected
+    ) = SolidResource<'T> * SolidResourceManager<'T>    
+    
+    
+
+Signature 3
+let createResource(
+    ?source: unit -> 'U option,
+    fetcher: ResourceFetcher<'U option, 'T>,
+    ?initialValue: 'T,
+    ?name: string,
+    ?deferStream: bool,
+    ?onHydrated: (unit -> unit),
+    ?ssrLoadFrom: string,
+    ?storage: Signal<'T>
+    ): SolidResource<'T> * SolidResourceManager<'T>
+
+ See SolidResourceState
+
+member loading: bool
+
+member error: exn option
+
+member latest: 'T
+
+Unlike current, it keeps the latest value while re-loading.
+
+Will be undefined until first value has been loaded.
+
+SolidResourceManager
+
+type SolidResourceManager<'T> = interface
+
+member mutate: 'T -> 'T
+
+member refetch: unit -> JS.Promise<'T>
+
+Can alternatively pass an argument to refetch which can be accessed by the handler if using the ResourceFetcher overload. See below.
+
+[<Extension; Erase>]
+static member refetchWith<'U, 'T>(this: SolidResourceManager<'T>, input: 'U): JS.Promise<'T>
+
+SolidResourceState
+
+type SolidResourceState
+
+StringEnum with values:
+
+| Unresolved
+
+Hasn't started loading, no value yet.
+
+| Pending
+
+It's loading, no value yet.
+
+| Ready
+
+Finished loading, has value.
+
+| Refreshing
+
+It's reloading, latest has value.
+
+| Errored
+
+Finished loading with an error, no value.
+
+ResourceFetcher
+
+type ResourceFetcher<'U, 'T> = 'U -> ResourceFetcherInfo<'T> -> JS.Promise<'T>
+
+Arguments that are available to consume within the handler. The first is the source signal (if any was provided, else null), and the second is an object with two properties: the previous value via _.value, and whether the fetcher was initiated by a refetch via _.refetching.
+
+ResourceFetcherInfo
+
+type ResourceFetcherInfo<'T> = interface
+
+Used in the handler parameter of the createResource function if using the ResourceFetcher<'U, 'T> overload.
+
+member value: 'T
+
+Previous value.
+
+member refetching: bool
+
+Is true when fetcher was triggered using the refetch function.
+
+If refetch is called with an argument, that argument is supplied instead of the boolean value.
+
+Use _.refetchingWith helper if you are expecting this.
+
+[<Extension; Erase>]
+static member refetchingWith<'T>(this: ResourceFetcherInfo<_>): U2<'T, bool>
+
+createRoot
+
+let createRoot(
+    // dispose fn
+    fn: Action -> 'T
+    ): 'T
+
+createUniqueId
+
+let createUniqueId(): string
+
+createStore
+
+let createStore(store: 'T): 'T * SolidStoreSetter<'T>
+
+SolidStoreSetter
+
+type SolidStoreSetter<'T> = interface
+
+member Update: newValue 'T -> unit
+
+Replace old store value with new value.
+
+member Update: updater: ('T -> 'T) -> unit
+
+Update store mapping the old value to a new value.
+
+member UpdatePath: pathArgs: obj[] -> unit
+
+Update store using native solid path syntax.
+
+member Path: SolidStorePath<'T, 'T>
+
+Access more convenient method of updating store items.
+
+SolidStorePath
+
+type SolidStorePath<'T, 'Value> = interface
+
+member Setter: SolidStoreSetter<'T>
+
+member Path: obj[]
+
+member Map(map: 'Value -> 'Value2)
+
+Chooses the store item that should be updated.
+
+member Update(value: 'Value): unit
+
+Update store item using new value
+
+member Update(value: 'Value -> 'Value): unit
+
+Update store item mapping old value to new value.
+
+[<Extension; Erase>]
+static member inline Item(
+    this: SolidStorePath<'T, 'Value array>,
+    index: int
+    ): 'Value
+
+Select store item by index
+
+[<Extension; Erase>]
+static member inline Find(
+    this: SolidStorePath<'T, 'Value array>,
+    predicate: 'Value -> bool
+    ): 'Value
+
+
+Select store item by predicate
+
+Example
+type StoreValue = {
+        MyValue: int
+    }
+
+let store,storeSetter = createStore<StoreValue>({ MyValue = 5 })
+JS.console.log store // { MyValue: 5 }
+storeSetter.Path.Map( _.MyValue ).Update(10)
+JS.console.log store // { MyValue: 10 }
+
+reconcile
+
+let reconcile<'T, 'U>(value: 'T): ('U -> 'T)
+
+produce
+
+let produce<'T>(fn: 'T -> unit)
+
+unwrap
+
+let unwrap<'T>(item: 'T): 'T
+
+batch
+
+let batch<'T>(fn: unit -> 'T): 'T
+
+Experimental CE
+catchError
+
+let catchError<'T>(
+    tryFn: unit -> 'T,
+    onError: obj -> unit
+    ): 'T
+
+onCleanup
+
+let onCleanup(fn: unit -> unit): unit
+
+Experimental CE
+onMount
+
+let onMount(fn: unit -> unit): unit
+
+Experimental CE
+useTransition
+
+let useTransition(): (pending: unit -> bool) * (start: (unit -> unit) -> JS.Promise<unit>)
+
+startTransition
+
+let startTransition(): (start: (unit -> unit) -> JS.Promise<unit>)
+
+untrack
+
+let untrack<'T>(fn: Accessor<'T>): 'T
+
+importComponent
+
+let importComponent(path: string): JS.Promise<HtmlElement>
+
+Use to dynamically import a component (in combination with lazy), where path is the relative path to the component declaring file.
+
+The component must therefor be the default export of the file.
+
+lazy
+
+let lazy'(import: unit -> JS.Promise<HtmlElement>): HtmlElement
+
+Component lazy loading. Use in combination with importComponent
+
+createComputed
+
+let createComputed<'T>(
+    fn: 'T -> 'T,
+    ?value: 'T
+    ): unit
+
+Param	Description
+fn	The function to run in a tracking scope.
+value	The initial value to pass to the function.
+createComputed creates a new computation that immediately runs the given function in a tracking scope, thus automatically tracking its dependencies, and automatically reruns the function whenever the dependencies changes.
+
+The function gets called with an argument equal to the value returned from the functions last execution, or on the first call, equal to the optional second argument.
+
+The return value of the function is not otherwise exposed; in particular, createComputed has no return value.
+
+Tip
+Before using createComputed consider using createMemo or createRenderEffect.
+createComputed is the most immediate form of reactivity in solid-js, and is most useful for building other reactive primitives.
+
+For example, some other solid-js primitives are built from createComputed.
+
+Warning
+createComputed should be used with care, as it can easily cause more unnecessary updates than other reactive primitives.
+createDeferred
+
+let createDeferred<'T>(
+    source: unit -> 'T,
+    ?timeoutMs: int,
+    ?equals: (prev: 'T) -> (next: 'T) -> bool,
+    ?name: string
+    ): Accessor<'T>
+
+Param	Desc
+source	
+timeoutMs	Maximum time to wait for the browser to go idle before forcing update
+?equals	Custom function comparison predicate
+?name	Name to use for debugging
+Creates a readonly that only notifies downstream changes when the browser is idle.
+
+createReaction
+
+let createReaction(
+    onInvalidate: unit -> unit
+    ): (unit -> unit) -> unit
+
+Sometimes it is useful to separate tracking from re-execution. This primitive registers a side-effect that is run the first time the expression wrapped by the returned tracking is notified of a change.
+
+createRenderEffect
+
+let createRenderEffect<'T>(
+    fn: 'T -> 'T,
+    ?value: 'T
+    ): unit
+
+A render effect is a computation similar to a regular effect, but differs in when solid-js schedules the first execution of the effect function.
+
+While createEffect waits for the current rendering phase to be complete, createRenderEffect immediately calls the function. Thus the effect runs as DOM elements are being created and updated, but possibly before specific elements of interest have been created, and probably before those elements have been mounted.
+
+In particular, refs will not be set before the initial effect call.
+
+Note
+solid-js uses createRenderEffect to implement the rendering phase of itself, including the setting of refs
+createSelector
+
+let createSelector<'T, 'U>(
+    source: unit -> 'T,
+    ?fn: 'U -> 'T -> bool
+    ): 'U -> bool
+
+Param	Desc
+source	The source signal to get the value from and compare with keys.
+fn	A function to compare the key and the value, returning whether they should be treated as equal. Default: =
+Creates a parameterised derived boolean signal selector(key) that indicates whether key is equal to the current value of the source signal.
+
+These signals are optimised to notify each subscriber only when their key starts or stops matching the reactive source value (instead of every time key changes).
+
+If you have n different subscribers with different keys, and the source value changes from a to b, then instead of all n subscribers updating, at most two subscribers will update:
+
+The signal with key a will change to false.
+
+The signal with key b will change to true.
+
+Thus it reduces from n updates to 2 updates.
+
+Useful for defining the selection state of several selectable elements.
+
+mapArray
+
+let mapArray<'T, 'U>(
+    source: Accessor<'T[]>,
+    fn: 'T -> Accessor<int> -> 'U
+    ): Accessor<'U[]>
+
+Reactive map helpers that caches each item by reference to avoid unnecessary recomputations. It only runs the mapping function once per value, and then moves or removes it as needed.
+
+The index argument is a signal. The map function itself is not tracking.
+
+Note
+This is the underlying helper for the For component, which is used to render lists of items.
+indexArray
+
+let indexArray<'T, 'U>(
+    source: Accessor<'T[]>,
+    fn: Accessor<'T> -> int -> 'U
+    ): Accessor<'U[]>
+
+Reactive helper that maps by index, similar to mapArray, but uses the index of the item in the array as the key for the mapping function.
+
+This is useful when you want to map over an array and use the index as a key for each item, such as when rendering a list of items with unique keys.
+
+Note
+This is the underlying helper for the Index component, which is used to render lists of items.
+
+
+Aria
+
+This section is copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+Similar to the original Oxpecker.ViewEngine additional Aria attributes reside in a separate module, so you need to write open Partas.Solid.Aria to access them.
+
+
+
+Solid/Router
+
+Important
+Ensure your dependencies include @solidjs/router.
+
+Ensure you open the Partas.Solid.Router namespace.
+See The Solid-Js Docs
+https://docs.solidjs.com/solid-router/
+Route
+
+type Route() = interface HtmlElement
+
+val path: string
+// overload:
+val paths: string array
+
+val component': TagValue
+
+val matchFilters: obj
+
+val preload: RoutePreloadFunc
+
+RoutePreloadFunc
+
+type RoutePreloadFunc = RoutePreloadFuncArgs -> unit
+
+RoutePreloadFuncArgs
+
+type RoutePreloadFuncArgs = interface
+
+member ``params``: obj
+
+member location: Location
+
+member intent: Intent
+
+Intent
+
+type Intent
+
+StringEnum with values:
+
+| Initial
+
+| Native
+
+| Navigate
+
+| Preload
+
+Location
+
+type Location = inherit Path
+
+member query: obj
+
+member state: obj option
+
+member key: string
+
+Path
+
+type Path = interface
+
+member pathname: string
+
+member search: string
+
+member hash: string
+
+Router
+
+type Router() = interface HtmlElement
+
+val root: TagValue
+
+val base': string
+
+val actionBase: string
+
+val preload: bool
+
+val explicitLinks: bool
+
+val url: string
+
+val children: Route
+val children: RootConfig[]
+
+See Route and also see RootConfig
+
+MemoryHistory
+
+type MemoryHistory
+
+member get(): string
+
+member set(value: string, ?scroll: bool, ?replace: bool): unit
+
+member back(): _
+
+member forward(): _
+
+member go(int): unit
+
+member listen(string -> unit): Accessor<unit>
+
+MemoryRouter
+
+type MemoryRouter() = inherit Router()
+
+val history: MemoryHistory
+
+RootConfig
+
+[<Pojo>]
+type RootConfig (
+    path: string,
+    ``component``: HtmlElement
+    )
+
+HashRouter
+
+type HashRouter = Router
+
+See Router
+
+PreloadData
+
+[<Pojo>]
+type PreloadData (preloadData: bool)
+
+A
+
+type A() = interface RegularNode
+
+val href: string
+
+val noScroll: bool
+
+val replace: bool
+
+val state: obj
+
+val activeClass: string
+
+val inactiveClass: string
+
+val end': bool
+
+Navigate
+
+type Navigate() = interface RegularNode
+
+val href: string
+
+val state: obj
+
+SolidAction
+
+type SolidAction<'Input, 'Result>
+
+abstract url: string
+
+abstract with': 'Input -> string
+
+Submission
+
+type Submission<'Input, 'Result>
+
+abstract input: 'Input
+abstract result: 'Result option
+abstract error: obj
+abstract pending: bool
+abstract url: string
+abstract clear: (unit -> unit)
+abstract retry: (unit -> unit)
+
+Extensions
+[<Extension>]
+static member pending(Submission<'Input, unit>[]): bool
+
+AsyncAccessor
+
+type AsyncAccessor<'T>
+
+abstract Invoke: unit -> 'T
+
+abstract latest: 'T
+
+Query
+
+type Query<'Input, 'Output>
+
+abstract Invoke: 'Input -> 'Output
+abstract key: string
+abstract keyFor: 'Input -> string
+
+action
+
+Important
+Only works with POST requests
+let action<'Input, 'Output> (
+    handler: 'Input -> Promise<'Output>,
+    ?name: string,
+    ?onComplete: Submission<'Input, Output> -> unit
+    ): SolidAction<'Input, 'Output>
+
+useAction
+
+Warning
+You can avoid the use of formData using this, but it requires client-side javascript and is not progressively enhanceable like forms are.
+let useAction<'Input, 'Result>(
+    action: SolidAction<'Input, 'Result>
+    ): 'Input -> 'Result
+
+useSubmission
+
+let useSubmission<'Input>(
+    action: SolidAction<'Input, unit>,
+    ?filter: 'Input -> bool
+    ): Submission<'Input, unit>
+
+useSubmissions
+
+let useSubmissions<'Input>(
+    action: SolidAction<'Input, unit>,
+    filter: 'Input -> bool
+    ): Submission<'Input, unit> array
+
+createAsync
+
+let createAsync<'T> (
+    fn: 'T option -> Promise<'T>,
+    ?name: string,
+    ?initialValue: 'T,
+    ?deferStream: bool,
+    ?onHydrated: unit -> unit,
+    ?ssrLoadFrom: string,
+    ?storage: unit -> Signal<'T>
+    ): Accessor<'T>
+
+With utility
+
+let createAsyncWithLatest<'T> (
+    // ...
+    ): AsyncAccessor<'T>
+
+createAsyncStore
+
+let createAsyncStore<'T>(
+    fn: 'T option -> Promise<'T>,
+    ?name: string,
+    ?initialValue: 'T,
+    ?deferStream: bool,
+    ?onHydrated: unit -> unit,
+    ?ssrLoadFrom: string,
+    ?storage: unit -> Signal<'T>
+    ): Accessor<'T>
+
+With utility
+
+let createAsyncStoreWithLatest<'T>(
+    // ...
+    ): AsyncAccessor<'T>
+
+query
+
+let query<'Input, 'Output>(
+    fn: FSharpFunc<'Input, 'Output>,
+    ?name: string
+    ): FSharpFunc<'Input, 'Output>
+
+With utility
+
+let query'<'Input, 'Output>(
+    fn: FSharpFunc<'Input, 'Output>,
+    ?name: string
+    ): Query<'Input, 'Output>
+
+revalidate
+
+let revalidate(
+    key: string,
+    ?force: bool
+    ): unit
+
+createMemoryHistory
+
+let createMemoryHistory(): MemoryHistory
+
+useNavigate
+
+let useNavigate(): Navigator
+
+See Navigator
+
+Navigator
+
+type Navigator = interface
+
+member Invoke: (``to``: string) * (?options: NavigateOptions) -> unit
+
+See the InvokeOptions signature below to see the construction parameters for the NavigateOptions Pojo.
+
+member InvokeOptions:
+    ``to``: string *
+    ?resolve: bool *
+    ?replace: bool *
+    ?scroll: bool *
+    ?state: obj
+    -> unit
+
+Warning
+This will replace Invoke in an upcoming update, as it is a superior user experience to consume.
+member Invoke: delta: float -> unit
+
+useLocation
+
+let useLocation(): Location
+
+See Location
+
+useIsRouting
+
+let useIsRouting(): unit -> bool
+
+useMatch
+
+let useMatch(
+    fn: unit -> string,
+    ?matchFilters: obj
+    ): unit -> bool
+
+useParams
+
+let useParams(): obj
+
+useBeforeLeave
+
+let useBeforeLeave(listener: BeforeLeaveEventArgs -> unit): unit
+
+See BeforeLeaveEventArgs
+
+BeforeLeaveEventArgs
+
+type BeforeLeaveEventArgs = interface
+
+member from: Location
+
+See Location
+
+member ``to``: U2<string, float>
+
+member options: NavigateOptions option
+
+See Navigator
+
+member defaultPrevented: bool
+
+member preventDefault: unit -> unit
+
+member retry: ?force: bool -> unit
+
+useCurrentMatches
+
+let useCurrentMatches(): unit -> RouteMatch[]
+
+See RouteMatch
+
+RouteMatch
+
+type RouteMatch = inherit PathMatch
+
+member route: RouteDescription
+
+See RouteDescription
+
+PathMatch
+
+type PathMatch = interface
+
+member ``params``: obj
+
+member path: string
+
+RouteDescription
+
+type RouteDescription = interface
+
+member key: obj
+
+member originalPath: string
+
+member pattern: string
+
+member preload: RoutePreloadFunc option
+
+See RoutePreloadFunc
+
+member matcher: string -> PathMatch option
+
+See PathMatch
+
+member matchFilters: obj option
+
+member info: obj option
+
+usePreloadRoute
+
+let usePreloadRoute(): (string -> PreloadData) -> unit
+
+See PreloadData
+
+useSearchParams
+
+let useSearchParams(): Signal<obj>
+
+See Signal<'T>
+
+
+Solid/Meta
+
+Important
+Ensure your dependencies include @solidjs/meta.
+
+Ensure you open the Partas.Solid.Meta namespace.
+See The Solid-Js Docs
+https://docs.solidjs.com/solid-meta/
+Components
+
+MetaProvider
+See the docs
+Title
+See the docs
+Style
+See the docs
+Link
+See the docs
+Meta
+See the docs
+Base
+See the docs
+
+
+Solid/Start
+
+Lite bindings to the SolidStart library.
+
+Warning
+These bindings do not wrap all available components/functions
+Note
+Should Fable eventually support conditional extension compilation, then these bindings will be completed, as it will mean we could have 0 reliance on having js config files
+Important
+Ensure your dependencies include @solidjs/start.
+
+Ensure you open the Partas.Solid.Start namespace.
+Functions
+
+useServer
+
+Emits "use server"; in the output.
+
+F#
+JSX
+useServer()
+
+getServerFunctionMeta
+
+Used within a server-side function to retrieve the server metadata.
+
+Returns the id value from the returned object directly.
+
+defineConfig
+
+Either takes an object or a list of key,value pairs.
+
+Not much use since its used within a context that requires a specific name/extension.
+
+mount
+
+Not much use since its used within a context where the .fs.jsx would be invalid.
+
+Used within the entry-client.fsx file:
+
+Client.mount((fun () -> StartClient()), document.getElementById "app")
+
+clientOnly
+
+Use with a lambda that dynamically imports the component/element to ensure it is only rendered on the client side.
+
+Signature
+type Exports with
+    [<ImportMember(Spec.path)>]
+    static member clientOnly (importFunc: unit -> JS.Promise<HtmlElement>): TagValue = jsNative
+
+Components
+
+StartServer
+
+StartClient
+
+HttpStatusCode
+
+HttpHeader
+
+FileRoutes
+
+
+Tags as Values
+
+Passing Components as Values
+
+A SolidTypeComponent or SolidComponent1 can be passed as a value by wrapping it in the TagValue object. They can then be rendered into a tag by calling render.
+
+let Comp = TagValue(MyComponent)
+Comp.render()
+
+Operator Overloads
+
+You can also use the !@ and % Operator overloads to perform the above actions.
+
+let Comp = !@MyComponent
+// a tagvalue can render the property set of an anonymous record
+Comp % {| ``class`` = "class" |}
+// a tagvalue can render the property set of any element
+Comp % div(class' = "class")
+
+Footnotes
+
+As of version 1.2.0 ↩
+
+
+The API and usage of Solid-JS is not discussed in this documentation. Please visit the Solid-js website for reference on Solid-JS.
+
+The following mentions where to expect substantial differences in the API
+
+Solid-JS API Differences
+
+Methods with Option Objects
+
+Where encountered, the standard Partas.Solid bindings embed option objects into the method as optional parameters. These are then compiled into option objects by Fable using the ParamObject attribute.
+
+These are quite benign, and can be discerned quickly from the type signatures. As an example, you can compare the following signature to the Solid-js signature.
+
+/// <summary>
+/// Creates a readonly that only notifies downstream changes when the browser is idle. <c>timeoutMs</c> is the
+/// maximum time to wait before forcing the update.
+/// </summary>
+[<ImportMember("solid-js"); ParamObject(1)>]
+static member createDeferred<'T>(source: unit -> 'T, ?timeoutMs: int, ?equals: 'T -> 'T -> bool, ?name: string): unit -> 'T = jsNative
+
+Special JSX Attributes
+
+This section is copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+Note that attr:, on:, bool:, ref attributes are exposed as F# methods in the API: elem.on(...), elem.attr(...) etc. Also, style and class' are attributes when accepting string, while style' and classList are methods when accepting object (to be used with createObj).
+
+Note: when using ref(nativeElem) make sure that nativeElem is mutable (e.g. let mutable nativeElem = Unchecked.defaultof<HTMLDivElement>).
+
+Store
+
+This section is copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+Similar to the original implementation in Fable.Solid, store has a special helper for updating its fields:
+
+setStore // store setter
+    .Path // special property to access store fields
+    .Map(_.data) // choose which field to update
+    .Update(newData) // update field with a new value
+
+Resource
+
+This section is copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+Again, just as in the original implementation in Fable.Solid, resource is a special object, so instead of JS resource() call, you'll need to use resource.current in F#.
+
+Router
+
+This section is mostly copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+Router namespace is Partas.Solid.Router. It contains router related components and functions. To render a router you still need to decorate router function with SolidComponent attribute:
+
+open Partas.Solid.Router
+
+[<SolidComponent>]
+let MyRouter () =
+    Router() {
+        Route(path = "/", component'=!!Home)
+        Route(path="/about", component'=!!About)
+    }
+
+render (MyRouter, document.getElementById "root")
+
+You still need to add a separate reference to @solidjs/router in your package.json.
+
+Lazy
+
+This section is copied directly from Oxpecker.Solid, all credit goes to Lanayx
+
+For components lazy loading you’ll need to use lazy' function together with another importComponent function.
+
+lazy'(fun () -> importComponent("./ComponentA"))
+
+will be translated to
+
+lazy(() => import("./ComponentA"))
+
+Signal Setters
+
+When creating a signal (getter/setter tuple), the F# type signature for the getter and setter are as follows:
+
+type Accessor<'T> = unit -> 'T
+type Setter<'T> = 'T -> unit
+
+Setters in Solid-JS can alternatively use their previous value as a reference when setting a new value. In Oxpecker and Partas, this is done by using the special Invoke methods:
+
+let getter,setter = createSignal 0
+setter.Invoke(fun previous -> previous + 1)
+console.log (getter()) // 1
+
+Setters in Solid-JS return the value they have been set to which is usually discarded in usage. If you require the value, you can use the special InvokeAndGet methods.
+
+Context Providers
+
+Context objects allow deeply nested children to access values without property passing
+
+Context providers work as expected. Create a context, and then use it as a tag. It will be rendered with the .Provider suffix.
+
+F#
+
+let context = createContext<int>() // define value type, can be anything!
+[<SolidComponent>]
+let ContextUsage () =
+    context(5) { ... } // Provide initial value to context provider
+
+JSX
+
+<context.Provider value={5}>
+    ...
+</context.Provider>
+
+The useContext function does not differ in usage to Solid-JS.
+
+
+Experimental Features
+
+Beware, all ye who tread here.
+
+Please use these features cautiously. Some computation expressions are more tested than others in real world usage.
+
+Computation Expressions
+
+Many methods in Solid-js use lambdas without parameters as arguments to maintain reactivity such as createEffect.
+
+For these, computation expressions are provided that abstract away the method call and empty function boiler plate. However, if you want to use the options or overloads available to one of the methods, then you'll need to call it directly instead of using a CE sugar.
+
+To access these expressions, you must open the Partas.Solid.Experimental namespace.
+
+lambda
+
+Wraps the computation in fun () -> ...
+
+let config = lambda { Data.config.data }
+// Same as
+let config = fun () -> Data.config.data
+
+console.log (config())
+
+effect
+
+Wraps the computation in createEffect(fun () -> ...)
+
+effect {
+    console.log "I'm in an effect"
+}
+// Same as
+createEffect(fun () ->
+    console.log "I'm in an effect"
+)
+
+mount
+
+Wraps the computation in onMount(fun () -> ...)
+
+mount {
+    Data.Config.resource.refetch()
+}
+// Same as
+onMount(fun () -> Data.Config.resource.refetch())
+
+cleanup
+
+Wraps the computation in onCleanup(fun () -> ...)
+
+cleanup {
+    thishere.available <- false
+}
+// Same as
+onCleanup(fun () -> thishere.available <- false)
+
+memo
+
+Wraps the computation in createMemo(fun() -> ...)
+
+memo {
+    // ...
+}
+// Same as
+createMemo(fun () -> ...)
+
+batch
+
+Wraps the computation in batch(fun () -> ...)
+
+let submissionResult = batch {
+    // Some reactive tasks here
+}
+// Same as
+let submissionResult = batch(fun () ->
+    // Some reactive tasks here
+)
+
+lazyload
+
+Wraps the computation in lazy'(fun () -> ...)
+
+let comp = lazyload { importComponent "./MyComponent.fs.jsx" }
+// Same as
+let comp = lazy'(fun () -> importComponent "./MyComponent.fs.jsx")
+
+selector
+
+Wraps the computation in createSelect(fun () -> ...)
+
+let isSelected = selector {
+    // ...
+}
+// Same as
+let isSelected = createSelect(fun () ->
+    // ...
+)
+
+children
+
+Wraps the computation in children(fun () -> ...)
+
+let childs = children {
+    props.children
+}
+// Same as
+let childs = children(fun () ->
+    props.children
+)
+
+Erased Union Implicit Casting
+
+When making bindings, it is common to have a function accept multiple different value types. Ordinarily, you would have to use the additional !^ operator to cast into these bindings erased unions.
+
+Within the Experimental namespace, you can open the U module, which reimplements the erased unions of fable with implicit casting into the union.
+
+I find this most useful when creating bindings, because it's less noisy when using them.
+
+Tip
+Make sure your access to Partas.Solid.Experimental.U comes AFTER Fable.Core.
+open Fable.Core
+open Fable.Core.JsInterop
+open Partas.Solid.Experimental.U
+
+[<Import("somefunction","somelibrary")>]
+let numberOrString (value: U2<string, int>): obj = jsNative
+
+// previously you would have:
+numberOrString !^"Something"
+numberOrString "Something" // Will cause an error
+numberOrString !^3. // Will cause an error
+// With the experimental casting you can do:
+numberOrString "Something"
+numberOrString 2
+numberOrString 3. // Will cause an error
+// Depending on your configuration, you may get compiler warnings for op_Implicit usage. This can
+// then be resolved by explicitly using !^, but at least you won't be obstructed from using the function as expected
+
+Tip
+These implicit helpers do not work with arrays/lists without either explicitly typing the value as an accepted array/list type or by using the erase operator !^. In other words, the behaviour returns to normal for these cases, requiring explicit casting with !^.
+let numberOrString (value: U2<int, int list>): obj = jsNative
+
+numberOrString 5 // works
+numberOrString [ 5; 6 ] // Error: Expected type U2<int, int list>, but got 'a list
+numberOrString ([5;6] : int list) // works
+numberOrString !^[ 5; 6 ] // works
+numberOrString !^[ "5"; "6" ] // error as expected
+
+
+Storybook Support
+
+To provide easy storybook integration, the Plugin comes with an attribute to render storybooks quickly and easily.
+
+open Partas.Solid.Storybook
+open Partas.Solid
+
+[<PartasStorybook>]
+let private meta = storybook<Button> {}
+
+Important
+You must explicitly declare the binding as private or internal to prevent the JSX generating an export for the binding.
+
+The plugin automatically handles exporting the identifier and subsequent stories.
+ArgTypes
+
+ArgTypes are automatically inferred from the implementation.
+
+To prevent 'noise', the inherited properties and attributes from the native bindings are ignored. If you want to expose a particular attribute from the native attributes, then you will need to set a value for it in the args such that it renders a control.
+
+There are some extra requirements for StringEnum unions to be handled properly, see the section on Cases.
+
+There is also extra markup that can be provided in xml docs that can direct the code generation, see the section on XmlDocs.
+
+Cases
+
+StringEnum unions are compiled to strings when they arrive at the plugin. There is no type information to reflect or generate code for.
+
+We therefor have to explicitly declare the different options for a string enum. This is incredibly annoying to do when an enum has a lot of different options.
+
+Most IDEs like JetBrains Rider will provide a context action to generate a match against all possible values for a union when pattern matching against them. We leverage this to quickly generate case documentation for storybook.
+
+Consider the following example:
+
+[<StringEnum>]
+type Variant =
+    | Black
+    | Red
+    | Blue
+[<Erase>]
+type Button() =
+    interface RegularNode
+    [<DefaultValue>]
+    val mutable variant: Variant
+
+By default, the generated argType would be a text control. However, we can declare this is a string enum using the cases operation:
+
+[<PartasStorybook>]
+let private meta = storybook<Button> {
+    cases (fun btn ->
+        match btn.variant with
+        | // ... at this point, rider suggests to generate the matches
+        )
+    }
+
+When we generate the matches, the value for the match is completely irrelevant.
+
+Important
+You must ensure to provide a guard on the last match which references the first match condition. Otherwise, the code generation might reduce a case out as the 'else' branch.
+        match btn.variant with
+        | Black -> failwith "todo"
+        | Red -> failwith "todo"
+        | Blue when btn.variant = Black -> failwith "todo"
+        | _ -> ()
+
+The generated AST now contains all the information required for us to create the argtype options. However, we still cannot infer the name of the union type, since it has been erased into a string type.
+
+variant: {
+    control: {
+        type: "radio", // we generate radio for controls with less than ~6 options
+    },
+    options: ["blue", "red", "black"],
+    table: {
+        type: {
+            summary: "[<StringEnum>]",
+        },
+    },
+},
+
+XmlDocs
+
+summary
+
+Information contained in the <summary> tags of xml docs are assigned as the description of the property.
+
+Warning
+The interfaces provided by Fable to plugins does not provide xml doc information for val mutable type fields.
+
+If you want to use xmldoc markup to direct storybook generation, you must use member val.
+defaultValue
+
+Information contained in a <defaultValue> tag generates the contained string in the storybook default value documentation field.
+
+storybook
+
+All information for this doc are extracted from attributes of the CLOSED xml tag <storybook />.
+
+The following attributes are assignable strings of specific types:
+
+spy: bool
+Injects a function which will display on the storybook actions panel whenever it is fired.
+
+controlType: string
+Overrides the generated control type (experimental/untested).
+
+hideControl: bool
+Prevents the argtype rendering its control.
+
+Args
+
+You can assign args for all stories of a component using the args operation. The args are inferred from assignment expressions.
+
+args (fun btn
+      btn.variant <- Brown
+  )
+
+You can assign args for a specific story by prepending the lambda with a string name for the story.
+
+args "Default" (fun btn
+       btn.variant <- Brown
+    )
+
+Render
+
+You can assign the render function for the component using the render operation. Make sure you spread the passed property object into the component, or your controls won't effect the stories.
+
+render (fun props ->
+    Button().spread props
+    )
+
+You can also assign a story a specific render function by prepending the lambda with a string name for a specific story.
+
+render "Default" (fun props ->
+    Button().spread props
+    )
+
+Decorators
+
+You can assign decorators (only one is supported currently) for the component using the decorator operation. Make sure you call the provided arg component.
+
+decorator (fun story ->
+    div() {
+        "decorated:"
+        story()
+    }
+    )
+
+You can also assign a story a specific decorator function by prepending the lambda with a string name for a specific story.
+
+decorator "Default" (fun story ->
+    div() {
+        "default story decoration:"
+        story()
+        }
+    )
+
+Example
+
+[<StringEnum>]
+type Variant =
+    | Brown2
+    | Brown
+    | Black
+
+[<Erase>]
+type Button () =
+    interface RegularNode
+
+    [<DefaultValue>]
+    val mutable color: string
+    [<DefaultValue>]
+    val mutable variant: Variant
+    /// <summary>
+    /// Test
+    /// </summary>
+    [<Erase>]
+    member val chocolate: string = unbox null with get, set
+    /// <summary>
+    /// sd
+    /// </summary>
+    /// <storybook spy="true"/>
+    [<Erase>]
+    member val choosey: Browser.Types.Event -> unit = unbox null with get, set
+
+    [<SolidTypeComponent>]
+    member props.__ =
+        props.variant <- Variant.Black
+
+        div (
+            class' =
+                Lib.cn
+                    [| "bg-primary"
+                       match props.variant with
+                       | Brown -> "brown"
+                       | Black -> "black"
+                       | Brown2 -> "cho" |]
+        )
+
+[<PartasStorybook(ComponentFlag.DebugMode)>]
+let private meta =
+    storybook<Button> {
+        cases (fun btn ->
+            match btn.variant with
+            | Brown -> failwith "todo"
+            | Black when btn.variant = Brown -> failwith "todo"
+            | _ -> ())
+
+        args (fun btn ->
+            btn.variant <- Variant.Black
+            btn.chocolate <- "Some value"
+            btn.about <- "test")
+
+        decorator (fun story -> div () { story () })
+        decorator "brown" (fun story -> div () { div () { story () } })
+        args "brown" (fun btn -> btn.variant <- Variant.Brown)
+        render (fun btn -> Button(about = "test").spread btn { "Test" })
+        render "brown" (fun btn -> Button(about = "brown").spread btn { "brown test" })
+        args "choc" (fun btn -> ())
+        render "choc" (fun btn -> Button ())
+    }
+
+const meta = {
+    args: {
+        chocolate: "Some value",
+        choosey: fn(),
+        variant: "black",
+    },
+    argTypes: {
+        color: {
+            control: {
+                type: "text",
+            },
+            table: {
+                type: {
+                    summary: "string",
+                },
+            },
+        },
+        chocolate: {
+            control: {
+                type: "text",
+            },
+            description: "Test",
+            table: {
+                type: {
+                    summary: "string",
+                },
+            },
+        },
+        choosey: {
+            control: {
+                type: false,
+            },
+            description: "sd",
+            table: {
+                type: {
+                    summary: "function",
+                },
+            },
+        },
+        variant: {
+            control: {
+                type: "radio",
+            },
+            options: ["brown", "black"],
+            table: {
+                type: {
+                    summary: "[<StringEnum>]",
+                },
+            },
+        },
+    },
+    decorators: [(story) => <div>
+        {story()}
+    </div>],
+    render: (btn_3) => <Button about="test"
+        {...btn_3} bool:n$={false}>
+        Test
+    </Button>,
+    component: Button_1
+ };
+
+export default meta;
+
+export const brown = {
+        args: {
+            variant: "brown",
+        },
+        render: (PARTAS_RENDER_BUILDER) => <Button about="brown"
+            {...PARTAS_RENDER_BUILDER} bool:n$={false}>
+            brown test
+        </Button>,
+        decorators: [(PARTAS_DECORATOR_BUILDER) => <div>
+            <div>
+                {PARTAS_DECORATOR_BUILDER()}
+            </div>
+        </div>],
+    }
+export const choc = {
+        args: {},
+        render: (PARTAS_RENDER_BUILDER_2) => <Button />,
+    }
+
+const $PARTAS_DISCARD = { $discard: true,
+};
+
+
+Warning
+Due to an issue with module resolution, the styling for the current examples does not work on the website without tailwindcss. Rest assured the examples will be styled appropriately if you follow the guide.
+Data Tables
+
+With this example/guide, we're going to build a data table with @tanstack/solid-table using Partas.Solid.TanStack.Table, tailwindcss, and some other small utilities.
+
+This example is sourced from the solid-ui implementation of shadcn-ui DataTables.
+
+Getting Started
+
+Either spin up an environment with Vite or Partas.SolidStart
+
+Partas.SolidStart
+
+See 'Getting Started'; spin-up a tailwind template.
+
+Install the following dependencies:
+
+Terminal window
+npm install @kobalte/core @tanstack/solid-table clsx tailwind-merge lucide-solid
+
+And:
+
+Terminal window
+dotnet add package Partas.Solid.TanStack.Table
+dotnet add package Partas.Solid.Lucide
+dotnet add package Partas.Solid.Kobalte
+
+Spin-up the dev server and make sure everything is working as expected:
+
+Terminal window
+dotnet run dev
+
+Vite
+
+Create a console .fsproj and setup a vite environment within the project.
+
+You can do this manually by creating a vite.config.mts, index.html, and index.css file with following settings:
+
+Don't worry, we'll download the dependencies shortly
+
+vite.config.mts
+index.html
+index.css
+import { defineConfig } from 'vite'
+import solidPlugin from 'vite-plugin-solid';
+import tailwindcss from "@tailwindcss/vite";
+
+// https://vitejs.dev/config/
+export default defineConfig({
+    server: {
+        watch: {
+            ignored: [
+                "**/*.md" , // Don't watch markdown files
+                "**/*.fs" , // Don't watch F# files
+                "**/*.fsx"  // Don't watch F# script files
+            ]
+        }
+    },
+    plugins: [
+        solidPlugin(),
+        tailwindcss(),
+    ],
+})
+
+Here's a package.json file to match:
+
+package.json
+{
+  "private": "true",
+  "scripts": {
+    "start": "dotnet tool run fable watch -c Release --optimize --typedArrays false -e .fs.jsx --run vite",
+  },
+  "dependencies": {
+    "@kobalte/core": "^0.13.8",
+    "@tailwindcss/vite": "^4.0.1",
+    "@tanstack/solid-table": "^8.21.2",
+    "clsx": "^2.1.1",
+    "lucide-solid": "^0.474.0",
+    "solid-js": "^1.9.2",
+    "tailwind-merge": "^2.6.0",
+    "tailwindcss": "^4.0.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.9",
+    "vite-plugin-solid": "^2.10.2"
+  }
+}
+
+Make sure to install dependencies while you sort out dotnet dependencies.
+
+Terminal window
+npm install
+
+Install the following packages (and also install Fable 5.0+):
+
+dotnet
+paket
+dotnet add package Partas.Solid
+dotnet add package Partas.Solid.TanStack.Table
+dotnet add package Partas.Solid.Kobalte
+dotnet add package Partas.Solid.Lucide
+
+This will give us some headless components, and icons to work with.
+
+Now create a file that compiles before Program.fs called Root.fs.
+
+Add the following:
+
+Root.fs
+// Remember your namespaces must start with Partas.Solid
+module Partas.Solid.Example.Root
+open Partas.Solid
+open Fable.Core
+
+[<SolidComponent>]
+let Root () =
+    div() {
+        "Hello World!"
+    }
+
+Now add the following to your Program.fs
+
+Program.fs
+module Partas.Solid.Example.Program
+
+open Partas.Solid.Example.Root
+open Partas.Solid
+open Fable.Core
+open Fable.Core.JsInterop
+
+importSideEffects "./index.css"
+
+render(Root, Browser.Dom.document.getElementById "root")
+
+This should prevent any jankyness with the HMR. Now run npm script and see if you can load the browser with "Hello World!"
+
+Terminal window
+npm run start
+
+
+
+Utilities
+
+We'll want to create a file that handles some utilities for us down the line.
+
+Utils.fs
+namespace Partas.Solid.Example
+
+open Partas.Solid
+open Fable.Core
+
+type [<Erase>] Lib =
+    [<Import("twMerge", "tailwind-merge")>]
+    static member twMerge (classes: string) : string = jsNative
+    [<Import("clsx", "clsx")>]
+    static member clsx(classes: obj): string = jsNative
+    static member cn (classes: string array): string = classes |> Lib.clsx |> Lib.twMerge
+
+
+
+Table Component
+
+Next up, we'll want to create our style base table components.
+
+Create a Table.fs file to store these components in the Partas.Solid.Example namespace.
+
+These components are just going to be opinionated, styled, but extensible bases for our data tables.
+
+Table.fs
+namespace Partas.Solid.Example
+
+open Partas.Solid
+open Fable.Core
+
+We'll want to create styled versions of table, thead, tbody, tfoot, tr, th, td and caption.
+
+You can change the styles, or make your own versions.
+
+First we'll make the TableCaption as an example.
+
+Table.fs
+[<Erase>]
+type TableCaption() =
+    inherit caption()
+    [<SolidTypeComponent>]
+    member props.__ =
+        caption(class' = Lib.cn [|
+                "mt-4 text-sm text-muted-foreground"
+                props.class'
+            |]).spread props
+
+First, we are inheriting all attributes of the native caption element, and we use that as the returned element.
+
+We're using the utility we made before Lib.cn to merge and overwrite any of our preset classes with any classes that are passed to the component.
+
+We then spread any other attributes into the object.
+
+Try your hand at the next component on your own
+
+The next component we'll make is the Table component, which will inherit from table.
+
+The Table component will be a div with the classes "relative w-full overflow-auto" wrapping a table component that will have the classes "w-full caption-bottom text-sm" along with any classes that are passed to the Table component. The table component should also receive all other attributes that might have been passed to Table.
+
+Table Component
+Table.fs
+[<Erase>]
+type Table() =
+    inherit table()
+    [<SolidTypeComponent>]
+    member props.__ =
+        div(class' = "relative w-full overflow-auto") {
+            table(class' = Lib.cn [|
+                    "w-full caption-bottom text-sm"
+                    props.class'
+                |]).spread props
+        }
+
+We then complete the component set with the following:
+
+Table.fs
+[<Erase>]
+type TableHeader() =
+    inherit thead()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        thead(class' = Lib.cn [| "[&_tr]:border-b"
+                                 props.class' |])
+            .spread props
+
+[<Erase>]
+type TableBody() =
+    inherit tbody()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tbody(class' = Lib.cn [|
+            "[&_tr:last-child]:border-0"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableFooter() =
+    inherit tfoot()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tfoot(class' = Lib.cn [|
+            "bg-primary font-medium text-primary-foreground"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableRow() =
+    inherit tr()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tr(
+            class' = Lib.cn [|
+                "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableHead() =
+    inherit th()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        th(
+            class' = Lib.cn [|
+                "h-10 px-2 text-left align-middle font-medium
+                text-muted-foreground [&:has([role=checkbox])]:pr-0"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableCell() =
+    inherit td()
+    [<SolidTypeComponentAttribute>]
+    member props.constructor =
+        td(class' = Lib.cn [| "p-2 align-middle [&:has([role=checkbox])]:pr-0"; props.class' |]).spread props
+
+
+
+DataTable Component
+
+Now that we have our styled bases, we're going to build the basic DataTable component which will receive the @tanstack/solid-table object and render it.
+
+DataTable.fs
+namespace Partas.Solid.Example
+
+open Partas.Solid
+open Partas.Solid.TanStack.Table
+open Fable.Core
+open Fable.Core.JsInterop
+
+[<Erase>]
+type DataTable<'T>() =
+    interface VoidNode
+
+Why Are We Using VoidNode?
+The VoidNode interface is used because we don't accept any child elements for the DataTable component. Any attempt to do so will raise a compiler error.
+The DataTable must have a property to receive the table object from tanstack. The type signature for this type in Partas.Solid.TanStack.Table is Table<'T>.
+
+There are different ways to define an optional constructor parameter in F#, but my favourite is to use DefaultValue with val mutable to create a get/set property.
+
+This is because any value we assign to it from the beginning means nothing in the end compiled output, so we only really care about the type of the property.
+
+DataTable.fs
+    [<DefaultValue>]
+    val mutable table: Table<'T>
+
+The following would require some reading on @tanstack/table to understand.
+
+If you plan on using the library, you'll have to do this at some point anyway.
+
+DataTable.fs
+[<Erase>]
+type DataTable<'T>() =
+    interface VoidNode
+    [<DefaultValue>] val mutable table: Table<'T>
+    [<SolidTypeComponent>]
+    member props.__ =
+        let table = props.table
+        Table() {
+            TableHeader() {
+                For(each = table.getHeaderGroups()) {
+                    yield fun headerGroup _ ->
+                        TableRow() {
+                            For(each = headerGroup.headers) {
+                                yield fun header _ ->
+                                    TableHead(colspan = header.colSpan) {
+                                        Show(when' = not header.isPlaceholder) {
+                                            flexRender(header.column.columnDef.header, header.getContext())
+                                        }
+                                    }
+                            }
+                        }
+                }
+            }
+            TableBody() {
+                Show(
+                    when' = unbox (table.getRowModel().rows.Length)
+                    ,fallback = (TableRow() { TableCell(colspan = (8), class' = "h-24 text-center") { "No Results." } })
+                    ) {
+                    For(each = table.getRowModel().rows) {
+                        yield fun row _ ->
+                            TableRow().data("state", !!(row.getIsSelected() && !!"selected")) {
+                                For(each = row.getVisibleCells()) {
+                                    yield fun cell _ ->
+                                        TableCell() {
+                                            flexRender(cell.column.columnDef.cell, cell.getContext())
+                                        }
+                                }
+                            }
+                    }
+                }
+            }
+        }
+
+Why Are We Using SolidTypeComponent Instead Of SolidComponent?
+In this case, with our current implementation there's actually no reason to use SolidTypeComponent. Except for letting usage of the component be consistent with the rest of the DSL.
+
+We aren't spreading any of the optional properties that DataTable might receive such as class etc.
+
+We can spread props into the Table component that is the top level component to make use of the value provided by SolidTypeComponent.
+
+Column Definitions
+
+Now we get to the fun annoying part. Defining the columns/table structure.
+
+Lets start by defining the type that we want to populate a table with.
+
+Model.fs
+module Partas.Solid.Example.TestColumnDefs
+
+open Fable.Core
+open Partas.Solid.TanStack.Table
+open Partas.Solid
+
+type User = {
+    Code: string
+    Name: string
+    Color: string
+}
+
+Now we define the column definitions. There are different ways to organise this, but I find it easier to define each column individually, and then assemble them into an array after.
+
+The ColumnDef<'T> type from Partas.Solid.TanStack.Table is essentially a replica of the source material. In Fable, the most favourable primitive for this type is a Pojo class constructor with optional parameters.
+
+First, let's define the column for Code of User. We'll want to declare the definition to access that member of User.
+
+Model.fs
+let codeColumn = ColumnDef<User>(
+    accessor = "Code"
+    accessorFn = fun user _ -> user.Code
+)
+
+In TypeScript, it would be common to just reference the object field by name.
+
+Thankfully, a better option is provided natively in @tanstack/table, which is accessorFn. This would let us have type safety. The second parameter in the accessorFn lambda is the index position of the row.
+
+We can then decide to render the cell however we wish, and add other elements such as a header etc.
+
+Model.fs
+[<SolidComponent>]
+let codeColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Code
+    ,header = !!"Code"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+
+Warning
+Now that we are rendering tags in the let, we have to apply [<SolidComponent] so that it falls under the plugin scope and is transformed.
+Do the same for the other columns, styled however you wish, and then assemble them into an array:
+
+Model.fs
+let columnDefs = [|
+    codeColumn
+    nameColumn
+    colorColumn
+|]
+
+Render the Table
+
+Let's put it all together and render our first basic table before adding more elements.
+
+TableTest.fs
+module Partas.Solid.Example.TableTest
+
+open Partas.Solid
+open Partas.Solid.Example.TestColumnDefs
+open Partas.Solid.TanStack.Table
+open Fable.Core
+
+let userData = [|
+        { Name = "Name"; Color = "Color"; Code = "Code" }
+        { Name = "Name1"; Color = "Color1"; Code = "Code1" }
+        { Name = "Name2"; Color = "Color2"; Code = "Code2" }
+    |]
+
+[<SolidComponent>]
+let Test () =
+    let table = createTable(
+            TableOptions<User>(
+                getCoreRowModel = getCoreRowModel()
+            )   .data(fun _ -> userData)
+                .columns(fun _ -> columnDefs)
+        )
+    DataTable(table = table)
+
+Why Are Data & Columns Methods?
+TanStack requires the data and columns to be get properties of the TableOptions object passed to createTable.
+
+The .data and .columns method take care of this for you.
+Code	Name	Color
+Code
+Name
+Color
+Code1
+Name1
+Color1
+Code2
+Name2
+Color2
+All Example Code
+datatable.fs
+datatable.fs.jsx
+﻿module Partas.Solid.examples.datatable
+
+open Partas.Solid
+open Fable.Core
+open Fable.Core.JsInterop
+open Partas.Solid.TanStack.Table
+
+importSideEffects "~/app.css"
+
+type [<Erase>] Lib =
+    [<Import("twMerge", "tailwind-merge")>]
+    static member twMerge (classes: string) : string = jsNative
+    [<Import("clsx", "clsx")>]
+    static member clsx(classes: obj): string = jsNative
+    static member cn (classes: string array): string = classes |> Lib.clsx |> Lib.twMerge
+
+[<Erase>]
+type TableCaption() =
+    inherit caption()
+    [<SolidTypeComponent>]
+    member props.__ =
+        caption(class' = Lib.cn [|
+                "mt-4 text-sm text-muted-foreground"
+                props.class'
+            |]).spread props
+[<Erase>]
+type Table() =
+    inherit table()
+    [<SolidTypeComponent>]
+    member props.__ =
+        div(class' = "relative w-full overflow-auto") {
+            table(class' = Lib.cn [|
+                    "w-full caption-bottom text-sm"
+                    props.class'
+                |]).spread props
+        }
+[<Erase>]
+type TableHeader() =
+    inherit thead()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        thead(class' = Lib.cn [| "[&_tr]:border-b"
+                                 props.class' |])
+            .spread props
+
+[<Erase>]
+type TableBody() =
+    inherit tbody()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tbody(class' = Lib.cn [|
+            "[&_tr:last-child]:border-0"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableFooter() =
+    inherit tfoot()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tfoot(class' = Lib.cn [|
+            "bg-primary font-medium text-primary-foreground"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableRow() =
+    inherit tr()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tr(
+            class' = Lib.cn [|
+                "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableHead() =
+    inherit th()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        th(
+            class' = Lib.cn [|
+                "h-10 px-2 text-left align-middle font-medium
+                text-muted-foreground [&:has([role=checkbox])]:pr-0"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableCell() =
+    inherit td()
+    [<SolidTypeComponentAttribute>]
+    member props.constructor =
+        td(class' = Lib.cn [| "p-2 align-middle [&:has([role=checkbox])]:pr-0"; props.class' |]).spread props
+[<Erase>]
+type DataTable<'T>() =
+    interface VoidNode
+    [<DefaultValue>] val mutable table: Table<'T>
+    [<SolidTypeComponent>]
+    member props.__ =
+        let table = props.table
+        Table() {
+            TableHeader() {
+                For(each = table.getHeaderGroups()) {
+                    yield fun headerGroup _ ->
+                        TableRow() {
+                            For(each = headerGroup.headers) {
+                                yield fun header _ ->
+                                    TableHead(colspan = header.colSpan) {
+                                        Show(when' = not header.isPlaceholder) {
+                                            flexRender(header.column.columnDef.header, header.getContext())
+                                        }
+                                    }
+                            }
+                        }
+                }
+            }
+            TableBody() {
+                Show(
+                    when' = unbox (table.getRowModel().rows.Length)
+                    ,fallback = (TableRow() { TableCell(colspan = (8), class' = "h-24 text-center") { "No Results." } })
+                    ) {
+                    For(each = table.getRowModel().rows) {
+                        yield fun row _ ->
+                            TableRow().data("state", !!(row.getIsSelected() && !!"selected")) {
+                                For(each = row.getVisibleCells()) {
+                                    yield fun cell _ ->
+                                        TableCell() {
+                                            flexRender(cell.column.columnDef.cell, cell.getContext())
+                                        }
+                                }
+                            }
+                    }
+                }
+            }
+        }
+type User = {
+    Code: string
+    Name: string
+    Color: string
+}
+[<SolidComponent>]
+let codeColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Code
+    ,header = !!"Code"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+[<SolidComponent>]
+let nameColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Name
+    ,header = !!"Name"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+[<SolidComponent>]
+let colorColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Color
+    ,header = !!"Color"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+
+let columnDefs = [|
+    codeColumn
+    nameColumn
+    colorColumn
+|]
+
+let userData = [|
+        { Name = "Name"; Color = "Color"; Code = "Code" }
+        { Name = "Name1"; Color = "Color1"; Code = "Code1" }
+        { Name = "Name2"; Color = "Color2"; Code = "Code2" }
+    |]
+
+[<SolidComponent>]
+let Test () =
+    let table = createTable(
+            TableOptions<User>(
+                getCoreRowModel = getCoreRowModel()
+            )   .data(fun _ -> userData)
+                .columns(fun _ -> columnDefs)
+        )
+    DataTable(table = table)
+    
+datatable.fs
+datatable.fs.jsx
+import { twMerge } from "tailwind-merge";
+import { clsx } from "clsx";
+import { Show, For, splitProps } from "solid-js";
+import { getCoreRowModel, createSolidTable, flexRender } from "@tanstack/solid-table";
+import { Record } from "../fable_modules/fable-library-js.5.0.0-alpha.14/Types.js";
+import { record_type, string_type } from "../fable_modules/fable-library-js.5.0.0-alpha.14/Reflection.js";
+import "~/app.css";
+
+
+export function Lib_cn_Z35CD86D0(classes) {
+    return twMerge(clsx(classes));
+}
+
+export function TableCaption(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <caption class={Lib_cn_Z35CD86D0(["mt-4 text-sm text-muted-foreground", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function Table(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <div class="relative w-full overflow-auto">
+        <table class={Lib_cn_Z35CD86D0(["w-full caption-bottom text-sm", PARTAS_LOCAL.class])}
+            {...PARTAS_OTHERS} bool:n$={false} />
+    </div>;
+}
+
+export function TableHeader(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <thead class={Lib_cn_Z35CD86D0(["[&_tr]:border-b", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableBody(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tbody class={Lib_cn_Z35CD86D0(["[&_tr:last-child]:border-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableFooter(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tfoot class={Lib_cn_Z35CD86D0(["bg-primary font-medium text-primary-foreground", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableRow(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tr class={Lib_cn_Z35CD86D0(["border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableHead(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <th class={Lib_cn_Z35CD86D0(["h-10 px-2 text-left align-middle font-medium\r\n                text-muted-foreground [&:has([role=checkbox])]:pr-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableCell(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <td class={Lib_cn_Z35CD86D0(["p-2 align-middle [&:has([role=checkbox])]:pr-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function DataTable(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["table"]);
+    const table = PARTAS_LOCAL.table;
+    return <Table>
+        <TableHeader>
+            <For each={table.getHeaderGroups()}>
+                {(headerGroup, _arg) => <TableRow>
+                    <For each={headerGroup.headers}>
+                        {(header, _arg_1) => <TableHead colspan={header.colSpan}>
+                            <Show when={!header.isPlaceholder}>
+                                {flexRender(header.column.columnDef.header, header.getContext())}
+                            </Show>
+                        </TableHead>}
+                    </For>
+                </TableRow>}
+            </For>
+        </TableHeader>
+        <TableBody>
+            <Show when={table.getRowModel().rows.length}
+                fallback={<TableRow>
+                    <TableCell colspan={8}
+                        class="h-24 text-center">
+                        No Results.
+                    </TableCell>
+                </TableRow>}>
+                <For each={table.getRowModel().rows}>
+                    {(row, _arg_2) => <TableRow data-state={row.getIsSelected() && "selected"}>
+                        <For each={row.getVisibleCells()}>
+                            {(cell, _arg_3) => <TableCell>
+                                {flexRender(cell.column.columnDef.cell, cell.getContext())}
+                            </TableCell>}
+                        </For>
+                    </TableRow>}
+                </For>
+            </Show>
+        </TableBody>
+    </Table>;
+}
+
+export class User extends Record {
+    constructor(Code, Name, Color) {
+        super();
+        this.Code = Code;
+        this.Name = Name;
+        this.Color = Color;
+    }
+}
+
+export function User_$reflection() {
+    return record_type("Partas.Solid.examples.datatable.User", [], User, () => [["Code", string_type], ["Name", string_type], ["Color", string_type]]);
+}
+
+export const codeColumn = {
+    accessorFn: (user, _arg) => user.Code,
+    header: "Code",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const nameColumn = {
+    accessorFn: (user, _arg) => user.Name,
+    header: "Name",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const colorColumn = {
+    accessorFn: (user, _arg) => user.Color,
+    header: "Color",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const columnDefs = [codeColumn, nameColumn, colorColumn];
+
+export const userData = [new User("Code", "Name", "Color"), new User("Code1", "Name1", "Color1"), new User("Code2", "Name2", "Color2")];
+
+export function Test() {
+    let this$_3, this$_1;
+    const table = createSolidTable((this$_3 = ((this$_1 = {
+        getCoreRowModel: getCoreRowModel(),
+    }, (Object.defineProperty(this$_1, "data", {
+        get: () => userData,
+    }), this$_1))), (Object.defineProperty(this$_3, "columns", {
+        get: () => columnDefs,
+    }), this$_3)));
+    return <DataTable table={table} />;
+}
+
+
+Adding Selectable Rows
+
+As an example, let's make the rows selectable, and provide a 'select-all' button too.
+
+The first thing we'll want is to make the button to select the rows. Let's make it a checkbox.
+
+For the sake of this example (and because I can just rip off what I've already written before), we're going to use an accessible headless ui library @kobalte/core. We'll also use lucide icons. This will show how the headless UI library is used (as it is the main one that is bound in Partas.Solid).
+
+Checkbox
+
+Here's the checkbox unstyled, with some width/height and colour added so its visible:
+
+
+Tip
+If you inspect the element and click it, you'll see the checked data attribute appear.
+For the Checkbox component, we're going to inherit and implement the Kobalte.Checkbox component:
+
+open Partas.Solid.Kobalte
+
+[<Erase>]
+type Checkbox() =
+    inherit Kobalte.Checkbox()
+
+Let's add our implementation.
+
+[<SolidTypeComponent>]
+member props.__ =
+    Kobalte.Checkbox(
+        class' = Lib.cn [|
+                "items-top group relative flex space-x-2"
+                props.class'
+            |]
+        ).spread(props)
+
+There's a few accessibility related components to put in the Checkbox, such as an Input, Control and Indicator. But if we try to add them, we might run into a type problem. The current implementation seems to have an issue with the ChildLambdaProviders where we have no choice but to use the lambda child provider.
+
+Tip
+If we look at the tooltip for Kobalte.Checkbox we see:
+
+type Checkbox =
+  interface ChildLambdaProvider<CheckboxRenderProp>
+  interface Polymorph
+  interface HtmlTag
+
+This means the lambda takes one parameter which is CheckboxRenderProp.
+open Partas.Solid.Lucide
+
+[<SolidTypeComponent>]
+member props.checkbox =
+    Kobalte.Checkbox(
+        indeterminate = props.indeterminate,
+        class' = Lib.cn [| "items-top group relative flex space-x-2"; props.class' |]
+        ).spread(props) { yield fun _ -> Fragment() {
+
+        Checkbox.Input(class'="peer")
+        Checkbox.Control(
+            class' = "size-4 shrink-0 rounded-sm border border-primary
+            ring-offset-background disabled:cursor-not-allowed disabled:opacity-50
+            peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-ring
+            peer-focus-visible:ring-offset-2 data-[checked]:border-none
+            data-[indeterminate]:border-none data-[checked]:bg-primary
+            data-[indeterminate]:bg-primary data-[checked]:text-primary-foreground
+            data-[indeterminate]:text-primary-foreground"
+            ) {
+            Checkbox.Indicator() {
+                if props.indeterminate then
+                    Minus(class' = "size-4", strokeWidth = 2)
+                else
+                    Check(class' = "size-4", strokeWidth = 2)
+            }
+        }
+    }
+    }
+
+Note
+Because we want the indeterminate property to be passed to the root component, but also use it to conditionally render something, we have to ensure we also pass it by name to the root component, since it is automatically split from the props object.
+
+Using The CheckboxRenderProps Instead
+Let's give that a spin:
+
+Checkbox
+
+Column Definition
+
+We add a column definition for the 'selection column' where we'll put our checkbox to indicate it has been selected.
+
+In this case, we use the proper signatures for the header and cell properties of ColumnDef, which feed the relevant parameters of the row into the definition.
+
+open Partas.Solid.Aria
+
+[<SolidComponent>]
+let selectColumn =
+    ColumnDef<User>(
+        id = "select"
+        ,enableHiding = false
+        ,cell = fun props ->
+            Checkbox(
+                checked' = props.row.getIsSelected(),
+                onChange = fun value -> props.row.toggleSelected(!!value)
+                ,ariaLabel = "Select row",
+                class' = "translate-y-[2px]"
+                )
+        ,header = fun props ->
+            Checkbox(
+                checked' = (props.table.getIsAllPageRowsSelected()),
+                indeterminate = (props.table.getIsSomePageRowsSelected()),
+                onChange = fun value -> props.table.toggleAllPageRowsSelected(!!value)
+                ,ariaLabel = "Select all"
+                ,class' = "translate-y-[2px]"
+                )
+    )
+
+let columnDefs = [|
+    selectColumn
+    codeColumn
+    nameColumn
+    colorColumn
+|]
+
+Note
+To identify the column when the header is not a simple string, we pass a unique id
+Adding Selection to Table
+
+Adjust the table options in our DataTable component to include a selection state.
+
+First we create a reactive signal of the selection state:
+
+[<SolidComponent>]
+let TestSelectableTable () =
+    let selection,setSelection =
+        createSignal <| RowSelectionState.init()
+    let table = createTable(
+            TableOptions<User>(
+                getCoreRowModel = getCoreRowModel()
+            )   .data(fun _ -> userData)
+                .columns(fun _ -> columnDefs)
+        )
+    DataTable(table = table)
+
+And now we plug that into the createTable TableOptions.
+
+[<SolidComponent>]
+let TestSelectableTable () =
+    let selection,setSelection =
+        createSignal <| RowSelectionState.init()
+    let table = createTable(
+            TableOptions<User>(
+                getCoreRowModel = getCoreRowModel(),
+                enableRowSelection = !!true,
+                onRowSelectionChange = !!setSelection
+            )   .data(fun _ -> userData)
+                .columns(fun _ -> columnDefs)
+                .stateFn(fun state ->
+                    state.rowSelection(selection)
+                    )
+        )
+    DataTable(table = table)
+
+What Is StateFn?
+Just like data and columns, to make the row selections reactive, we need them to be getter object properties.
+
+The .stateFn passes and object which makes this easy for us to do in Fable.
+Now lets render our table and see what we get:
+
+
+Code	Name	Color
+
+Code
+Name
+Color
+
+Code1
+Name1
+Color1
+
+Code2
+Name2
+Color2
+Example Code
+checkbox.fs
+checkbox.fs.jsx
+﻿module Partas.Solid.examples.checkbox
+
+open Partas.Solid.Lucide
+open Partas.Solid
+open Partas.Solid.Aria
+open Partas.Solid.TanStack.Table
+open Partas.Solid.Kobalte
+open Fable.Core
+open Fable.Core.JsInterop
+
+type [<Erase>] Lib =
+    [<Import("twMerge", "tailwind-merge")>]
+    static member twMerge (classes: string) : string = jsNative
+    [<Import("clsx", "clsx")>]
+    static member clsx(classes: obj): string = jsNative
+    static member cn (classes: string array): string = classes |> Lib.clsx |> Lib.twMerge
+
+[<Erase>]
+type Checkbox() =
+    inherit Kobalte.Checkbox()
+    [<SolidTypeComponent>]
+    member props.checkbox =
+        Kobalte.Checkbox(
+            indeterminate = props.indeterminate,
+            class' = Lib.cn [| "items-top group relative flex space-x-2"; props.class' |]
+            ).spread(props) { yield fun _ -> Fragment() {
+
+            Checkbox.Input(class'="peer")
+            Checkbox.Control(
+                class' = "size-4 shrink-0 rounded-sm border border-primary
+                ring-offset-background disabled:cursor-not-allowed disabled:opacity-50
+                peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-ring
+                peer-focus-visible:ring-offset-2 data-[checked]:border-none
+                data-[indeterminate]:border-none data-[checked]:bg-primary
+                data-[indeterminate]:bg-primary data-[checked]:text-primary-foreground
+                data-[indeterminate]:text-primary-foreground"
+                ) {
+                Checkbox.Indicator() {
+                    if props.indeterminate then
+                        Minus(class' = "size-4", strokeWidth = 2)
+                    else
+                        Check(class' = "size-4", strokeWidth = 2)
+                }
+            }
+        }
+        }
+
+[<Erase>]
+type TableCaption() =
+    inherit caption()
+    [<SolidTypeComponent>]
+    member props.__ =
+        caption(class' = Lib.cn [|
+                "mt-4 text-sm text-muted-foreground"
+                props.class'
+            |]).spread props
+[<Erase>]
+type Table() =
+    inherit table()
+    [<SolidTypeComponent>]
+    member props.__ =
+        div(class' = "relative w-full overflow-auto") {
+            table(class' = Lib.cn [|
+                    "w-full caption-bottom text-sm"
+                    props.class'
+                |]).spread props
+        }
+[<Erase>]
+type TableHeader() =
+    inherit thead()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        thead(class' = Lib.cn [| "[&_tr]:border-b"
+                                 props.class' |])
+            .spread props
+
+[<Erase>]
+type TableBody() =
+    inherit tbody()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tbody(class' = Lib.cn [|
+            "[&_tr:last-child]:border-0"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableFooter() =
+    inherit tfoot()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tfoot(class' = Lib.cn [|
+            "bg-primary font-medium text-primary-foreground"
+            props.class'
+        |]).spread props
+
+[<Erase>]
+type TableRow() =
+    inherit tr()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        tr(
+            class' = Lib.cn [|
+                "border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableHead() =
+    inherit th()
+    [<SolidTypeComponent>]
+    member props.constructor =
+        th(
+            class' = Lib.cn [|
+                "h-10 px-2 text-left align-middle font-medium
+                text-muted-foreground [&:has([role=checkbox])]:pr-0"
+                props.class'
+            |]
+        ).spread props
+
+[<Erase>]
+type TableCell() =
+    inherit td()
+    [<SolidTypeComponentAttribute>]
+    member props.constructor =
+        td(class' = Lib.cn [| "p-2 align-middle [&:has([role=checkbox])]:pr-0"; props.class' |]).spread props
+[<Erase>]
+type DataTable<'T>() =
+    interface VoidNode
+    [<DefaultValue>] val mutable table: Table<'T>
+    [<SolidTypeComponent>]
+    member props.__ =
+        let table = props.table
+        Table() {
+            TableHeader() {
+                For(each = table.getHeaderGroups()) {
+                    yield fun headerGroup _ ->
+                        TableRow() {
+                            For(each = headerGroup.headers) {
+                                yield fun header _ ->
+                                    TableHead(colspan = header.colSpan) {
+                                        Show(when' = not header.isPlaceholder) {
+                                            flexRender(header.column.columnDef.header, header.getContext())
+                                        }
+                                    }
+                            }
+                        }
+                }
+            }
+            TableBody() {
+                Show(
+                    when' = unbox (table.getRowModel().rows.Length)
+                    ,fallback = (TableRow() { TableCell(colspan = (8), class' = "h-24 text-center") { "No Results." } })
+                    ) {
+                    For(each = table.getRowModel().rows) {
+                        yield fun row _ ->
+                            TableRow().data("state", !!(row.getIsSelected() && !!"selected")) {
+                                For(each = row.getVisibleCells()) {
+                                    yield fun cell _ ->
+                                        TableCell() {
+                                            flexRender(cell.column.columnDef.cell, cell.getContext())
+                                        }
+                                }
+                            }
+                    }
+                }
+            }
+        }
+type User = {
+    Code: string
+    Name: string
+    Color: string
+}
+[<SolidComponent>]
+let codeColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Code
+    ,id = "code"
+    ,header = !!"Code"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+[<SolidComponent>]
+let nameColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Name
+    ,header = !!"Name"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+[<SolidComponent>]
+let colorColumn = ColumnDef<User>(
+    accessorFn = fun user _ -> user.Color
+    ,header = !!"Color"
+    ,cell = fun props ->
+        div(class' = "w-14 hover:scale-102 flex justify-center bg-black text-white") {
+                props.getValue() :?> string
+            }
+)
+[<SolidComponent>]
+let selectColumn =
+    ColumnDef<User>(
+        id = "select"
+        ,enableHiding = false
+        ,cell = fun cellProps ->
+            Checkbox(
+                checked' = cellProps.row.getIsSelected(),
+                onChange = fun value -> cellProps.row.toggleSelected(!!value)
+                ,ariaLabel = "Select row",
+                class' = "translate-y-[2px]"
+                )
+        ,header = fun headerProps ->
+            Checkbox(
+                checked' = (headerProps.table.getIsAllPageRowsSelected()),
+                indeterminate = (headerProps.table.getIsSomePageRowsSelected()),
+                onChange = fun value -> headerProps.table.toggleAllPageRowsSelected(!!value)
+                ,ariaLabel = "Select all"
+                ,class' = "translate-y-[2px]"
+                )
+    )
+let columnDefs = [|
+    selectColumn
+    codeColumn
+    nameColumn
+    colorColumn
+|]
+
+let userData = [|
+        { Name = "Name"; Color = "Color"; Code = "Code" }
+        { Name = "Name1"; Color = "Color1"; Code = "Code1" }
+        { Name = "Name2"; Color = "Color2"; Code = "Code2" }
+    |]
+
+[<SolidComponent>]
+let TestSelectableTable () =
+    let selection,setSelection =
+        createSignal <| RowSelectionState.init()
+    let table = createTable(
+            TableOptions<User>(
+                getCoreRowModel = getCoreRowModel(),
+                enableRowSelection = !!true,
+                onRowSelectionChange = !!setSelection
+            )   .data(fun _ -> userData)
+                .columns(fun _ -> columnDefs)
+                .stateFn(fun state ->
+                    state.rowSelection(selection)
+                    )
+        )
+    DataTable(table = table)
+    
+Example Code
+checkbox.fs
+checkbox.fs.jsx
+import { twMerge } from "tailwind-merge";
+import { clsx } from "clsx";
+import { createSignal, Show, For, splitProps } from "solid-js";
+import { Indicator, Control, Input, Root } from "@kobalte/core/checkbox";
+import Minus from "lucide-solid/icons/minus";
+import Check from "lucide-solid/icons/check";
+import { getCoreRowModel, createSolidTable, flexRender } from "@tanstack/solid-table";
+import { Record } from "../fable_modules/fable-library-js.5.0.0-alpha.14/Types.js";
+import { record_type, string_type } from "../fable_modules/fable-library-js.5.0.0-alpha.14/Reflection.js";
+
+export function Lib_cn_Z35CD86D0(classes) {
+    return twMerge(clsx(classes));
+}
+
+export function Checkbox(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["indeterminate", "class"]);
+    return <Root indeterminate={PARTAS_LOCAL.indeterminate}
+        class={Lib_cn_Z35CD86D0(["items-top group relative flex space-x-2", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false}>
+        {(_arg) => <>
+            <Input class="peer" />
+            <Control class="size-4 shrink-0 rounded-sm border border-primary
+                ring-offset-background disabled:cursor-not-allowed disabled:opacity-50
+                peer-focus-visible:outline-none peer-focus-visible:ring-2 peer-focus-visible:ring-ring
+                peer-focus-visible:ring-offset-2 data-[checked]:border-none
+                data-[indeterminate]:border-none data-[checked]:bg-primary
+                data-[indeterminate]:bg-primary data-[checked]:text-primary-foreground
+                data-[indeterminate]:text-primary-foreground">
+                <Indicator>
+                    {PARTAS_LOCAL.indeterminate ? (<Minus class="size-4"
+                        strokeWidth={2} />) : (<Check class="size-4"
+                        strokeWidth={2} />)}
+                </Indicator>
+            </Control>
+        </>}
+    </Root>;
+}
+
+export function TableCaption(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <caption class={Lib_cn_Z35CD86D0(["mt-4 text-sm text-muted-foreground", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function Table(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <div class="relative w-full overflow-auto">
+        <table class={Lib_cn_Z35CD86D0(["w-full caption-bottom text-sm", PARTAS_LOCAL.class])}
+            {...PARTAS_OTHERS} bool:n$={false} />
+    </div>;
+}
+
+export function TableHeader(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <thead class={Lib_cn_Z35CD86D0(["[&_tr]:border-b", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableBody(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tbody class={Lib_cn_Z35CD86D0(["[&_tr:last-child]:border-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableFooter(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tfoot class={Lib_cn_Z35CD86D0(["bg-primary font-medium text-primary-foreground", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableRow(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <tr class={Lib_cn_Z35CD86D0(["border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableHead(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <th class={Lib_cn_Z35CD86D0(["h-10 px-2 text-left align-middle font-medium\r\n                text-muted-foreground [&:has([role=checkbox])]:pr-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function TableCell(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["class"]);
+    return <td class={Lib_cn_Z35CD86D0(["p-2 align-middle [&:has([role=checkbox])]:pr-0", PARTAS_LOCAL.class])}
+        {...PARTAS_OTHERS} bool:n$={false} />;
+}
+
+export function DataTable(props) {
+    const [PARTAS_LOCAL, PARTAS_OTHERS] = splitProps(props, ["table"]);
+    const table = PARTAS_LOCAL.table;
+    return <Table>
+        <TableHeader>
+            <For each={table.getHeaderGroups()}>
+                {(headerGroup, _arg) => <TableRow>
+                    <For each={headerGroup.headers}>
+                        {(header, _arg_1) => <TableHead colspan={header.colSpan}>
+                            <Show when={!header.isPlaceholder}>
+                                {flexRender(header.column.columnDef.header, header.getContext())}
+                            </Show>
+                        </TableHead>}
+                    </For>
+                </TableRow>}
+            </For>
+        </TableHeader>
+        <TableBody>
+            <Show when={table.getRowModel().rows.length}
+                fallback={<TableRow>
+                    <TableCell colspan={8}
+                        class="h-24 text-center">
+                        No Results.
+                    </TableCell>
+                </TableRow>}>
+                <For each={table.getRowModel().rows}>
+                    {(row, _arg_2) => <TableRow data-state={row.getIsSelected() && "selected"}>
+                        <For each={row.getVisibleCells()}>
+                            {(cell, _arg_3) => <TableCell>
+                                {flexRender(cell.column.columnDef.cell, cell.getContext())}
+                            </TableCell>}
+                        </For>
+                    </TableRow>}
+                </For>
+            </Show>
+        </TableBody>
+    </Table>;
+}
+
+export class User extends Record {
+    constructor(Code, Name, Color) {
+        super();
+        this.Code = Code;
+        this.Name = Name;
+        this.Color = Color;
+    }
+}
+
+export function User_$reflection() {
+    return record_type("Partas.Solid.examples.checkbox.User", [], User, () => [["Code", string_type], ["Name", string_type], ["Color", string_type]]);
+}
+
+export const codeColumn = {
+    id: "code",
+    accessorFn: (user, _arg) => user.Code,
+    header: "Code",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const nameColumn = {
+    accessorFn: (user, _arg) => user.Name,
+    header: "Name",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const colorColumn = {
+    accessorFn: (user, _arg) => user.Color,
+    header: "Color",
+    cell: (props) => <div class="w-14 hover:scale-102 flex justify-center bg-black text-white">
+        {props.getValue()}
+    </div>,
+};
+
+export const selectColumn = {
+    id: "select",
+    header: (headerProps) => <Checkbox checked={headerProps.table.getIsAllPageRowsSelected()}
+        indeterminate={headerProps.table.getIsSomePageRowsSelected()}
+        onChange={(value) => {
+            headerProps.table.toggleAllPageRowsSelected(value);
+        }}
+        ariaLabel="Select all"
+        class="translate-y-[2px]" />,
+    cell: (cellProps) => <Checkbox checked={cellProps.row.getIsSelected()}
+        onChange={(value_1) => {
+            cellProps.row.toggleSelected(value_1);
+        }}
+        ariaLabel="Select row"
+        class="translate-y-[2px]" />,
+    enableHiding: false,
+};
+
+export const columnDefs = [selectColumn, codeColumn, nameColumn, colorColumn];
+
+export const userData = [new User("Code", "Name", "Color"), new User("Code1", "Name1", "Color1"), new User("Code2", "Name2", "Color2")];
+
+export function TestSelectableTable() {
+    let this$_6, this$_3, this$_1, this$_5;
+    const patternInput = createSignal({});
+    const table = createSolidTable((this$_6 = ((this$_3 = ((this$_1 = {
+        getCoreRowModel: getCoreRowModel(),
+        enableRowSelection: true,
+        onRowSelectionChange: patternInput[1],
+    }, (Object.defineProperty(this$_1, "data", {
+        get: () => userData,
+    }), this$_1))), (Object.defineProperty(this$_3, "columns", {
+        get: () => columnDefs,
+    }), this$_3))), (this$_6.state = ((this$_5 = {}, (void Object.defineProperty(this$_5, "rowSelection", {
+        get: patternInput[0],
+    }), this$_5))), this$_6)));
+    return <DataTable table={table} />;
+}
+
+    
+
+Conclusion
+
+That's it for this little exercise; the idea was to dip toes into using some of the binding libraries available and familiarising ourselves with Partas.Solid.
+
+When it comes to DataTables, undoubtedly @tanstack/table is one of the most well known. It is worth exploring and learning the API for this mammoth binding.
+
+
+Attribute Flags
+
+Enums accessible by the ComponentFlag qualifier.
+
+Eg: ComponentFlag.Default
+
+Are usable in both SolidComponentAttribute and SolidTypeComponentAttribute.
+
+Default
+Default transformations.
+DebugMode
+Prints the AST tree before transformation.
+
+Use this when submitting issues.
+SkipPojoOptimisation
+SolidComponents optimise Pojo constructors so that setter members which are not within the primary constructor are compiled into the object initialiser instead of being deferred.
+PrintDisposals
+!NOISY!
+
+Prints any expressions that are disposed of in transformation.
+SkipCEOptimisation
+SolidComponents optimise out computation expressions, particularly of lists etc.
+
+This will be handled primarily by the Fable transpiler in Fable 5.
+All Flags
+type ComponentFlag =
+    /// Default transformations.
+    | Default = 0b0000
+    /// Prints the AST tree before transformation. Please supply a minimal
+    /// example with this flag set when submitting issues.
+    | DebugMode = 0b0001
+    /// SolidComponents optimise Pojo constructors so that
+    /// setter members which are not in the primary constructor that
+    /// are used when building the pojo, are compiled into the object
+    /// initialiser in JS instead of being deferred
+    | SkipPojoOptimisation = 0b0010
+    /// Noisy. Prints any expressions that are disposed of in transformation.
+    | PrintDisposals = 0b0100
+    /// SolidComponents optimise out computation expressions, particularly of
+    /// lists etc. In Fable 5, this should be handled by the compiler.
+    | SkipCEOptimisation = 0b1000
+
+Using multiple flags
+[<SolidTypeComponent(
+    ComponentFlag.DebugMode
+    ||| ComponentFlag.SkipPojoOptimisation)>]
+let Binding () = // ...
+
+Common Issues
+
+The most frequent issues that I run into are:
+
+Forgetting to use a namespace that starts with Partas.Solid
+The original motivation for this was to prevent over zealous transformations
+Forgetting to yield an anonymous function in a computation
+For(each = [| "1"; "2" |]) {
+    yield fun item index -> // ...
+}
+
+Forgetting to turn off typedArrays
+
+
+Bindings
+
+See Partas.Solid.Bindings for a suite of prebuilt bindings to popular Solid-js libraries.
+
+Binding Specification
+
+This is for superbly crafted bindings. Naturally, we will tend for auto generation (because making bindings is dumb waste of time). But there are those special libraries that might want special attention.
+
+A good series of suggestions to follow to make the ecosystem of top notch bindings work well together.
+
+Naming
+
+The convention of starting all namespaces with Partas.Solid is to prevent over-zealous transformation by the plugin. This might change in the future. However, this is only pertinent when it comes to using the rendering of DOM elements by the plugin.
+
+Feel free to ask that this be removed, I am not fussed, it is mostly an inherited historical trait.
+
+Have a primary access point through an obvious namespace such as Partas.Solid.Kobalte rather than Partas.Solid.Fabalte (unless it is not a binding).
+
+Specs
+
+Recommended to create a Spec file which includes constant literals such as paths to the libraries. Place these in a module 'Spec'. Include a string literal of the version of the binding which is publicly accessible. Feel free to apply the erasure attribute.
+
+If the file is sparse, then you can include the Enums module in here.
+
+Enums
+
+For bindings, best practice should be to consolidate them to the Spec or Enums file and under a shadow Enums module (ie auto-opened). This will aid in providing a consistent path to finding enums when there are libraries providing conflicting enumerations such as Orientation.
+
+DO NOT further compartmentalise them behind other modules to avoid extended names. DO name them in full, and THEN create sub modules with aliased types to the original.
+
+namespace Partas.Solid.Kobalte
+
+
+[<Erase; AutoOpen>]
+module Enums =
+    [<StringEnum; RequireQualifiedAccess>]
+    type TextFieldInputOrientation =
+        | Ltr
+        | Rtl
+
+    [<RequireQualifiedAccess; Erase>]
+    module TextFieldInput =
+        type Orientation = TextFieldInputOrientation
+
+    [<StringEnum>]
+    type PopperOrientation =
+        | Start
+        | End
+
+    [<RequireQualifiedAccess>]
+    module Popper =
+        type Orientation = PopperOrientation
+
+Advantages
+
+It takes less cognitive effort to find an enum or ensure you're picking the right one if you just suffix the library you're using with .Enums to dot into all the accessible enumerations. If there are conflicting names, or you want to provide shorter syntaxes, then you should (with or without QualifiedAccess) put aliases in submodules.
+
+Disadvantages
+
+Verbose. Also making bindings sucks.
+
+Follow PascalCasing, use CompiledName and CompiledValue where required.
+
+Use RequireQualifiedAccess as much as possible.
+
+You can place further aliases to an enum as static members in the type it is specific too.
+
+Optional parameters/Objects
+
+Where a bound member has optional parameters taken as an object such as:
+
+someMethod ( someparam, options: { someotherparam, someotherotherparam })
+
+Try to provide a signature that uses this scheme:
+
+[<ImportMember(path); ParamObject(1)>]
+static member someMethod(someparam: 'T, ?someotherparam: 'T, ?someotherotherparam: 'T): 'T = jsNative
+[<ImportMember(path)>]
+static member someMethod(someparam: 'T): 'T = jsNative
+
+The ParamObject attribute will collect the options into a pojo. If no optional arguments are filled, then an empty pojo would be rendered. To prevent this, we provide a signature that doesnt have the optional arguments.
+
+In the case where there are optionals that take pojos (or the option has to be named argument) then you can use some indirection as follows:
+
+[<JS.Pojo>]
+type SomeMethodOptions(?someotherparam: 'T, ?someotherotherparam: 'T) =
+    member val someotherparam = someotherparam with get,set
+    member val someotherotherparam = someotherotherparam with get,set
+// ...
+[<ImportMember(path)>]
+static member someMethod(someparam: 'T, ?options: obj): 'T = jsNative
+static member inline someMethod(someparam: 'T, ?someotherparam: 'T, ?someotherotherparam: 'T): 'T =
+    TYPE.someMethod(someparam, options = SomeMethodOptions(?someotherparam = someotherparam, ?someotherotherparam = someotherotherparam))
+
+Essentially, it would be nice to flatten the optional arguments into the signature where possible - and/or appropriate - to prevent the user having to build the options object themselves.
+
+
+    
+   

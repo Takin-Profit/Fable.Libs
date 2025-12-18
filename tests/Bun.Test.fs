@@ -9,27 +9,27 @@ open System
 [<AutoOpen>]
 module BunTest =
 
-    // Private imported functions with Func types (not curried)
+    // Imported functions with Func types (not curried)
     [<Import("describe", "bun:test")>]
-    let private describeImpl: Func<string, Action, unit> = jsNative
+    let describeImpl: Func<string, Action, unit> = jsNative
 
     [<Import("it", "bun:test")>]
-    let private itImpl: Func<string, Action, unit> = jsNative
+    let itImpl: Func<string, Action, unit> = jsNative
 
     [<Import("test", "bun:test")>]
-    let private testImpl: Func<string, Action, unit> = jsNative
+    let testImpl: Func<string, Action, unit> = jsNative
 
     [<Import("beforeEach", "bun:test")>]
-    let private beforeEachImpl: Func<Action, unit> = jsNative
+    let beforeEachImpl: Func<Action, unit> = jsNative
 
     [<Import("beforeAll", "bun:test")>]
-    let private beforeAllImpl: Func<Action, unit> = jsNative
+    let beforeAllImpl: Func<Action, unit> = jsNative
 
     [<Import("afterEach", "bun:test")>]
-    let private afterEachImpl: Func<Action, unit> = jsNative
+    let afterEachImpl: Func<Action, unit> = jsNative
 
     [<Import("afterAll", "bun:test")>]
-    let private afterAllImpl: Func<Action, unit> = jsNative
+    let afterAllImpl: Func<Action, unit> = jsNative
 
     /// Describe a test suite
     let inline describe (name: string) (fn: unit -> unit) : unit = describeImpl.Invoke(name, Action fn)
@@ -88,10 +88,10 @@ module Expect =
 
     /// Create an expectation (imported directly to avoid currying)
     [<Import("expect", "bun:test")>]
-    let private _expect: obj -> IExpect<obj> = jsNative
+    let expectImpl: obj -> IExpect<obj> = jsNative
 
     /// Create an expectation
-    let inline expect (value: 'T) : IExpect<'T> = _expect (box value) |> unbox
+    let inline expect (value: 'T) : IExpect<'T> = expectImpl (box value) |> unbox
 
     /// String expectation helper
     let expectString (value: string) : IExpectString = expect value |> unbox

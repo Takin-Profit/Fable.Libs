@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-badge
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonBadgeTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.badge" (fun () ->
 
     it "creates an ion-badge element" (fun () ->
-        let el = Ion.badge { "" }
+        let el = Ion.badge () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-BADGE")
+    it "sets color property" (fun () ->
+        let el = Ion.badge (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.badge {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.badge {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.badge (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))

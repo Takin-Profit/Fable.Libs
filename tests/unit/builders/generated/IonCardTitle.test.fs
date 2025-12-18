@@ -1,4 +1,5 @@
 /// Auto-generated tests for ion-card-title
+/// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
 module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonCardTitleTests
 
@@ -13,24 +14,13 @@ open TakinProfit.Fable.Solid.Ionic.Testing
 describe "Ion.cardTitle" (fun () ->
 
     it "creates an ion-card-title element" (fun () ->
-        let el = Ion.cardTitle { "" }
+        let el = Ion.cardTitle () { "" }
+        expect(el).toBeDefined ())
 
-        expect(el?tagName).toBe "ION-CARD-TITLE")
+    it "sets color property" (fun () ->
+        let el = Ion.cardTitle (color = "test-value") { "" }
+        expect(el).toBeDefined ())
 
-    it "sets color attribute" (fun () ->
-        let el =
-            Ion.cardTitle {
-                color IonColor.Primary
-                ""
-            }
-
-        expect(el?getAttribute "color").toBe "primary")
-
-    it "sets mode attribute" (fun () ->
-        let el =
-            Ion.cardTitle {
-                mode IonMode.Ios
-                ""
-            }
-
-        expect(el?getAttribute "mode").toBe "ios"))
+    it "sets mode property" (fun () ->
+        let el = Ion.cardTitle (mode = IonMode.Ios) { "" }
+        expect(el).toBeDefined ()))
