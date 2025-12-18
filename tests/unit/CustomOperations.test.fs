@@ -1,11 +1,12 @@
 /// Tests for Solid JSX custom operations (use', attr', bool', classList')
 /// These custom operations allow adding Solid-specific JSX attributes
-module TakinProfit.Fable.Solid.Ionic.Tests.CustomOperationsTests
+module TakinProfit.Solid.Ionic.Tests.CustomOperationsTests
 
 open Fable.Core
 open Fable.Core.JsInterop
-open TakinProfit.Fable.Solid.Ionic
-open TakinProfit.Fable.Solid.Ionic.Testing
+open TakinProfit.Solid
+open TakinProfit.Solid.Ionic
+open TakinProfit.Solid.Ionic.Testing
 
 // ============================================================================
 // CUSTOM OPERATION TESTS

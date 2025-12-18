@@ -656,11 +656,12 @@ let generateFile (apis: ComponentAPI array) : string =
     sb.AppendLine("// Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx") |> ignore
     sb.AppendLine(sprintf "// Generated: %s" (DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"))) |> ignore
     sb.AppendLine() |> ignore
-    sb.AppendLine("namespace TakinProfit.Fable.Solid.Ionic") |> ignore
+    sb.AppendLine("namespace TakinProfit.Solid.Ionic") |> ignore
     sb.AppendLine() |> ignore
     sb.AppendLine("open Fable.Core") |> ignore
     sb.AppendLine("open Fable.Core.JsInterop") |> ignore
     sb.AppendLine("open Browser.Types") |> ignore
+    sb.AppendLine("open TakinProfit.Solid") |> ignore
     sb.AppendLine() |> ignore
     sb.AppendLine("// ============================================================================") |> ignore
     sb.AppendLine("// DEFINE CUSTOM ELEMENT IMPORTS") |> ignore
@@ -699,7 +700,7 @@ let generateFile (apis: ComponentAPI array) : string =
 let main () =
     let scriptDir = __SOURCE_DIRECTORY__
     let apiDir = Path.Combine(scriptDir, "api-full")
-    let outputPath = Path.Combine(scriptDir, "..", "src", "Ion.g.fs")
+    let outputPath = Path.Combine(scriptDir, "..", "src", "TakinProfit.Solid.Ionic", "Ion.g.fs")
 
     // Get all JSON files (excluding index.json)
     let jsonFiles =

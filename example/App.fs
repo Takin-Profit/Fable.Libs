@@ -4,7 +4,8 @@ open Fable.Core
 open Fable.Core.JsInterop
 open Browser.Dom
 open Browser.Types
-open TakinProfit.Fable.Solid.Ionic
+open TakinProfit.Solid
+open TakinProfit.Solid.Ionic
 
 // ============================================================================
 // SAMPLE DATA FOR TESTING

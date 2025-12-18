@@ -1,7 +1,7 @@
 // Auto-generated from docs/api/icons.json
 // Do not edit manually - run: dotnet fsi scripts/GenerateIcons.fsx
 
-namespace TakinProfit.Fable.Solid.Ionic
+namespace TakinProfit.Solid.Ionic
 
 [<RequireQualifiedAccess>]
 module Ionicon =

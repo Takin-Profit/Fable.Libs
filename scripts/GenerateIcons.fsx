@@ -18,7 +18,7 @@ let toFSharpName (name: string) =
     |> String.concat ""
 
 let generateIcons () =
-    let json = File.ReadAllText("docs/api/icons.json")
+    let json = File.ReadAllText(".ionic_docs/api/icons.json")
     let icons = JsonSerializer.Deserialize<IconsFile>(json)
 
     let sb = System.Text.StringBuilder()
@@ -28,7 +28,7 @@ let generateIcons () =
     |> ignore
 
     sb.AppendLine("") |> ignore
-    sb.AppendLine("namespace TakinProfit.Fable.Solid.Ionic") |> ignore
+    sb.AppendLine("namespace TakinProfit.Solid.Ionic") |> ignore
     sb.AppendLine("") |> ignore
     sb.AppendLine("[<RequireQualifiedAccess>]") |> ignore
     sb.AppendLine("module Ionicon =") |> ignore
@@ -38,7 +38,7 @@ let generateIcons () =
         sb.AppendLine($"    [<Literal>]") |> ignore
         sb.AppendLine($"    let {fsharpName} = \"{icon.name}\"") |> ignore
 
-    File.WriteAllText("src/Ionicons.g.fs", sb.ToString())
+    File.WriteAllText("src/TakinProfit.Solid.Ionic/Ionicons.g.fs", sb.ToString())
     printfn $"Generated {icons.icons.Length} icon constants"
 
 generateIcons ()

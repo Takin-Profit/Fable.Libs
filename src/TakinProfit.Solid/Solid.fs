@@ -1,7 +1,7 @@
 /// Solid.js bindings for control flow components and reactive primitives
 /// This module provides idiomatic F# bindings that match the actual Solid.js API
-/// and align with the computation expression pattern used by Ion components.
-namespace TakinProfit.Fable.Solid.Ionic
+/// and align with the computation expression pattern.
+namespace TakinProfit.Solid
 
 open System
 open Fable.Core

@@ -1,5 +1,5 @@
 /// Computation expression builder for collecting children and Solid JSX attributes
-namespace TakinProfit.Fable.Solid.Ionic
+namespace TakinProfit.Solid
 
 open Fable.Core
 open Fable.Core.JsInterop

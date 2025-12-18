@@ -1,5 +1,5 @@
 /// Fable bindings for Bun's test API
-namespace TakinProfit.Fable.Solid.Ionic.Testing
+namespace TakinProfit.Solid.Ionic.Testing
 
 open Fable.Core
 open Fable.Core.JsInterop

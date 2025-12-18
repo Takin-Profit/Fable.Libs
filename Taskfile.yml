@@ -1,0 +1,370 @@
+version: '3'
+
+vars:
+  SRC_DIR: src
+  TESTS_DIR: tests
+  EXAMPLE_DIR: example
+  FABLE_OUTPUT: fable_output
+  
+  # Project names
+  SOLID_PROJECT: TakinProfit.Solid
+  IONIC_PROJECT: TakinProfit.Solid.Ionic
+  
+  # Paths
+  SOLID_PATH: "{{.SRC_DIR}}/{{.SOLID_PROJECT}}"
+  IONIC_PATH: "{{.SRC_DIR}}/{{.IONIC_PROJECT}}"
+
+tasks:
+  default:
+    desc: Show available tasks
+    cmds:
+      - task --list
+
+  # ============================================================================
+  # CLEAN TASKS
+  # ============================================================================
+  
+  clean:
+    desc: Clean all build outputs
+    cmds:
+      - task: clean:fable
+      - task: clean:dotnet
+      - task: clean:node
+
+  clean:fable:
+    desc: Clean Fable output directories
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - rm -rf {{.SOLID_PATH}}/{{.FABLE_OUTPUT}}
+      - rm -rf {{.IONIC_PATH}}/{{.FABLE_OUTPUT}}
+      - rm -rf {{.TESTS_DIR}}/{{.FABLE_OUTPUT}}
+      - rm -rf {{.EXAMPLE_DIR}}/{{.FABLE_OUTPUT}}
+      - find . -name "*.fable-temp.csproj" -delete
+
+  clean:dotnet:
+    desc: Clean .NET build outputs
+    cmds:
+      - dotnet clean TakinProfit.Solid.slnx
+      - rm -rf {{.SRC_DIR}}/**/bin {{.SRC_DIR}}/**/obj
+      - rm -rf {{.TESTS_DIR}}/bin {{.TESTS_DIR}}/obj
+      - rm -rf {{.EXAMPLE_DIR}}/bin {{.EXAMPLE_DIR}}/obj
+
+  clean:node:
+    desc: Clean node_modules
+    cmds:
+      - rm -rf node_modules
+      - rm -rf {{.EXAMPLE_DIR}}/node_modules
+
+  # ============================================================================
+  # RESTORE TASKS
+  # ============================================================================
+
+  restore:
+    desc: Restore all dependencies
+    cmds:
+      - task: restore:dotnet
+      - task: restore:bun
+
+  restore:dotnet:
+    desc: Restore .NET packages
+    cmds:
+      - dotnet restore TakinProfit.Solid.slnx
+
+  restore:bun:
+    desc: Install npm dependencies with bun
+    cmds:
+      - bun install
+      - cd {{.EXAMPLE_DIR}} && bun install
+
+  # ============================================================================
+  # BUILD TASKS
+  # ============================================================================
+
+  build:
+    desc: Build all projects
+    deps: [restore:dotnet]
+    cmds:
+      - task: build:solid
+      - task: build:ionic
+
+  build:solid:
+    desc: Build TakinProfit.Solid
+    deps: [restore:dotnet]
+    cmds:
+      - dotnet build {{.SOLID_PATH}}/{{.SOLID_PROJECT}}.fsproj
+
+  build:ionic:
+    desc: Build TakinProfit.Solid.Ionic
+    deps: [build:solid]
+    cmds:
+      - dotnet build {{.IONIC_PATH}}/{{.IONIC_PROJECT}}.fsproj
+
+  # ============================================================================
+  # FABLE COMPILATION TASKS
+  # ============================================================================
+
+  fable:
+    desc: Compile all projects with Fable
+    cmds:
+      - task: fable:solid
+      - task: fable:ionic
+
+  fable:solid:
+    desc: Compile TakinProfit.Solid with Fable
+    dir: "{{.SOLID_PATH}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+
+  fable:ionic:
+    desc: Compile TakinProfit.Solid.Ionic with Fable
+    dir: "{{.IONIC_PATH}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+
+  fable:watch:
+    desc: Watch and compile all projects with Fable
+    cmds:
+      - task: fable:solid:watch &
+      - task: fable:ionic:watch &
+      - wait
+
+  fable:solid:watch:
+    desc: Watch TakinProfit.Solid
+    dir: "{{.SOLID_PATH}}"
+    cmds:
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx --watch
+
+  fable:ionic:watch:
+    desc: Watch TakinProfit.Solid.Ionic
+    dir: "{{.IONIC_PATH}}"
+    cmds:
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx --watch
+
+  # ============================================================================
+  # CODE GENERATION TASKS
+  # ============================================================================
+
+  generate:
+    desc: Run all code generators
+    cmds:
+      - task: generate:icons
+      - task: generate:components
+      - task: generate:tests
+
+  generate:icons:
+    desc: Generate Ionicons bindings
+    cmds:
+      - dotnet fsi scripts/GenerateIcons.fsx
+
+  generate:components:
+    desc: Generate Ionic component bindings
+    cmds:
+      - dotnet fsi scripts/GenerateComponentsFull.fsx
+
+  generate:tests:
+    desc: Generate component tests
+    cmds:
+      - dotnet fsi scripts/GenerateTests.fsx
+
+  # ============================================================================
+  # TEST TASKS
+  # ============================================================================
+
+  test:
+    desc: Run all tests
+    deps: [restore:bun]
+    cmds:
+      - task: test:build
+      - task: test:run
+
+  test:build:
+    desc: Compile tests with Fable
+    dir: "{{.TESTS_DIR}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+
+  test:run:
+    desc: Run tests with Bun
+    dir: "{{.TESTS_DIR}}"
+    cmds:
+      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}}
+
+  test:watch:
+    desc: Watch and run tests
+    dir: "{{.TESTS_DIR}}"
+    cmds:
+      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}} --watch
+
+  test:unit:
+    desc: Run unit tests only
+    dir: "{{.TESTS_DIR}}"
+    cmds:
+      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}}/unit
+
+  test:e2e:
+    desc: Run E2E tests with Playwright
+    deps: [restore:bun]
+    cmds:
+      - bunx playwright test
+
+  # ============================================================================
+  # EXAMPLE APP TASKS
+  # ============================================================================
+
+  example:
+    desc: Run example app
+    deps: [restore:bun]
+    cmds:
+      - task: example:dev
+
+  example:build:
+    desc: Build example app
+    dir: "{{.EXAMPLE_DIR}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+
+  example:dev:
+    desc: Run example app in dev mode with Vite
+    dir: "{{.EXAMPLE_DIR}}"
+    cmds:
+      - bunx vite --host
+
+  example:prod:
+    desc: Build example app for production
+    dir: "{{.EXAMPLE_DIR}}"
+    cmds:
+      - task: example:build
+      - bunx vite build
+
+  # ============================================================================
+  # PACKAGE TASKS
+  # ============================================================================
+
+  pack:
+    desc: Create NuGet packages for all projects
+    deps: [build]
+    cmds:
+      - task: pack:solid
+      - task: pack:ionic
+
+  pack:solid:
+    desc: Create NuGet package for TakinProfit.Solid
+    cmds:
+      - dotnet pack {{.SOLID_PATH}}/{{.SOLID_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  pack:ionic:
+    desc: Create NuGet package for TakinProfit.Solid.Ionic
+    cmds:
+      - dotnet pack {{.IONIC_PATH}}/{{.IONIC_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  # ============================================================================
+  # PUBLISH TASKS
+  # ============================================================================
+
+  publish:
+    desc: Publish all packages to NuGet (requires NUGET_API_KEY env var)
+    deps: [pack]
+    cmds:
+      - task: publish:solid
+      - task: publish:ionic
+
+  publish:solid:
+    desc: Publish TakinProfit.Solid to NuGet
+    preconditions:
+      - sh: test -n "$NUGET_API_KEY"
+        msg: NUGET_API_KEY environment variable must be set
+    cmds:
+      - dotnet nuget push ./nupkgs/{{.SOLID_PROJECT}}.*.nupkg -k $NUGET_API_KEY -s https://api.nuget.org/v3/index.json --skip-duplicate
+
+  publish:ionic:
+    desc: Publish TakinProfit.Solid.Ionic to NuGet
+    preconditions:
+      - sh: test -n "$NUGET_API_KEY"
+        msg: NUGET_API_KEY environment variable must be set
+    cmds:
+      - dotnet nuget push ./nupkgs/{{.IONIC_PROJECT}}.*.nupkg -k $NUGET_API_KEY -s https://api.nuget.org/v3/index.json --skip-duplicate
+
+  publish:local:
+    desc: Publish packages to local NuGet feed for testing
+    deps: [pack]
+    cmds:
+      - dotnet nuget push ./nupkgs/*.nupkg -s ~/.nuget/local-feed
+
+  # ============================================================================
+  # DEVELOPMENT WORKFLOW TASKS
+  # ============================================================================
+
+  dev:
+    desc: Start full development environment (watch + example)
+    cmds:
+      - task: fable:watch &
+      - sleep 3
+      - task: example:dev
+
+  check:
+    desc: Run all checks (build + test)
+    cmds:
+      - task: clean
+      - task: restore
+      - task: build
+      - task: test
+
+  ci:
+    desc: CI pipeline (clean, restore, build, test, pack)
+    cmds:
+      - task: clean
+      - task: restore
+      - task: build
+      - task: test
+      - task: pack
+
+  # ============================================================================
+  # FORMAT & LINT TASKS
+  # ============================================================================
+
+  format:
+    desc: Format F# code with fantomas
+    cmds:
+      - dotnet fantomas . -r
+
+  format:check:
+    desc: Check F# code formatting
+    cmds:
+      - dotnet fantomas . -r --check
+
+  # ============================================================================
+  # UTILITY TASKS
+  # ============================================================================
+
+  info:
+    desc: Display project information
+    cmds:
+      - echo "TakinProfit.Solid Monorepo"
+      - echo "=========================="
+      - echo "Projects:"
+      - echo "  - {{.SOLID_PROJECT}}"
+      - echo "  - {{.IONIC_PROJECT}}"
+      - echo ""
+      - echo "Paths:"
+      - echo "  - Solid:" "{{.SOLID_PATH}}"
+      - echo "  - Ionic:" "{{.IONIC_PATH}}"
+      - echo "  - Tests:" "{{.TESTS_DIR}}"
+      - echo "  - Example:" "{{.EXAMPLE_DIR}}"
+      - echo ""
+      - dotnet --version
+      - bun --version
+
+  deps:
+    desc: Show dependency graph
+    cmds:
+      - dotnet list package --include-transitive
+
+  outdated:
+    desc: Check for outdated packages
+    cmds:
+      - dotnet list package --outdated
+      - bun outdated

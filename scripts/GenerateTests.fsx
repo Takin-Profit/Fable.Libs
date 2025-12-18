@@ -367,11 +367,12 @@ let generateTestFile (api: ComponentAPI) : string =
     let header = String.Format("""/// Auto-generated tests for {0}
 /// Uses new function-based API: Ion.component (prop = value) {{ children }}
 /// Run: dotnet fsi scripts/GenerateTests.fsx
-module TakinProfit.Fable.Solid.Ionic.Tests.Generated.{1}Tests
+module TakinProfit.Solid.Ionic.Tests.Generated.{1}Tests
 
 open Fable.Core.JsInterop
-open TakinProfit.Fable.Solid.Ionic
-open TakinProfit.Fable.Solid.Ionic.Testing
+open TakinProfit.Solid
+open TakinProfit.Solid.Ionic
+open TakinProfit.Solid.Ionic.Testing
 
 // ============================================================================
 // {2} TESTS

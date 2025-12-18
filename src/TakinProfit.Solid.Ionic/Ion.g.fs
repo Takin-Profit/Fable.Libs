@@ -1,12 +1,13 @@
 // Auto-generated from @ionic/core docs.json
 // Do not edit manually - run: dotnet fsi scripts/GenerateComponentsFull.fsx
-// Generated: 2025-12-18 16:05:45
+// Generated: 2025-12-18 16:37:40
 
-namespace TakinProfit.Fable.Solid.Ionic
+namespace TakinProfit.Solid.Ionic
 
 open Fable.Core
 open Fable.Core.JsInterop
 open Browser.Types
+open TakinProfit.Solid
 
 // ============================================================================
 // DEFINE CUSTOM ELEMENT IMPORTS

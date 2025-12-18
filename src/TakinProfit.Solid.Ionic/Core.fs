@@ -1,5 +1,5 @@
-/// Core initialization, CSS imports, and utilities for TakinProfit.Fable.Solid.Ionic
-namespace TakinProfit.Fable.Solid.Ionic
+/// Core initialization, CSS imports, and utilities for TakinProfit.Solid.Ionic
+namespace TakinProfit.Solid.Ionic
 
 open Fable.Core
 open Fable.Core.JsInterop

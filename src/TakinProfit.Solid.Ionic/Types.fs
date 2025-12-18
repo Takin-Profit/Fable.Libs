@@ -1,5 +1,5 @@
-/// Type definitions and enums for TakinProfit.Fable.Solid.Ionic
-namespace TakinProfit.Fable.Solid.Ionic
+/// Type definitions and enums for TakinProfit.Solid.Ionic
+namespace TakinProfit.Solid.Ionic
 
 open Fable.Core
 

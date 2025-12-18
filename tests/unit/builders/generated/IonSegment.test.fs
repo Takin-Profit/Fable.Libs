@@ -1,11 +1,12 @@
 /// Auto-generated tests for ion-segment
 /// Uses new function-based API: Ion.component (prop = value) { children }
 /// Run: dotnet fsi scripts/GenerateTests.fsx
-module TakinProfit.Fable.Solid.Ionic.Tests.Generated.IonSegmentTests
+module TakinProfit.Solid.Ionic.Tests.Generated.IonSegmentTests
 
 open Fable.Core.JsInterop
-open TakinProfit.Fable.Solid.Ionic
-open TakinProfit.Fable.Solid.Ionic.Testing
+open TakinProfit.Solid
+open TakinProfit.Solid.Ionic
+open TakinProfit.Solid.Ionic.Testing
 
 // ============================================================================
 // ION-SEGMENT TESTS

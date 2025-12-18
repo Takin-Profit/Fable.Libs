@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Ionic</PackageId>
+    <Description>F# bindings for Ionic Framework using Fable and Solid.js with Computation Expressions</Description>
+    <PackageTags>fsharp;fable;ionic;solid;solidjs;mobile;ui;webcomponents;computation-expressions</PackageTags>
+    
+    <!-- Femto: Native dependencies -->
+    <NpmDependencies>
+      <NpmPackage Name="@ionic/core" Version="&gt;= 8.4.0 &lt; 9.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="ionicons" Version="&gt;= 7.4.0 &lt; 8.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="solid-js" Version="&gt;= 1.9.0 &lt; 2.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Core Infrastructure -->
+    <Compile Include="Types.fs" />
+    <Compile Include="Core.fs" />
+
+    <!-- Generated Ionicons -->
+    <Compile Include="Ionicons.g.fs" />
+
+    <!-- Generated Ion Module (function-based components) -->
+    <Compile Include="Ion.g.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Reference the TakinProfit.Solid package -->
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

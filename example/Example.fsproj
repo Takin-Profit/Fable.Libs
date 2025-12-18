@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net9.0</TargetFramework>
+    <TargetFramework>netstandard2.1</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
@@ -8,13 +8,11 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Reference the main library -->
-    <ProjectReference Include="../TakinProfit.Fable.Solid.Ionic.fsproj" />
+    <!-- Reference the Ionic library (which transitively includes TakinProfit.Solid) -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Fable.Core" Version="4.3.0" />
-    <PackageReference Include="Fable.Promise" Version="3.2.0" />
-    <PackageReference Include="Fable.Browser.Dom" Version="2.16.0" />
+    <PackageReference Include="Fable.Promise" Version="3.*" />
   </ItemGroup>
 </Project>
