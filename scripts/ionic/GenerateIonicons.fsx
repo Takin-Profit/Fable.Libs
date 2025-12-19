@@ -51,7 +51,7 @@ let generateIconMethod (iconName: string) =
     let jsxTemplate = 
         "(() => {\n" +
         "        return <ion-icon\n" +
-        "            {\"prop:name\": \"" + iconName + "\"}\n" +
+        "            {...{\"prop:name\": \"" + iconName + "\"}}\n" +
         "            {...($0 !== undefined ? {\"prop:color\": $0} : {})}\n" +
         "            {...($1 !== undefined ? {\"prop:size\": $1} : {})}\n" +
         "            {...($2 !== undefined ? {\"slot\": $2} : {})}\n" +

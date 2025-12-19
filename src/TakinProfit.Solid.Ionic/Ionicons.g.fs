@@ -1,6 +1,6 @@
 // Auto-generated Ionicon component builders
 // Do not edit manually - run: dotnet fsi scripts/ionic/GenerateIonicons.fsx
-// Generated: 2025-12-18 22:24:58
+// Generated: 2025-12-18 22:38:31
 
 namespace TakinProfit.Solid.Ionic
 
@@ -2803,7 +2803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "accessibility"}
+            {...{"prop:name": "accessibility"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -2843,7 +2843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "accessibility-outline"}
+            {...{"prop:name": "accessibility-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -2883,7 +2883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "accessibility-sharp"}
+            {...{"prop:name": "accessibility-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -2923,7 +2923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add"}
+            {...{"prop:name": "add"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -2963,7 +2963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add-circle"}
+            {...{"prop:name": "add-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3003,7 +3003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add-circle-outline"}
+            {...{"prop:name": "add-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3043,7 +3043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add-circle-sharp"}
+            {...{"prop:name": "add-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3083,7 +3083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add-outline"}
+            {...{"prop:name": "add-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3123,7 +3123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "add-sharp"}
+            {...{"prop:name": "add-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3163,7 +3163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "airplane"}
+            {...{"prop:name": "airplane"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3203,7 +3203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "airplane-outline"}
+            {...{"prop:name": "airplane-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3243,7 +3243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "airplane-sharp"}
+            {...{"prop:name": "airplane-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3283,7 +3283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alarm"}
+            {...{"prop:name": "alarm"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3323,7 +3323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alarm-outline"}
+            {...{"prop:name": "alarm-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3363,7 +3363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alarm-sharp"}
+            {...{"prop:name": "alarm-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3403,7 +3403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "albums"}
+            {...{"prop:name": "albums"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3443,7 +3443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "albums-outline"}
+            {...{"prop:name": "albums-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3483,7 +3483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "albums-sharp"}
+            {...{"prop:name": "albums-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3523,7 +3523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert"}
+            {...{"prop:name": "alert"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3563,7 +3563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert-circle"}
+            {...{"prop:name": "alert-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3603,7 +3603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert-circle-outline"}
+            {...{"prop:name": "alert-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3643,7 +3643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert-circle-sharp"}
+            {...{"prop:name": "alert-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3683,7 +3683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert-outline"}
+            {...{"prop:name": "alert-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3723,7 +3723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "alert-sharp"}
+            {...{"prop:name": "alert-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3763,7 +3763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "american-football"}
+            {...{"prop:name": "american-football"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3803,7 +3803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "american-football-outline"}
+            {...{"prop:name": "american-football-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3843,7 +3843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "american-football-sharp"}
+            {...{"prop:name": "american-football-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3883,7 +3883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "analytics"}
+            {...{"prop:name": "analytics"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3923,7 +3923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "analytics-outline"}
+            {...{"prop:name": "analytics-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -3963,7 +3963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "analytics-sharp"}
+            {...{"prop:name": "analytics-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4003,7 +4003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "aperture"}
+            {...{"prop:name": "aperture"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4043,7 +4043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "aperture-outline"}
+            {...{"prop:name": "aperture-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4083,7 +4083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "aperture-sharp"}
+            {...{"prop:name": "aperture-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4123,7 +4123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "apps"}
+            {...{"prop:name": "apps"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4163,7 +4163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "apps-outline"}
+            {...{"prop:name": "apps-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4203,7 +4203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "apps-sharp"}
+            {...{"prop:name": "apps-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4243,7 +4243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "archive"}
+            {...{"prop:name": "archive"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4283,7 +4283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "archive-outline"}
+            {...{"prop:name": "archive-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4323,7 +4323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "archive-sharp"}
+            {...{"prop:name": "archive-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4363,7 +4363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back"}
+            {...{"prop:name": "arrow-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4403,7 +4403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back-circle"}
+            {...{"prop:name": "arrow-back-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4443,7 +4443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back-circle-outline"}
+            {...{"prop:name": "arrow-back-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4483,7 +4483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back-circle-sharp"}
+            {...{"prop:name": "arrow-back-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4523,7 +4523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back-outline"}
+            {...{"prop:name": "arrow-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4563,7 +4563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-back-sharp"}
+            {...{"prop:name": "arrow-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4603,7 +4603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down"}
+            {...{"prop:name": "arrow-down"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4643,7 +4643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-circle"}
+            {...{"prop:name": "arrow-down-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4683,7 +4683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-circle-outline"}
+            {...{"prop:name": "arrow-down-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4723,7 +4723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-circle-sharp"}
+            {...{"prop:name": "arrow-down-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4763,7 +4763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-left-box"}
+            {...{"prop:name": "arrow-down-left-box"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4803,7 +4803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-left-box-outline"}
+            {...{"prop:name": "arrow-down-left-box-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4843,7 +4843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-left-box-sharp"}
+            {...{"prop:name": "arrow-down-left-box-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4883,7 +4883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-outline"}
+            {...{"prop:name": "arrow-down-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4923,7 +4923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-right-box"}
+            {...{"prop:name": "arrow-down-right-box"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -4963,7 +4963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-right-box-outline"}
+            {...{"prop:name": "arrow-down-right-box-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5003,7 +5003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-right-box-sharp"}
+            {...{"prop:name": "arrow-down-right-box-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5043,7 +5043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-down-sharp"}
+            {...{"prop:name": "arrow-down-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5083,7 +5083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward"}
+            {...{"prop:name": "arrow-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5123,7 +5123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward-circle"}
+            {...{"prop:name": "arrow-forward-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5163,7 +5163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward-circle-outline"}
+            {...{"prop:name": "arrow-forward-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5203,7 +5203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward-circle-sharp"}
+            {...{"prop:name": "arrow-forward-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5243,7 +5243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward-outline"}
+            {...{"prop:name": "arrow-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5283,7 +5283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-forward-sharp"}
+            {...{"prop:name": "arrow-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5323,7 +5323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo"}
+            {...{"prop:name": "arrow-redo"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5363,7 +5363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo-circle"}
+            {...{"prop:name": "arrow-redo-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5403,7 +5403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo-circle-outline"}
+            {...{"prop:name": "arrow-redo-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5443,7 +5443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo-circle-sharp"}
+            {...{"prop:name": "arrow-redo-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5483,7 +5483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo-outline"}
+            {...{"prop:name": "arrow-redo-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5523,7 +5523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-redo-sharp"}
+            {...{"prop:name": "arrow-redo-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5563,7 +5563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo"}
+            {...{"prop:name": "arrow-undo"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5603,7 +5603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo-circle"}
+            {...{"prop:name": "arrow-undo-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5643,7 +5643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo-circle-outline"}
+            {...{"prop:name": "arrow-undo-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5683,7 +5683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo-circle-sharp"}
+            {...{"prop:name": "arrow-undo-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5723,7 +5723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo-outline"}
+            {...{"prop:name": "arrow-undo-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5763,7 +5763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-undo-sharp"}
+            {...{"prop:name": "arrow-undo-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5803,7 +5803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up"}
+            {...{"prop:name": "arrow-up"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5843,7 +5843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-circle"}
+            {...{"prop:name": "arrow-up-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5883,7 +5883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-circle-outline"}
+            {...{"prop:name": "arrow-up-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5923,7 +5923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-circle-sharp"}
+            {...{"prop:name": "arrow-up-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -5963,7 +5963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-left-box"}
+            {...{"prop:name": "arrow-up-left-box"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6003,7 +6003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-left-box-outline"}
+            {...{"prop:name": "arrow-up-left-box-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6043,7 +6043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-left-box-sharp"}
+            {...{"prop:name": "arrow-up-left-box-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6083,7 +6083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-outline"}
+            {...{"prop:name": "arrow-up-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6123,7 +6123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-right-box"}
+            {...{"prop:name": "arrow-up-right-box"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6163,7 +6163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-right-box-outline"}
+            {...{"prop:name": "arrow-up-right-box-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6203,7 +6203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-right-box-sharp"}
+            {...{"prop:name": "arrow-up-right-box-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6243,7 +6243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "arrow-up-sharp"}
+            {...{"prop:name": "arrow-up-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6283,7 +6283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at"}
+            {...{"prop:name": "at"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6323,7 +6323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at-circle"}
+            {...{"prop:name": "at-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6363,7 +6363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at-circle-outline"}
+            {...{"prop:name": "at-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6403,7 +6403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at-circle-sharp"}
+            {...{"prop:name": "at-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6443,7 +6443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at-outline"}
+            {...{"prop:name": "at-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6483,7 +6483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "at-sharp"}
+            {...{"prop:name": "at-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6523,7 +6523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "attach"}
+            {...{"prop:name": "attach"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6563,7 +6563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "attach-outline"}
+            {...{"prop:name": "attach-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6603,7 +6603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "attach-sharp"}
+            {...{"prop:name": "attach-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6643,7 +6643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "backspace"}
+            {...{"prop:name": "backspace"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6683,7 +6683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "backspace-outline"}
+            {...{"prop:name": "backspace-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6723,7 +6723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "backspace-sharp"}
+            {...{"prop:name": "backspace-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6763,7 +6763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag"}
+            {...{"prop:name": "bag"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6803,7 +6803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-add"}
+            {...{"prop:name": "bag-add"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6843,7 +6843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-add-outline"}
+            {...{"prop:name": "bag-add-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6883,7 +6883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-add-sharp"}
+            {...{"prop:name": "bag-add-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6923,7 +6923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-check"}
+            {...{"prop:name": "bag-check"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -6963,7 +6963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-check-outline"}
+            {...{"prop:name": "bag-check-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7003,7 +7003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-check-sharp"}
+            {...{"prop:name": "bag-check-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7043,7 +7043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-handle"}
+            {...{"prop:name": "bag-handle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7083,7 +7083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-handle-outline"}
+            {...{"prop:name": "bag-handle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7123,7 +7123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-handle-sharp"}
+            {...{"prop:name": "bag-handle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7163,7 +7163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-outline"}
+            {...{"prop:name": "bag-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7203,7 +7203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-remove"}
+            {...{"prop:name": "bag-remove"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7243,7 +7243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-remove-outline"}
+            {...{"prop:name": "bag-remove-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7283,7 +7283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-remove-sharp"}
+            {...{"prop:name": "bag-remove-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7323,7 +7323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bag-sharp"}
+            {...{"prop:name": "bag-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7363,7 +7363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "balloon"}
+            {...{"prop:name": "balloon"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7403,7 +7403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "balloon-outline"}
+            {...{"prop:name": "balloon-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7443,7 +7443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "balloon-sharp"}
+            {...{"prop:name": "balloon-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7483,7 +7483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ban"}
+            {...{"prop:name": "ban"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7523,7 +7523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ban-outline"}
+            {...{"prop:name": "ban-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7563,7 +7563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ban-sharp"}
+            {...{"prop:name": "ban-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7603,7 +7603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bandage"}
+            {...{"prop:name": "bandage"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7643,7 +7643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bandage-outline"}
+            {...{"prop:name": "bandage-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7683,7 +7683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bandage-sharp"}
+            {...{"prop:name": "bandage-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7723,7 +7723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bar-chart"}
+            {...{"prop:name": "bar-chart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7763,7 +7763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bar-chart-outline"}
+            {...{"prop:name": "bar-chart-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7803,7 +7803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bar-chart-sharp"}
+            {...{"prop:name": "bar-chart-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7843,7 +7843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barbell"}
+            {...{"prop:name": "barbell"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7883,7 +7883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barbell-outline"}
+            {...{"prop:name": "barbell-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7923,7 +7923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barbell-sharp"}
+            {...{"prop:name": "barbell-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -7963,7 +7963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barcode"}
+            {...{"prop:name": "barcode"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8003,7 +8003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barcode-outline"}
+            {...{"prop:name": "barcode-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8043,7 +8043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "barcode-sharp"}
+            {...{"prop:name": "barcode-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8083,7 +8083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "baseball"}
+            {...{"prop:name": "baseball"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8123,7 +8123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "baseball-outline"}
+            {...{"prop:name": "baseball-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8163,7 +8163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "baseball-sharp"}
+            {...{"prop:name": "baseball-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8203,7 +8203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basket"}
+            {...{"prop:name": "basket"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8243,7 +8243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basket-outline"}
+            {...{"prop:name": "basket-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8283,7 +8283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basket-sharp"}
+            {...{"prop:name": "basket-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8323,7 +8323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basketball"}
+            {...{"prop:name": "basketball"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8363,7 +8363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basketball-outline"}
+            {...{"prop:name": "basketball-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8403,7 +8403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "basketball-sharp"}
+            {...{"prop:name": "basketball-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8443,7 +8443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-charging"}
+            {...{"prop:name": "battery-charging"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8483,7 +8483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-charging-outline"}
+            {...{"prop:name": "battery-charging-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8523,7 +8523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-charging-sharp"}
+            {...{"prop:name": "battery-charging-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8563,7 +8563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-dead"}
+            {...{"prop:name": "battery-dead"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8603,7 +8603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-dead-outline"}
+            {...{"prop:name": "battery-dead-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8643,7 +8643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-dead-sharp"}
+            {...{"prop:name": "battery-dead-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8683,7 +8683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-full"}
+            {...{"prop:name": "battery-full"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8723,7 +8723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-full-outline"}
+            {...{"prop:name": "battery-full-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8763,7 +8763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-full-sharp"}
+            {...{"prop:name": "battery-full-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8803,7 +8803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-half"}
+            {...{"prop:name": "battery-half"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8843,7 +8843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-half-outline"}
+            {...{"prop:name": "battery-half-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8883,7 +8883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "battery-half-sharp"}
+            {...{"prop:name": "battery-half-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8923,7 +8923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beaker"}
+            {...{"prop:name": "beaker"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -8963,7 +8963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beaker-outline"}
+            {...{"prop:name": "beaker-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9003,7 +9003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beaker-sharp"}
+            {...{"prop:name": "beaker-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9043,7 +9043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bed"}
+            {...{"prop:name": "bed"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9083,7 +9083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bed-outline"}
+            {...{"prop:name": "bed-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9123,7 +9123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bed-sharp"}
+            {...{"prop:name": "bed-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9163,7 +9163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beer"}
+            {...{"prop:name": "beer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9203,7 +9203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beer-outline"}
+            {...{"prop:name": "beer-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9243,7 +9243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "beer-sharp"}
+            {...{"prop:name": "beer-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9283,7 +9283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bicycle"}
+            {...{"prop:name": "bicycle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9323,7 +9323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bicycle-outline"}
+            {...{"prop:name": "bicycle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9363,7 +9363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bicycle-sharp"}
+            {...{"prop:name": "bicycle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9403,7 +9403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "binoculars"}
+            {...{"prop:name": "binoculars"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9443,7 +9443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "binoculars-outline"}
+            {...{"prop:name": "binoculars-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9483,7 +9483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "binoculars-sharp"}
+            {...{"prop:name": "binoculars-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9523,7 +9523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bluetooth"}
+            {...{"prop:name": "bluetooth"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9563,7 +9563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bluetooth-outline"}
+            {...{"prop:name": "bluetooth-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9603,7 +9603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bluetooth-sharp"}
+            {...{"prop:name": "bluetooth-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9643,7 +9643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "boat"}
+            {...{"prop:name": "boat"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9683,7 +9683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "boat-outline"}
+            {...{"prop:name": "boat-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9723,7 +9723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "boat-sharp"}
+            {...{"prop:name": "boat-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9763,7 +9763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "body"}
+            {...{"prop:name": "body"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9803,7 +9803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "body-outline"}
+            {...{"prop:name": "body-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9843,7 +9843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "body-sharp"}
+            {...{"prop:name": "body-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9883,7 +9883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bonfire"}
+            {...{"prop:name": "bonfire"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9923,7 +9923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bonfire-outline"}
+            {...{"prop:name": "bonfire-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -9963,7 +9963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bonfire-sharp"}
+            {...{"prop:name": "bonfire-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10003,7 +10003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "book"}
+            {...{"prop:name": "book"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10043,7 +10043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "book-outline"}
+            {...{"prop:name": "book-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10083,7 +10083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "book-sharp"}
+            {...{"prop:name": "book-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10123,7 +10123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmark"}
+            {...{"prop:name": "bookmark"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10163,7 +10163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmark-outline"}
+            {...{"prop:name": "bookmark-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10203,7 +10203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmark-sharp"}
+            {...{"prop:name": "bookmark-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10243,7 +10243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmarks"}
+            {...{"prop:name": "bookmarks"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10283,7 +10283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmarks-outline"}
+            {...{"prop:name": "bookmarks-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10323,7 +10323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bookmarks-sharp"}
+            {...{"prop:name": "bookmarks-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10363,7 +10363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bowling-ball"}
+            {...{"prop:name": "bowling-ball"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10403,7 +10403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bowling-ball-outline"}
+            {...{"prop:name": "bowling-ball-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10443,7 +10443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bowling-ball-sharp"}
+            {...{"prop:name": "bowling-ball-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10483,7 +10483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "briefcase"}
+            {...{"prop:name": "briefcase"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10523,7 +10523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "briefcase-outline"}
+            {...{"prop:name": "briefcase-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10563,7 +10563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "briefcase-sharp"}
+            {...{"prop:name": "briefcase-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10603,7 +10603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "browsers"}
+            {...{"prop:name": "browsers"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10643,7 +10643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "browsers-outline"}
+            {...{"prop:name": "browsers-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10683,7 +10683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "browsers-sharp"}
+            {...{"prop:name": "browsers-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10723,7 +10723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "brush"}
+            {...{"prop:name": "brush"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10763,7 +10763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "brush-outline"}
+            {...{"prop:name": "brush-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10803,7 +10803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "brush-sharp"}
+            {...{"prop:name": "brush-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10843,7 +10843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bug"}
+            {...{"prop:name": "bug"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10883,7 +10883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bug-outline"}
+            {...{"prop:name": "bug-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10923,7 +10923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bug-sharp"}
+            {...{"prop:name": "bug-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -10963,7 +10963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "build"}
+            {...{"prop:name": "build"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11003,7 +11003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "build-outline"}
+            {...{"prop:name": "build-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11043,7 +11043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "build-sharp"}
+            {...{"prop:name": "build-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11083,7 +11083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bulb"}
+            {...{"prop:name": "bulb"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11123,7 +11123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bulb-outline"}
+            {...{"prop:name": "bulb-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11163,7 +11163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bulb-sharp"}
+            {...{"prop:name": "bulb-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11203,7 +11203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bus"}
+            {...{"prop:name": "bus"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11243,7 +11243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bus-outline"}
+            {...{"prop:name": "bus-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11283,7 +11283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "bus-sharp"}
+            {...{"prop:name": "bus-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11323,7 +11323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "business"}
+            {...{"prop:name": "business"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11363,7 +11363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "business-outline"}
+            {...{"prop:name": "business-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11403,7 +11403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "business-sharp"}
+            {...{"prop:name": "business-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11443,7 +11443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cafe"}
+            {...{"prop:name": "cafe"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11483,7 +11483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cafe-outline"}
+            {...{"prop:name": "cafe-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11523,7 +11523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cafe-sharp"}
+            {...{"prop:name": "cafe-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11563,7 +11563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calculator"}
+            {...{"prop:name": "calculator"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11603,7 +11603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calculator-outline"}
+            {...{"prop:name": "calculator-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11643,7 +11643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calculator-sharp"}
+            {...{"prop:name": "calculator-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11683,7 +11683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar"}
+            {...{"prop:name": "calendar"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11723,7 +11723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-clear"}
+            {...{"prop:name": "calendar-clear"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11763,7 +11763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-clear-outline"}
+            {...{"prop:name": "calendar-clear-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11803,7 +11803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-clear-sharp"}
+            {...{"prop:name": "calendar-clear-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11843,7 +11843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-number"}
+            {...{"prop:name": "calendar-number"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11883,7 +11883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-number-outline"}
+            {...{"prop:name": "calendar-number-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11923,7 +11923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-number-sharp"}
+            {...{"prop:name": "calendar-number-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -11963,7 +11963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-outline"}
+            {...{"prop:name": "calendar-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12003,7 +12003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "calendar-sharp"}
+            {...{"prop:name": "calendar-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12043,7 +12043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "call"}
+            {...{"prop:name": "call"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12083,7 +12083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "call-outline"}
+            {...{"prop:name": "call-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12123,7 +12123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "call-sharp"}
+            {...{"prop:name": "call-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12163,7 +12163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera"}
+            {...{"prop:name": "camera"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12203,7 +12203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera-outline"}
+            {...{"prop:name": "camera-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12243,7 +12243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera-reverse"}
+            {...{"prop:name": "camera-reverse"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12283,7 +12283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera-reverse-outline"}
+            {...{"prop:name": "camera-reverse-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12323,7 +12323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera-reverse-sharp"}
+            {...{"prop:name": "camera-reverse-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12363,7 +12363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "camera-sharp"}
+            {...{"prop:name": "camera-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12403,7 +12403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car"}
+            {...{"prop:name": "car"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12443,7 +12443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car-outline"}
+            {...{"prop:name": "car-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12483,7 +12483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car-sharp"}
+            {...{"prop:name": "car-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12523,7 +12523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car-sport"}
+            {...{"prop:name": "car-sport"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12563,7 +12563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car-sport-outline"}
+            {...{"prop:name": "car-sport-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12603,7 +12603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "car-sport-sharp"}
+            {...{"prop:name": "car-sport-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12643,7 +12643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "card"}
+            {...{"prop:name": "card"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12683,7 +12683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "card-outline"}
+            {...{"prop:name": "card-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12723,7 +12723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "card-sharp"}
+            {...{"prop:name": "card-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12763,7 +12763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back"}
+            {...{"prop:name": "caret-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12803,7 +12803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back-circle"}
+            {...{"prop:name": "caret-back-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12843,7 +12843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back-circle-outline"}
+            {...{"prop:name": "caret-back-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12883,7 +12883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back-circle-sharp"}
+            {...{"prop:name": "caret-back-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12923,7 +12923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back-outline"}
+            {...{"prop:name": "caret-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -12963,7 +12963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-back-sharp"}
+            {...{"prop:name": "caret-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13003,7 +13003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down"}
+            {...{"prop:name": "caret-down"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13043,7 +13043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down-circle"}
+            {...{"prop:name": "caret-down-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13083,7 +13083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down-circle-outline"}
+            {...{"prop:name": "caret-down-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13123,7 +13123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down-circle-sharp"}
+            {...{"prop:name": "caret-down-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13163,7 +13163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down-outline"}
+            {...{"prop:name": "caret-down-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13203,7 +13203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-down-sharp"}
+            {...{"prop:name": "caret-down-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13243,7 +13243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward"}
+            {...{"prop:name": "caret-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13283,7 +13283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward-circle"}
+            {...{"prop:name": "caret-forward-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13323,7 +13323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward-circle-outline"}
+            {...{"prop:name": "caret-forward-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13363,7 +13363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward-circle-sharp"}
+            {...{"prop:name": "caret-forward-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13403,7 +13403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward-outline"}
+            {...{"prop:name": "caret-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13443,7 +13443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-forward-sharp"}
+            {...{"prop:name": "caret-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13483,7 +13483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up"}
+            {...{"prop:name": "caret-up"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13523,7 +13523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up-circle"}
+            {...{"prop:name": "caret-up-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13563,7 +13563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up-circle-outline"}
+            {...{"prop:name": "caret-up-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13603,7 +13603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up-circle-sharp"}
+            {...{"prop:name": "caret-up-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13643,7 +13643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up-outline"}
+            {...{"prop:name": "caret-up-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13683,7 +13683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "caret-up-sharp"}
+            {...{"prop:name": "caret-up-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13723,7 +13723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cart"}
+            {...{"prop:name": "cart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13763,7 +13763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cart-outline"}
+            {...{"prop:name": "cart-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13803,7 +13803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cart-sharp"}
+            {...{"prop:name": "cart-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13843,7 +13843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cash"}
+            {...{"prop:name": "cash"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13883,7 +13883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cash-outline"}
+            {...{"prop:name": "cash-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13923,7 +13923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cash-sharp"}
+            {...{"prop:name": "cash-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -13963,7 +13963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cellular"}
+            {...{"prop:name": "cellular"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14003,7 +14003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cellular-outline"}
+            {...{"prop:name": "cellular-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14043,7 +14043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cellular-sharp"}
+            {...{"prop:name": "cellular-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14083,7 +14083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox"}
+            {...{"prop:name": "chatbox"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14123,7 +14123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox-ellipses"}
+            {...{"prop:name": "chatbox-ellipses"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14163,7 +14163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox-ellipses-outline"}
+            {...{"prop:name": "chatbox-ellipses-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14203,7 +14203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox-ellipses-sharp"}
+            {...{"prop:name": "chatbox-ellipses-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14243,7 +14243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox-outline"}
+            {...{"prop:name": "chatbox-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14283,7 +14283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbox-sharp"}
+            {...{"prop:name": "chatbox-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14323,7 +14323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble"}
+            {...{"prop:name": "chatbubble"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14363,7 +14363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble-ellipses"}
+            {...{"prop:name": "chatbubble-ellipses"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14403,7 +14403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble-ellipses-outline"}
+            {...{"prop:name": "chatbubble-ellipses-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14443,7 +14443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble-ellipses-sharp"}
+            {...{"prop:name": "chatbubble-ellipses-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14483,7 +14483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble-outline"}
+            {...{"prop:name": "chatbubble-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14523,7 +14523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubble-sharp"}
+            {...{"prop:name": "chatbubble-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14563,7 +14563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubbles"}
+            {...{"prop:name": "chatbubbles"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14603,7 +14603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubbles-outline"}
+            {...{"prop:name": "chatbubbles-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14643,7 +14643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chatbubbles-sharp"}
+            {...{"prop:name": "chatbubbles-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14683,7 +14683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkbox"}
+            {...{"prop:name": "checkbox"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14723,7 +14723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkbox-outline"}
+            {...{"prop:name": "checkbox-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14763,7 +14763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkbox-sharp"}
+            {...{"prop:name": "checkbox-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14803,7 +14803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark"}
+            {...{"prop:name": "checkmark"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14843,7 +14843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-circle"}
+            {...{"prop:name": "checkmark-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14883,7 +14883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-circle-outline"}
+            {...{"prop:name": "checkmark-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14923,7 +14923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-circle-sharp"}
+            {...{"prop:name": "checkmark-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -14963,7 +14963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done"}
+            {...{"prop:name": "checkmark-done"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15003,7 +15003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done-circle"}
+            {...{"prop:name": "checkmark-done-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15043,7 +15043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done-circle-outline"}
+            {...{"prop:name": "checkmark-done-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15083,7 +15083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done-circle-sharp"}
+            {...{"prop:name": "checkmark-done-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15123,7 +15123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done-outline"}
+            {...{"prop:name": "checkmark-done-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15163,7 +15163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-done-sharp"}
+            {...{"prop:name": "checkmark-done-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15203,7 +15203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-outline"}
+            {...{"prop:name": "checkmark-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15243,7 +15243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "checkmark-sharp"}
+            {...{"prop:name": "checkmark-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15283,7 +15283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back"}
+            {...{"prop:name": "chevron-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15323,7 +15323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back-circle"}
+            {...{"prop:name": "chevron-back-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15363,7 +15363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back-circle-outline"}
+            {...{"prop:name": "chevron-back-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15403,7 +15403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back-circle-sharp"}
+            {...{"prop:name": "chevron-back-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15443,7 +15443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back-outline"}
+            {...{"prop:name": "chevron-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15483,7 +15483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-back-sharp"}
+            {...{"prop:name": "chevron-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15523,7 +15523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-collapse"}
+            {...{"prop:name": "chevron-collapse"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15563,7 +15563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-collapse-outline"}
+            {...{"prop:name": "chevron-collapse-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15603,7 +15603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-collapse-sharp"}
+            {...{"prop:name": "chevron-collapse-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15643,7 +15643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down"}
+            {...{"prop:name": "chevron-down"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15683,7 +15683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down-circle"}
+            {...{"prop:name": "chevron-down-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15723,7 +15723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down-circle-outline"}
+            {...{"prop:name": "chevron-down-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15763,7 +15763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down-circle-sharp"}
+            {...{"prop:name": "chevron-down-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15803,7 +15803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down-outline"}
+            {...{"prop:name": "chevron-down-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15843,7 +15843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-down-sharp"}
+            {...{"prop:name": "chevron-down-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15883,7 +15883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-expand"}
+            {...{"prop:name": "chevron-expand"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15923,7 +15923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-expand-outline"}
+            {...{"prop:name": "chevron-expand-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -15963,7 +15963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-expand-sharp"}
+            {...{"prop:name": "chevron-expand-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16003,7 +16003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward"}
+            {...{"prop:name": "chevron-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16043,7 +16043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward-circle"}
+            {...{"prop:name": "chevron-forward-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16083,7 +16083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward-circle-outline"}
+            {...{"prop:name": "chevron-forward-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16123,7 +16123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward-circle-sharp"}
+            {...{"prop:name": "chevron-forward-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16163,7 +16163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward-outline"}
+            {...{"prop:name": "chevron-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16203,7 +16203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-forward-sharp"}
+            {...{"prop:name": "chevron-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16243,7 +16243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up"}
+            {...{"prop:name": "chevron-up"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16283,7 +16283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up-circle"}
+            {...{"prop:name": "chevron-up-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16323,7 +16323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up-circle-outline"}
+            {...{"prop:name": "chevron-up-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16363,7 +16363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up-circle-sharp"}
+            {...{"prop:name": "chevron-up-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16403,7 +16403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up-outline"}
+            {...{"prop:name": "chevron-up-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16443,7 +16443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "chevron-up-sharp"}
+            {...{"prop:name": "chevron-up-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16483,7 +16483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "clipboard"}
+            {...{"prop:name": "clipboard"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16523,7 +16523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "clipboard-outline"}
+            {...{"prop:name": "clipboard-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16563,7 +16563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "clipboard-sharp"}
+            {...{"prop:name": "clipboard-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16603,7 +16603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close"}
+            {...{"prop:name": "close"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16643,7 +16643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close-circle"}
+            {...{"prop:name": "close-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16683,7 +16683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close-circle-outline"}
+            {...{"prop:name": "close-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16723,7 +16723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close-circle-sharp"}
+            {...{"prop:name": "close-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16763,7 +16763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close-outline"}
+            {...{"prop:name": "close-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16803,7 +16803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "close-sharp"}
+            {...{"prop:name": "close-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16843,7 +16843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud"}
+            {...{"prop:name": "cloud"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16883,7 +16883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-circle"}
+            {...{"prop:name": "cloud-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16923,7 +16923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-circle-outline"}
+            {...{"prop:name": "cloud-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -16963,7 +16963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-circle-sharp"}
+            {...{"prop:name": "cloud-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17003,7 +17003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-done"}
+            {...{"prop:name": "cloud-done"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17043,7 +17043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-done-outline"}
+            {...{"prop:name": "cloud-done-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17083,7 +17083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-done-sharp"}
+            {...{"prop:name": "cloud-done-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17123,7 +17123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-download"}
+            {...{"prop:name": "cloud-download"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17163,7 +17163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-download-outline"}
+            {...{"prop:name": "cloud-download-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17203,7 +17203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-download-sharp"}
+            {...{"prop:name": "cloud-download-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17243,7 +17243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-offline"}
+            {...{"prop:name": "cloud-offline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17283,7 +17283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-offline-outline"}
+            {...{"prop:name": "cloud-offline-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17323,7 +17323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-offline-sharp"}
+            {...{"prop:name": "cloud-offline-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17363,7 +17363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-outline"}
+            {...{"prop:name": "cloud-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17403,7 +17403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-sharp"}
+            {...{"prop:name": "cloud-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17443,7 +17443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-upload"}
+            {...{"prop:name": "cloud-upload"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17483,7 +17483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-upload-outline"}
+            {...{"prop:name": "cloud-upload-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17523,7 +17523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloud-upload-sharp"}
+            {...{"prop:name": "cloud-upload-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17563,7 +17563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy"}
+            {...{"prop:name": "cloudy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17603,7 +17603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy-night"}
+            {...{"prop:name": "cloudy-night"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17643,7 +17643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy-night-outline"}
+            {...{"prop:name": "cloudy-night-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17683,7 +17683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy-night-sharp"}
+            {...{"prop:name": "cloudy-night-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17723,7 +17723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy-outline"}
+            {...{"prop:name": "cloudy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17763,7 +17763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cloudy-sharp"}
+            {...{"prop:name": "cloudy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17803,7 +17803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code"}
+            {...{"prop:name": "code"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17843,7 +17843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-download"}
+            {...{"prop:name": "code-download"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17883,7 +17883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-download-outline"}
+            {...{"prop:name": "code-download-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17923,7 +17923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-download-sharp"}
+            {...{"prop:name": "code-download-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -17963,7 +17963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-outline"}
+            {...{"prop:name": "code-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18003,7 +18003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-sharp"}
+            {...{"prop:name": "code-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18043,7 +18043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-slash"}
+            {...{"prop:name": "code-slash"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18083,7 +18083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-slash-outline"}
+            {...{"prop:name": "code-slash-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18123,7 +18123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-slash-sharp"}
+            {...{"prop:name": "code-slash-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18163,7 +18163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-working"}
+            {...{"prop:name": "code-working"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18203,7 +18203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-working-outline"}
+            {...{"prop:name": "code-working-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18243,7 +18243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "code-working-sharp"}
+            {...{"prop:name": "code-working-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18283,7 +18283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cog"}
+            {...{"prop:name": "cog"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18323,7 +18323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cog-outline"}
+            {...{"prop:name": "cog-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18363,7 +18363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cog-sharp"}
+            {...{"prop:name": "cog-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18403,7 +18403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-fill"}
+            {...{"prop:name": "color-fill"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18443,7 +18443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-fill-outline"}
+            {...{"prop:name": "color-fill-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18483,7 +18483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-fill-sharp"}
+            {...{"prop:name": "color-fill-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18523,7 +18523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-filter"}
+            {...{"prop:name": "color-filter"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18563,7 +18563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-filter-outline"}
+            {...{"prop:name": "color-filter-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18603,7 +18603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-filter-sharp"}
+            {...{"prop:name": "color-filter-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18643,7 +18643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-palette"}
+            {...{"prop:name": "color-palette"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18683,7 +18683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-palette-outline"}
+            {...{"prop:name": "color-palette-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18723,7 +18723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-palette-sharp"}
+            {...{"prop:name": "color-palette-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18763,7 +18763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-wand"}
+            {...{"prop:name": "color-wand"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18803,7 +18803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-wand-outline"}
+            {...{"prop:name": "color-wand-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18843,7 +18843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "color-wand-sharp"}
+            {...{"prop:name": "color-wand-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18883,7 +18883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "compass"}
+            {...{"prop:name": "compass"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18923,7 +18923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "compass-outline"}
+            {...{"prop:name": "compass-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -18963,7 +18963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "compass-sharp"}
+            {...{"prop:name": "compass-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19003,7 +19003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "construct"}
+            {...{"prop:name": "construct"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19043,7 +19043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "construct-outline"}
+            {...{"prop:name": "construct-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19083,7 +19083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "construct-sharp"}
+            {...{"prop:name": "construct-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19123,7 +19123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contract"}
+            {...{"prop:name": "contract"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19163,7 +19163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contract-outline"}
+            {...{"prop:name": "contract-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19203,7 +19203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contract-sharp"}
+            {...{"prop:name": "contract-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19243,7 +19243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contrast"}
+            {...{"prop:name": "contrast"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19283,7 +19283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contrast-outline"}
+            {...{"prop:name": "contrast-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19323,7 +19323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "contrast-sharp"}
+            {...{"prop:name": "contrast-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19363,7 +19363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "copy"}
+            {...{"prop:name": "copy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19403,7 +19403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "copy-outline"}
+            {...{"prop:name": "copy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19443,7 +19443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "copy-sharp"}
+            {...{"prop:name": "copy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19483,7 +19483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "create"}
+            {...{"prop:name": "create"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19523,7 +19523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "create-outline"}
+            {...{"prop:name": "create-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19563,7 +19563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "create-sharp"}
+            {...{"prop:name": "create-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19603,7 +19603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "crop"}
+            {...{"prop:name": "crop"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19643,7 +19643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "crop-outline"}
+            {...{"prop:name": "crop-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19683,7 +19683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "crop-sharp"}
+            {...{"prop:name": "crop-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19723,7 +19723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cube"}
+            {...{"prop:name": "cube"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19763,7 +19763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cube-outline"}
+            {...{"prop:name": "cube-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19803,7 +19803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cube-sharp"}
+            {...{"prop:name": "cube-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19843,7 +19843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cut"}
+            {...{"prop:name": "cut"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19883,7 +19883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cut-outline"}
+            {...{"prop:name": "cut-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19923,7 +19923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "cut-sharp"}
+            {...{"prop:name": "cut-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -19963,7 +19963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "desktop"}
+            {...{"prop:name": "desktop"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20003,7 +20003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "desktop-outline"}
+            {...{"prop:name": "desktop-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20043,7 +20043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "desktop-sharp"}
+            {...{"prop:name": "desktop-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20083,7 +20083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "diamond"}
+            {...{"prop:name": "diamond"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20123,7 +20123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "diamond-outline"}
+            {...{"prop:name": "diamond-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20163,7 +20163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "diamond-sharp"}
+            {...{"prop:name": "diamond-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20203,7 +20203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "dice"}
+            {...{"prop:name": "dice"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20243,7 +20243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "dice-outline"}
+            {...{"prop:name": "dice-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20283,7 +20283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "dice-sharp"}
+            {...{"prop:name": "dice-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20323,7 +20323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "disc"}
+            {...{"prop:name": "disc"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20363,7 +20363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "disc-outline"}
+            {...{"prop:name": "disc-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20403,7 +20403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "disc-sharp"}
+            {...{"prop:name": "disc-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20443,7 +20443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document"}
+            {...{"prop:name": "document"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20483,7 +20483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-attach"}
+            {...{"prop:name": "document-attach"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20523,7 +20523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-attach-outline"}
+            {...{"prop:name": "document-attach-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20563,7 +20563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-attach-sharp"}
+            {...{"prop:name": "document-attach-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20603,7 +20603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-lock"}
+            {...{"prop:name": "document-lock"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20643,7 +20643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-lock-outline"}
+            {...{"prop:name": "document-lock-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20683,7 +20683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-lock-sharp"}
+            {...{"prop:name": "document-lock-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20723,7 +20723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-outline"}
+            {...{"prop:name": "document-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20763,7 +20763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-sharp"}
+            {...{"prop:name": "document-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20803,7 +20803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-text"}
+            {...{"prop:name": "document-text"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20843,7 +20843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-text-outline"}
+            {...{"prop:name": "document-text-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20883,7 +20883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "document-text-sharp"}
+            {...{"prop:name": "document-text-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20923,7 +20923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "documents"}
+            {...{"prop:name": "documents"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -20963,7 +20963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "documents-outline"}
+            {...{"prop:name": "documents-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21003,7 +21003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "documents-sharp"}
+            {...{"prop:name": "documents-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21043,7 +21043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "download"}
+            {...{"prop:name": "download"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21083,7 +21083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "download-outline"}
+            {...{"prop:name": "download-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21123,7 +21123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "download-sharp"}
+            {...{"prop:name": "download-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21163,7 +21163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "duplicate"}
+            {...{"prop:name": "duplicate"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21203,7 +21203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "duplicate-outline"}
+            {...{"prop:name": "duplicate-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21243,7 +21243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "duplicate-sharp"}
+            {...{"prop:name": "duplicate-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21283,7 +21283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ear"}
+            {...{"prop:name": "ear"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21323,7 +21323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ear-outline"}
+            {...{"prop:name": "ear-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21363,7 +21363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ear-sharp"}
+            {...{"prop:name": "ear-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21403,7 +21403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "earth"}
+            {...{"prop:name": "earth"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21443,7 +21443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "earth-outline"}
+            {...{"prop:name": "earth-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21483,7 +21483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "earth-sharp"}
+            {...{"prop:name": "earth-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21523,7 +21523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "easel"}
+            {...{"prop:name": "easel"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21563,7 +21563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "easel-outline"}
+            {...{"prop:name": "easel-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21603,7 +21603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "easel-sharp"}
+            {...{"prop:name": "easel-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21643,7 +21643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "egg"}
+            {...{"prop:name": "egg"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21683,7 +21683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "egg-outline"}
+            {...{"prop:name": "egg-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21723,7 +21723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "egg-sharp"}
+            {...{"prop:name": "egg-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21763,7 +21763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipse"}
+            {...{"prop:name": "ellipse"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21803,7 +21803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipse-outline"}
+            {...{"prop:name": "ellipse-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21843,7 +21843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipse-sharp"}
+            {...{"prop:name": "ellipse-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21883,7 +21883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal"}
+            {...{"prop:name": "ellipsis-horizontal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21923,7 +21923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal-circle"}
+            {...{"prop:name": "ellipsis-horizontal-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -21963,7 +21963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal-circle-outline"}
+            {...{"prop:name": "ellipsis-horizontal-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22003,7 +22003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal-circle-sharp"}
+            {...{"prop:name": "ellipsis-horizontal-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22043,7 +22043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal-outline"}
+            {...{"prop:name": "ellipsis-horizontal-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22083,7 +22083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-horizontal-sharp"}
+            {...{"prop:name": "ellipsis-horizontal-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22123,7 +22123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical"}
+            {...{"prop:name": "ellipsis-vertical"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22163,7 +22163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical-circle"}
+            {...{"prop:name": "ellipsis-vertical-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22203,7 +22203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical-circle-outline"}
+            {...{"prop:name": "ellipsis-vertical-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22243,7 +22243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical-circle-sharp"}
+            {...{"prop:name": "ellipsis-vertical-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22283,7 +22283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical-outline"}
+            {...{"prop:name": "ellipsis-vertical-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22323,7 +22323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ellipsis-vertical-sharp"}
+            {...{"prop:name": "ellipsis-vertical-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22363,7 +22363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "enter"}
+            {...{"prop:name": "enter"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22403,7 +22403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "enter-outline"}
+            {...{"prop:name": "enter-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22443,7 +22443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "enter-sharp"}
+            {...{"prop:name": "enter-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22483,7 +22483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "exit"}
+            {...{"prop:name": "exit"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22523,7 +22523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "exit-outline"}
+            {...{"prop:name": "exit-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22563,7 +22563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "exit-sharp"}
+            {...{"prop:name": "exit-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22603,7 +22603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "expand"}
+            {...{"prop:name": "expand"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22643,7 +22643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "expand-outline"}
+            {...{"prop:name": "expand-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22683,7 +22683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "expand-sharp"}
+            {...{"prop:name": "expand-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22723,7 +22723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "extension-puzzle"}
+            {...{"prop:name": "extension-puzzle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22763,7 +22763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "extension-puzzle-outline"}
+            {...{"prop:name": "extension-puzzle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22803,7 +22803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "extension-puzzle-sharp"}
+            {...{"prop:name": "extension-puzzle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22843,7 +22843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye"}
+            {...{"prop:name": "eye"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22883,7 +22883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye-off"}
+            {...{"prop:name": "eye-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22923,7 +22923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye-off-outline"}
+            {...{"prop:name": "eye-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -22963,7 +22963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye-off-sharp"}
+            {...{"prop:name": "eye-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23003,7 +23003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye-outline"}
+            {...{"prop:name": "eye-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23043,7 +23043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eye-sharp"}
+            {...{"prop:name": "eye-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23083,7 +23083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eyedrop"}
+            {...{"prop:name": "eyedrop"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23123,7 +23123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eyedrop-outline"}
+            {...{"prop:name": "eyedrop-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23163,7 +23163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "eyedrop-sharp"}
+            {...{"prop:name": "eyedrop-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23203,7 +23203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fast-food"}
+            {...{"prop:name": "fast-food"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23243,7 +23243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fast-food-outline"}
+            {...{"prop:name": "fast-food-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23283,7 +23283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fast-food-sharp"}
+            {...{"prop:name": "fast-food-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23323,7 +23323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "female"}
+            {...{"prop:name": "female"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23363,7 +23363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "female-outline"}
+            {...{"prop:name": "female-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23403,7 +23403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "female-sharp"}
+            {...{"prop:name": "female-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23443,7 +23443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray"}
+            {...{"prop:name": "file-tray"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23483,7 +23483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-full"}
+            {...{"prop:name": "file-tray-full"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23523,7 +23523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-full-outline"}
+            {...{"prop:name": "file-tray-full-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23563,7 +23563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-full-sharp"}
+            {...{"prop:name": "file-tray-full-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23603,7 +23603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-outline"}
+            {...{"prop:name": "file-tray-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23643,7 +23643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-sharp"}
+            {...{"prop:name": "file-tray-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23683,7 +23683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-stacked"}
+            {...{"prop:name": "file-tray-stacked"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23723,7 +23723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-stacked-outline"}
+            {...{"prop:name": "file-tray-stacked-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23763,7 +23763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "file-tray-stacked-sharp"}
+            {...{"prop:name": "file-tray-stacked-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23803,7 +23803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "film"}
+            {...{"prop:name": "film"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23843,7 +23843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "film-outline"}
+            {...{"prop:name": "film-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23883,7 +23883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "film-sharp"}
+            {...{"prop:name": "film-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23923,7 +23923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter"}
+            {...{"prop:name": "filter"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -23963,7 +23963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter-circle"}
+            {...{"prop:name": "filter-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24003,7 +24003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter-circle-outline"}
+            {...{"prop:name": "filter-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24043,7 +24043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter-circle-sharp"}
+            {...{"prop:name": "filter-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24083,7 +24083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter-outline"}
+            {...{"prop:name": "filter-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24123,7 +24123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "filter-sharp"}
+            {...{"prop:name": "filter-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24163,7 +24163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "finger-print"}
+            {...{"prop:name": "finger-print"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24203,7 +24203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "finger-print-outline"}
+            {...{"prop:name": "finger-print-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24243,7 +24243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "finger-print-sharp"}
+            {...{"prop:name": "finger-print-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24283,7 +24283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fish"}
+            {...{"prop:name": "fish"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24323,7 +24323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fish-outline"}
+            {...{"prop:name": "fish-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24363,7 +24363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fish-sharp"}
+            {...{"prop:name": "fish-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24403,7 +24403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fitness"}
+            {...{"prop:name": "fitness"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24443,7 +24443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fitness-outline"}
+            {...{"prop:name": "fitness-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24483,7 +24483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "fitness-sharp"}
+            {...{"prop:name": "fitness-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24523,7 +24523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flag"}
+            {...{"prop:name": "flag"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24563,7 +24563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flag-outline"}
+            {...{"prop:name": "flag-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24603,7 +24603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flag-sharp"}
+            {...{"prop:name": "flag-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24643,7 +24643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flame"}
+            {...{"prop:name": "flame"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24683,7 +24683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flame-outline"}
+            {...{"prop:name": "flame-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24723,7 +24723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flame-sharp"}
+            {...{"prop:name": "flame-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24763,7 +24763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash"}
+            {...{"prop:name": "flash"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24803,7 +24803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash-off"}
+            {...{"prop:name": "flash-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24843,7 +24843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash-off-outline"}
+            {...{"prop:name": "flash-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24883,7 +24883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash-off-sharp"}
+            {...{"prop:name": "flash-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24923,7 +24923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash-outline"}
+            {...{"prop:name": "flash-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -24963,7 +24963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flash-sharp"}
+            {...{"prop:name": "flash-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25003,7 +25003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flashlight"}
+            {...{"prop:name": "flashlight"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25043,7 +25043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flashlight-outline"}
+            {...{"prop:name": "flashlight-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25083,7 +25083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flashlight-sharp"}
+            {...{"prop:name": "flashlight-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25123,7 +25123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flask"}
+            {...{"prop:name": "flask"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25163,7 +25163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flask-outline"}
+            {...{"prop:name": "flask-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25203,7 +25203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flask-sharp"}
+            {...{"prop:name": "flask-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25243,7 +25243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flower"}
+            {...{"prop:name": "flower"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25283,7 +25283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flower-outline"}
+            {...{"prop:name": "flower-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25323,7 +25323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "flower-sharp"}
+            {...{"prop:name": "flower-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25363,7 +25363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder"}
+            {...{"prop:name": "folder"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25403,7 +25403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder-open"}
+            {...{"prop:name": "folder-open"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25443,7 +25443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder-open-outline"}
+            {...{"prop:name": "folder-open-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25483,7 +25483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder-open-sharp"}
+            {...{"prop:name": "folder-open-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25523,7 +25523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder-outline"}
+            {...{"prop:name": "folder-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25563,7 +25563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "folder-sharp"}
+            {...{"prop:name": "folder-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25603,7 +25603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "football"}
+            {...{"prop:name": "football"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25643,7 +25643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "football-outline"}
+            {...{"prop:name": "football-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25683,7 +25683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "football-sharp"}
+            {...{"prop:name": "football-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25723,7 +25723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "footsteps"}
+            {...{"prop:name": "footsteps"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25763,7 +25763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "footsteps-outline"}
+            {...{"prop:name": "footsteps-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25803,7 +25803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "footsteps-sharp"}
+            {...{"prop:name": "footsteps-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25843,7 +25843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "funnel"}
+            {...{"prop:name": "funnel"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25883,7 +25883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "funnel-outline"}
+            {...{"prop:name": "funnel-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25923,7 +25923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "funnel-sharp"}
+            {...{"prop:name": "funnel-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -25963,7 +25963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "game-controller"}
+            {...{"prop:name": "game-controller"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26003,7 +26003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "game-controller-outline"}
+            {...{"prop:name": "game-controller-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26043,7 +26043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "game-controller-sharp"}
+            {...{"prop:name": "game-controller-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26083,7 +26083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "gift"}
+            {...{"prop:name": "gift"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26123,7 +26123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "gift-outline"}
+            {...{"prop:name": "gift-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26163,7 +26163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "gift-sharp"}
+            {...{"prop:name": "gift-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26203,7 +26203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-branch"}
+            {...{"prop:name": "git-branch"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26243,7 +26243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-branch-outline"}
+            {...{"prop:name": "git-branch-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26283,7 +26283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-branch-sharp"}
+            {...{"prop:name": "git-branch-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26323,7 +26323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-commit"}
+            {...{"prop:name": "git-commit"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26363,7 +26363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-commit-outline"}
+            {...{"prop:name": "git-commit-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26403,7 +26403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-commit-sharp"}
+            {...{"prop:name": "git-commit-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26443,7 +26443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-compare"}
+            {...{"prop:name": "git-compare"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26483,7 +26483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-compare-outline"}
+            {...{"prop:name": "git-compare-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26523,7 +26523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-compare-sharp"}
+            {...{"prop:name": "git-compare-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26563,7 +26563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-merge"}
+            {...{"prop:name": "git-merge"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26603,7 +26603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-merge-outline"}
+            {...{"prop:name": "git-merge-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26643,7 +26643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-merge-sharp"}
+            {...{"prop:name": "git-merge-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26683,7 +26683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-network"}
+            {...{"prop:name": "git-network"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26723,7 +26723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-network-outline"}
+            {...{"prop:name": "git-network-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26763,7 +26763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-network-sharp"}
+            {...{"prop:name": "git-network-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26803,7 +26803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-pull-request"}
+            {...{"prop:name": "git-pull-request"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26843,7 +26843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-pull-request-outline"}
+            {...{"prop:name": "git-pull-request-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26883,7 +26883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "git-pull-request-sharp"}
+            {...{"prop:name": "git-pull-request-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26923,7 +26923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "glasses"}
+            {...{"prop:name": "glasses"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -26963,7 +26963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "glasses-outline"}
+            {...{"prop:name": "glasses-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27003,7 +27003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "glasses-sharp"}
+            {...{"prop:name": "glasses-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27043,7 +27043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "globe"}
+            {...{"prop:name": "globe"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27083,7 +27083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "globe-outline"}
+            {...{"prop:name": "globe-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27123,7 +27123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "globe-sharp"}
+            {...{"prop:name": "globe-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27163,7 +27163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "golf"}
+            {...{"prop:name": "golf"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27203,7 +27203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "golf-outline"}
+            {...{"prop:name": "golf-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27243,7 +27243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "golf-sharp"}
+            {...{"prop:name": "golf-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27283,7 +27283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "grid"}
+            {...{"prop:name": "grid"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27323,7 +27323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "grid-outline"}
+            {...{"prop:name": "grid-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27363,7 +27363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "grid-sharp"}
+            {...{"prop:name": "grid-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27403,7 +27403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hammer"}
+            {...{"prop:name": "hammer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27443,7 +27443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hammer-outline"}
+            {...{"prop:name": "hammer-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27483,7 +27483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hammer-sharp"}
+            {...{"prop:name": "hammer-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27523,7 +27523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-left"}
+            {...{"prop:name": "hand-left"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27563,7 +27563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-left-outline"}
+            {...{"prop:name": "hand-left-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27603,7 +27603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-left-sharp"}
+            {...{"prop:name": "hand-left-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27643,7 +27643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-right"}
+            {...{"prop:name": "hand-right"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27683,7 +27683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-right-outline"}
+            {...{"prop:name": "hand-right-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27723,7 +27723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hand-right-sharp"}
+            {...{"prop:name": "hand-right-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27763,7 +27763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "happy"}
+            {...{"prop:name": "happy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27803,7 +27803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "happy-outline"}
+            {...{"prop:name": "happy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27843,7 +27843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "happy-sharp"}
+            {...{"prop:name": "happy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27883,7 +27883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hardware-chip"}
+            {...{"prop:name": "hardware-chip"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27923,7 +27923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hardware-chip-outline"}
+            {...{"prop:name": "hardware-chip-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -27963,7 +27963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hardware-chip-sharp"}
+            {...{"prop:name": "hardware-chip-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28003,7 +28003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "headset"}
+            {...{"prop:name": "headset"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28043,7 +28043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "headset-outline"}
+            {...{"prop:name": "headset-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28083,7 +28083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "headset-sharp"}
+            {...{"prop:name": "headset-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28123,7 +28123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart"}
+            {...{"prop:name": "heart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28163,7 +28163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-circle"}
+            {...{"prop:name": "heart-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28203,7 +28203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-circle-outline"}
+            {...{"prop:name": "heart-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28243,7 +28243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-circle-sharp"}
+            {...{"prop:name": "heart-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28283,7 +28283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike"}
+            {...{"prop:name": "heart-dislike"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28323,7 +28323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike-circle"}
+            {...{"prop:name": "heart-dislike-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28363,7 +28363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike-circle-outline"}
+            {...{"prop:name": "heart-dislike-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28403,7 +28403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike-circle-sharp"}
+            {...{"prop:name": "heart-dislike-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28443,7 +28443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike-outline"}
+            {...{"prop:name": "heart-dislike-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28483,7 +28483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-dislike-sharp"}
+            {...{"prop:name": "heart-dislike-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28523,7 +28523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-half"}
+            {...{"prop:name": "heart-half"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28563,7 +28563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-half-outline"}
+            {...{"prop:name": "heart-half-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28603,7 +28603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-half-sharp"}
+            {...{"prop:name": "heart-half-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28643,7 +28643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-outline"}
+            {...{"prop:name": "heart-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28683,7 +28683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "heart-sharp"}
+            {...{"prop:name": "heart-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28723,7 +28723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help"}
+            {...{"prop:name": "help"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28763,7 +28763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-buoy"}
+            {...{"prop:name": "help-buoy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28803,7 +28803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-buoy-outline"}
+            {...{"prop:name": "help-buoy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28843,7 +28843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-buoy-sharp"}
+            {...{"prop:name": "help-buoy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28883,7 +28883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-circle"}
+            {...{"prop:name": "help-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28923,7 +28923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-circle-outline"}
+            {...{"prop:name": "help-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -28963,7 +28963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-circle-sharp"}
+            {...{"prop:name": "help-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29003,7 +29003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-outline"}
+            {...{"prop:name": "help-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29043,7 +29043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "help-sharp"}
+            {...{"prop:name": "help-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29083,7 +29083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "home"}
+            {...{"prop:name": "home"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29123,7 +29123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "home-outline"}
+            {...{"prop:name": "home-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29163,7 +29163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "home-sharp"}
+            {...{"prop:name": "home-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29203,7 +29203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hourglass"}
+            {...{"prop:name": "hourglass"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29243,7 +29243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hourglass-outline"}
+            {...{"prop:name": "hourglass-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29283,7 +29283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "hourglass-sharp"}
+            {...{"prop:name": "hourglass-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29323,7 +29323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ice-cream"}
+            {...{"prop:name": "ice-cream"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29363,7 +29363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ice-cream-outline"}
+            {...{"prop:name": "ice-cream-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29403,7 +29403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ice-cream-sharp"}
+            {...{"prop:name": "ice-cream-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29443,7 +29443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "id-card"}
+            {...{"prop:name": "id-card"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29483,7 +29483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "id-card-outline"}
+            {...{"prop:name": "id-card-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29523,7 +29523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "id-card-sharp"}
+            {...{"prop:name": "id-card-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29563,7 +29563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "image"}
+            {...{"prop:name": "image"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29603,7 +29603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "image-outline"}
+            {...{"prop:name": "image-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29643,7 +29643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "image-sharp"}
+            {...{"prop:name": "image-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29683,7 +29683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "images"}
+            {...{"prop:name": "images"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29723,7 +29723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "images-outline"}
+            {...{"prop:name": "images-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29763,7 +29763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "images-sharp"}
+            {...{"prop:name": "images-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29803,7 +29803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "infinite"}
+            {...{"prop:name": "infinite"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29843,7 +29843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "infinite-outline"}
+            {...{"prop:name": "infinite-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29883,7 +29883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "infinite-sharp"}
+            {...{"prop:name": "infinite-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29923,7 +29923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information"}
+            {...{"prop:name": "information"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -29963,7 +29963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information-circle"}
+            {...{"prop:name": "information-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30003,7 +30003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information-circle-outline"}
+            {...{"prop:name": "information-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30043,7 +30043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information-circle-sharp"}
+            {...{"prop:name": "information-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30083,7 +30083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information-outline"}
+            {...{"prop:name": "information-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30123,7 +30123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "information-sharp"}
+            {...{"prop:name": "information-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30163,7 +30163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "invert-mode"}
+            {...{"prop:name": "invert-mode"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30203,7 +30203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "invert-mode-outline"}
+            {...{"prop:name": "invert-mode-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30243,7 +30243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "invert-mode-sharp"}
+            {...{"prop:name": "invert-mode-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30283,7 +30283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "journal"}
+            {...{"prop:name": "journal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30323,7 +30323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "journal-outline"}
+            {...{"prop:name": "journal-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30363,7 +30363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "journal-sharp"}
+            {...{"prop:name": "journal-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30403,7 +30403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "key"}
+            {...{"prop:name": "key"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30443,7 +30443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "key-outline"}
+            {...{"prop:name": "key-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30483,7 +30483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "key-sharp"}
+            {...{"prop:name": "key-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30523,7 +30523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "keypad"}
+            {...{"prop:name": "keypad"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30563,7 +30563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "keypad-outline"}
+            {...{"prop:name": "keypad-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30603,7 +30603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "keypad-sharp"}
+            {...{"prop:name": "keypad-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30643,7 +30643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "language"}
+            {...{"prop:name": "language"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30683,7 +30683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "language-outline"}
+            {...{"prop:name": "language-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30723,7 +30723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "language-sharp"}
+            {...{"prop:name": "language-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30763,7 +30763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "laptop"}
+            {...{"prop:name": "laptop"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30803,7 +30803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "laptop-outline"}
+            {...{"prop:name": "laptop-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30843,7 +30843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "laptop-sharp"}
+            {...{"prop:name": "laptop-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30883,7 +30883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "layers"}
+            {...{"prop:name": "layers"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30923,7 +30923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "layers-outline"}
+            {...{"prop:name": "layers-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -30963,7 +30963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "layers-sharp"}
+            {...{"prop:name": "layers-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31003,7 +31003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "leaf"}
+            {...{"prop:name": "leaf"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31043,7 +31043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "leaf-outline"}
+            {...{"prop:name": "leaf-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31083,7 +31083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "leaf-sharp"}
+            {...{"prop:name": "leaf-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31123,7 +31123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "library"}
+            {...{"prop:name": "library"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31163,7 +31163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "library-outline"}
+            {...{"prop:name": "library-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31203,7 +31203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "library-sharp"}
+            {...{"prop:name": "library-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31243,7 +31243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "link"}
+            {...{"prop:name": "link"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31283,7 +31283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "link-outline"}
+            {...{"prop:name": "link-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31323,7 +31323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "link-sharp"}
+            {...{"prop:name": "link-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31363,7 +31363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list"}
+            {...{"prop:name": "list"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31403,7 +31403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list-circle"}
+            {...{"prop:name": "list-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31443,7 +31443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list-circle-outline"}
+            {...{"prop:name": "list-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31483,7 +31483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list-circle-sharp"}
+            {...{"prop:name": "list-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31523,7 +31523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list-outline"}
+            {...{"prop:name": "list-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31563,7 +31563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "list-sharp"}
+            {...{"prop:name": "list-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31603,7 +31603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "locate"}
+            {...{"prop:name": "locate"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31643,7 +31643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "locate-outline"}
+            {...{"prop:name": "locate-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31683,7 +31683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "locate-sharp"}
+            {...{"prop:name": "locate-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31723,7 +31723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "location"}
+            {...{"prop:name": "location"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31763,7 +31763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "location-outline"}
+            {...{"prop:name": "location-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31803,7 +31803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "location-sharp"}
+            {...{"prop:name": "location-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31843,7 +31843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-closed"}
+            {...{"prop:name": "lock-closed"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31883,7 +31883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-closed-outline"}
+            {...{"prop:name": "lock-closed-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31923,7 +31923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-closed-sharp"}
+            {...{"prop:name": "lock-closed-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -31963,7 +31963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-open"}
+            {...{"prop:name": "lock-open"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32003,7 +32003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-open-outline"}
+            {...{"prop:name": "lock-open-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32043,7 +32043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "lock-open-sharp"}
+            {...{"prop:name": "lock-open-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32083,7 +32083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-in"}
+            {...{"prop:name": "log-in"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32123,7 +32123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-in-outline"}
+            {...{"prop:name": "log-in-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32163,7 +32163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-in-sharp"}
+            {...{"prop:name": "log-in-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32203,7 +32203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-out"}
+            {...{"prop:name": "log-out"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32243,7 +32243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-out-outline"}
+            {...{"prop:name": "log-out-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32283,7 +32283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "log-out-sharp"}
+            {...{"prop:name": "log-out-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32323,7 +32323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-alipay"}
+            {...{"prop:name": "logo-alipay"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32363,7 +32363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-amazon"}
+            {...{"prop:name": "logo-amazon"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32403,7 +32403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-amplify"}
+            {...{"prop:name": "logo-amplify"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32443,7 +32443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-android"}
+            {...{"prop:name": "logo-android"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32483,7 +32483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-angular"}
+            {...{"prop:name": "logo-angular"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32523,7 +32523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-appflow"}
+            {...{"prop:name": "logo-appflow"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32563,7 +32563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-apple"}
+            {...{"prop:name": "logo-apple"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32603,7 +32603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-apple-appstore"}
+            {...{"prop:name": "logo-apple-appstore"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32643,7 +32643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-apple-ar"}
+            {...{"prop:name": "logo-apple-ar"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32683,7 +32683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-behance"}
+            {...{"prop:name": "logo-behance"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32723,7 +32723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-bitbucket"}
+            {...{"prop:name": "logo-bitbucket"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32763,7 +32763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-bitcoin"}
+            {...{"prop:name": "logo-bitcoin"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32803,7 +32803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-buffer"}
+            {...{"prop:name": "logo-buffer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32843,7 +32843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-capacitor"}
+            {...{"prop:name": "logo-capacitor"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32883,7 +32883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-chrome"}
+            {...{"prop:name": "logo-chrome"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32923,7 +32923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-closed-captioning"}
+            {...{"prop:name": "logo-closed-captioning"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -32963,7 +32963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-codepen"}
+            {...{"prop:name": "logo-codepen"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33003,7 +33003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-css3"}
+            {...{"prop:name": "logo-css3"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33043,7 +33043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-designernews"}
+            {...{"prop:name": "logo-designernews"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33083,7 +33083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-deviantart"}
+            {...{"prop:name": "logo-deviantart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33123,7 +33123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-discord"}
+            {...{"prop:name": "logo-discord"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33163,7 +33163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-docker"}
+            {...{"prop:name": "logo-docker"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33203,7 +33203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-dribbble"}
+            {...{"prop:name": "logo-dribbble"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33243,7 +33243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-dropbox"}
+            {...{"prop:name": "logo-dropbox"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33283,7 +33283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-edge"}
+            {...{"prop:name": "logo-edge"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33323,7 +33323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-electron"}
+            {...{"prop:name": "logo-electron"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33363,7 +33363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-euro"}
+            {...{"prop:name": "logo-euro"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33403,7 +33403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-facebook"}
+            {...{"prop:name": "logo-facebook"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33443,7 +33443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-figma"}
+            {...{"prop:name": "logo-figma"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33483,7 +33483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-firebase"}
+            {...{"prop:name": "logo-firebase"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33523,7 +33523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-firefox"}
+            {...{"prop:name": "logo-firefox"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33563,7 +33563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-flickr"}
+            {...{"prop:name": "logo-flickr"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33603,7 +33603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-foursquare"}
+            {...{"prop:name": "logo-foursquare"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33643,7 +33643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-github"}
+            {...{"prop:name": "logo-github"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33683,7 +33683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-gitlab"}
+            {...{"prop:name": "logo-gitlab"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33723,7 +33723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-google"}
+            {...{"prop:name": "logo-google"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33763,7 +33763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-google-playstore"}
+            {...{"prop:name": "logo-google-playstore"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33803,7 +33803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-hackernews"}
+            {...{"prop:name": "logo-hackernews"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33843,7 +33843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-html5"}
+            {...{"prop:name": "logo-html5"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33883,7 +33883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-instagram"}
+            {...{"prop:name": "logo-instagram"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33923,7 +33923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-ionic"}
+            {...{"prop:name": "logo-ionic"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -33963,7 +33963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-ionitron"}
+            {...{"prop:name": "logo-ionitron"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34003,7 +34003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-javascript"}
+            {...{"prop:name": "logo-javascript"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34043,7 +34043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-laravel"}
+            {...{"prop:name": "logo-laravel"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34083,7 +34083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-linkedin"}
+            {...{"prop:name": "logo-linkedin"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34123,7 +34123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-markdown"}
+            {...{"prop:name": "logo-markdown"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34163,7 +34163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-mastodon"}
+            {...{"prop:name": "logo-mastodon"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34203,7 +34203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-medium"}
+            {...{"prop:name": "logo-medium"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34243,7 +34243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-microsoft"}
+            {...{"prop:name": "logo-microsoft"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34283,7 +34283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-no-smoking"}
+            {...{"prop:name": "logo-no-smoking"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34323,7 +34323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-nodejs"}
+            {...{"prop:name": "logo-nodejs"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34363,7 +34363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-npm"}
+            {...{"prop:name": "logo-npm"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34403,7 +34403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-octocat"}
+            {...{"prop:name": "logo-octocat"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34443,7 +34443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-paypal"}
+            {...{"prop:name": "logo-paypal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34483,7 +34483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-pinterest"}
+            {...{"prop:name": "logo-pinterest"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34523,7 +34523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-playstation"}
+            {...{"prop:name": "logo-playstation"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34563,7 +34563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-pwa"}
+            {...{"prop:name": "logo-pwa"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34603,7 +34603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-python"}
+            {...{"prop:name": "logo-python"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34643,7 +34643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-react"}
+            {...{"prop:name": "logo-react"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34683,7 +34683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-reddit"}
+            {...{"prop:name": "logo-reddit"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34723,7 +34723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-rss"}
+            {...{"prop:name": "logo-rss"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34763,7 +34763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-sass"}
+            {...{"prop:name": "logo-sass"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34803,7 +34803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-skype"}
+            {...{"prop:name": "logo-skype"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34843,7 +34843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-slack"}
+            {...{"prop:name": "logo-slack"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34883,7 +34883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-snapchat"}
+            {...{"prop:name": "logo-snapchat"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34923,7 +34923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-soundcloud"}
+            {...{"prop:name": "logo-soundcloud"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -34963,7 +34963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-stackoverflow"}
+            {...{"prop:name": "logo-stackoverflow"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35003,7 +35003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-steam"}
+            {...{"prop:name": "logo-steam"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35043,7 +35043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-stencil"}
+            {...{"prop:name": "logo-stencil"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35083,7 +35083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-tableau"}
+            {...{"prop:name": "logo-tableau"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35123,7 +35123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-threads"}
+            {...{"prop:name": "logo-threads"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35163,7 +35163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-tiktok"}
+            {...{"prop:name": "logo-tiktok"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35203,7 +35203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-trapeze"}
+            {...{"prop:name": "logo-trapeze"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35243,7 +35243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-tumblr"}
+            {...{"prop:name": "logo-tumblr"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35283,7 +35283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-tux"}
+            {...{"prop:name": "logo-tux"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35323,7 +35323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-twitch"}
+            {...{"prop:name": "logo-twitch"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35363,7 +35363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-twitter"}
+            {...{"prop:name": "logo-twitter"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35403,7 +35403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-usd"}
+            {...{"prop:name": "logo-usd"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35443,7 +35443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-venmo"}
+            {...{"prop:name": "logo-venmo"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35483,7 +35483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-vercel"}
+            {...{"prop:name": "logo-vercel"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35523,7 +35523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-vimeo"}
+            {...{"prop:name": "logo-vimeo"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35563,7 +35563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-vk"}
+            {...{"prop:name": "logo-vk"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35603,7 +35603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-vue"}
+            {...{"prop:name": "logo-vue"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35643,7 +35643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-web-component"}
+            {...{"prop:name": "logo-web-component"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35683,7 +35683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-wechat"}
+            {...{"prop:name": "logo-wechat"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35723,7 +35723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-whatsapp"}
+            {...{"prop:name": "logo-whatsapp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35763,7 +35763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-windows"}
+            {...{"prop:name": "logo-windows"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35803,7 +35803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-wordpress"}
+            {...{"prop:name": "logo-wordpress"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35843,7 +35843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-x"}
+            {...{"prop:name": "logo-x"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35883,7 +35883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-xbox"}
+            {...{"prop:name": "logo-xbox"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35923,7 +35923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-xing"}
+            {...{"prop:name": "logo-xing"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -35963,7 +35963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-yahoo"}
+            {...{"prop:name": "logo-yahoo"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36003,7 +36003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-yen"}
+            {...{"prop:name": "logo-yen"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36043,7 +36043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "logo-youtube"}
+            {...{"prop:name": "logo-youtube"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36083,7 +36083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "magnet"}
+            {...{"prop:name": "magnet"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36123,7 +36123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "magnet-outline"}
+            {...{"prop:name": "magnet-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36163,7 +36163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "magnet-sharp"}
+            {...{"prop:name": "magnet-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36203,7 +36203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail"}
+            {...{"prop:name": "mail"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36243,7 +36243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-open"}
+            {...{"prop:name": "mail-open"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36283,7 +36283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-open-outline"}
+            {...{"prop:name": "mail-open-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36323,7 +36323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-open-sharp"}
+            {...{"prop:name": "mail-open-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36363,7 +36363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-outline"}
+            {...{"prop:name": "mail-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36403,7 +36403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-sharp"}
+            {...{"prop:name": "mail-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36443,7 +36443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-unread"}
+            {...{"prop:name": "mail-unread"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36483,7 +36483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-unread-outline"}
+            {...{"prop:name": "mail-unread-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36523,7 +36523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mail-unread-sharp"}
+            {...{"prop:name": "mail-unread-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36563,7 +36563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male"}
+            {...{"prop:name": "male"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36603,7 +36603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male-female"}
+            {...{"prop:name": "male-female"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36643,7 +36643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male-female-outline"}
+            {...{"prop:name": "male-female-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36683,7 +36683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male-female-sharp"}
+            {...{"prop:name": "male-female-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36723,7 +36723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male-outline"}
+            {...{"prop:name": "male-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36763,7 +36763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "male-sharp"}
+            {...{"prop:name": "male-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36803,7 +36803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "man"}
+            {...{"prop:name": "man"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36843,7 +36843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "man-outline"}
+            {...{"prop:name": "man-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36883,7 +36883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "man-sharp"}
+            {...{"prop:name": "man-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36923,7 +36923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "map"}
+            {...{"prop:name": "map"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -36963,7 +36963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "map-outline"}
+            {...{"prop:name": "map-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37003,7 +37003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "map-sharp"}
+            {...{"prop:name": "map-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37043,7 +37043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medal"}
+            {...{"prop:name": "medal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37083,7 +37083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medal-outline"}
+            {...{"prop:name": "medal-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37123,7 +37123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medal-sharp"}
+            {...{"prop:name": "medal-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37163,7 +37163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medical"}
+            {...{"prop:name": "medical"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37203,7 +37203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medical-outline"}
+            {...{"prop:name": "medical-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37243,7 +37243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medical-sharp"}
+            {...{"prop:name": "medical-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37283,7 +37283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medkit"}
+            {...{"prop:name": "medkit"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37323,7 +37323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medkit-outline"}
+            {...{"prop:name": "medkit-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37363,7 +37363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "medkit-sharp"}
+            {...{"prop:name": "medkit-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37403,7 +37403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "megaphone"}
+            {...{"prop:name": "megaphone"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37443,7 +37443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "megaphone-outline"}
+            {...{"prop:name": "megaphone-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37483,7 +37483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "megaphone-sharp"}
+            {...{"prop:name": "megaphone-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37523,7 +37523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "menu"}
+            {...{"prop:name": "menu"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37563,7 +37563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "menu-outline"}
+            {...{"prop:name": "menu-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37603,7 +37603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "menu-sharp"}
+            {...{"prop:name": "menu-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37643,7 +37643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic"}
+            {...{"prop:name": "mic"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37683,7 +37683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-circle"}
+            {...{"prop:name": "mic-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37723,7 +37723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-circle-outline"}
+            {...{"prop:name": "mic-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37763,7 +37763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-circle-sharp"}
+            {...{"prop:name": "mic-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37803,7 +37803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off"}
+            {...{"prop:name": "mic-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37843,7 +37843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off-circle"}
+            {...{"prop:name": "mic-off-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37883,7 +37883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off-circle-outline"}
+            {...{"prop:name": "mic-off-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37923,7 +37923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off-circle-sharp"}
+            {...{"prop:name": "mic-off-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -37963,7 +37963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off-outline"}
+            {...{"prop:name": "mic-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38003,7 +38003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-off-sharp"}
+            {...{"prop:name": "mic-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38043,7 +38043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-outline"}
+            {...{"prop:name": "mic-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38083,7 +38083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "mic-sharp"}
+            {...{"prop:name": "mic-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38123,7 +38123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "moon"}
+            {...{"prop:name": "moon"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38163,7 +38163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "moon-outline"}
+            {...{"prop:name": "moon-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38203,7 +38203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "moon-sharp"}
+            {...{"prop:name": "moon-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38243,7 +38243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "move"}
+            {...{"prop:name": "move"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38283,7 +38283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "move-outline"}
+            {...{"prop:name": "move-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38323,7 +38323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "move-sharp"}
+            {...{"prop:name": "move-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38363,7 +38363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-note"}
+            {...{"prop:name": "musical-note"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38403,7 +38403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-note-outline"}
+            {...{"prop:name": "musical-note-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38443,7 +38443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-note-sharp"}
+            {...{"prop:name": "musical-note-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38483,7 +38483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-notes"}
+            {...{"prop:name": "musical-notes"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38523,7 +38523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-notes-outline"}
+            {...{"prop:name": "musical-notes-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38563,7 +38563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "musical-notes-sharp"}
+            {...{"prop:name": "musical-notes-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38603,7 +38603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate"}
+            {...{"prop:name": "navigate"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38643,7 +38643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate-circle"}
+            {...{"prop:name": "navigate-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38683,7 +38683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate-circle-outline"}
+            {...{"prop:name": "navigate-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38723,7 +38723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate-circle-sharp"}
+            {...{"prop:name": "navigate-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38763,7 +38763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate-outline"}
+            {...{"prop:name": "navigate-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38803,7 +38803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "navigate-sharp"}
+            {...{"prop:name": "navigate-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38843,7 +38843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "newspaper"}
+            {...{"prop:name": "newspaper"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38883,7 +38883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "newspaper-outline"}
+            {...{"prop:name": "newspaper-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38923,7 +38923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "newspaper-sharp"}
+            {...{"prop:name": "newspaper-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -38963,7 +38963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications"}
+            {...{"prop:name": "notifications"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39003,7 +39003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-circle"}
+            {...{"prop:name": "notifications-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39043,7 +39043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-circle-outline"}
+            {...{"prop:name": "notifications-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39083,7 +39083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-circle-sharp"}
+            {...{"prop:name": "notifications-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39123,7 +39123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off"}
+            {...{"prop:name": "notifications-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39163,7 +39163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off-circle"}
+            {...{"prop:name": "notifications-off-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39203,7 +39203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off-circle-outline"}
+            {...{"prop:name": "notifications-off-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39243,7 +39243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off-circle-sharp"}
+            {...{"prop:name": "notifications-off-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39283,7 +39283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off-outline"}
+            {...{"prop:name": "notifications-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39323,7 +39323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-off-sharp"}
+            {...{"prop:name": "notifications-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39363,7 +39363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-outline"}
+            {...{"prop:name": "notifications-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39403,7 +39403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "notifications-sharp"}
+            {...{"prop:name": "notifications-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39443,7 +39443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nuclear"}
+            {...{"prop:name": "nuclear"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39483,7 +39483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nuclear-outline"}
+            {...{"prop:name": "nuclear-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39523,7 +39523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nuclear-sharp"}
+            {...{"prop:name": "nuclear-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39563,7 +39563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nutrition"}
+            {...{"prop:name": "nutrition"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39603,7 +39603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nutrition-outline"}
+            {...{"prop:name": "nutrition-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39643,7 +39643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "nutrition-sharp"}
+            {...{"prop:name": "nutrition-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39683,7 +39683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "open"}
+            {...{"prop:name": "open"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39723,7 +39723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "open-outline"}
+            {...{"prop:name": "open-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39763,7 +39763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "open-sharp"}
+            {...{"prop:name": "open-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39803,7 +39803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "options"}
+            {...{"prop:name": "options"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39843,7 +39843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "options-outline"}
+            {...{"prop:name": "options-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39883,7 +39883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "options-sharp"}
+            {...{"prop:name": "options-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39923,7 +39923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paper-plane"}
+            {...{"prop:name": "paper-plane"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -39963,7 +39963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paper-plane-outline"}
+            {...{"prop:name": "paper-plane-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40003,7 +40003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paper-plane-sharp"}
+            {...{"prop:name": "paper-plane-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40043,7 +40043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "partly-sunny"}
+            {...{"prop:name": "partly-sunny"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40083,7 +40083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "partly-sunny-outline"}
+            {...{"prop:name": "partly-sunny-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40123,7 +40123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "partly-sunny-sharp"}
+            {...{"prop:name": "partly-sunny-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40163,7 +40163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause"}
+            {...{"prop:name": "pause"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40203,7 +40203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause-circle"}
+            {...{"prop:name": "pause-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40243,7 +40243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause-circle-outline"}
+            {...{"prop:name": "pause-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40283,7 +40283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause-circle-sharp"}
+            {...{"prop:name": "pause-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40323,7 +40323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause-outline"}
+            {...{"prop:name": "pause-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40363,7 +40363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pause-sharp"}
+            {...{"prop:name": "pause-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40403,7 +40403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paw"}
+            {...{"prop:name": "paw"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40443,7 +40443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paw-outline"}
+            {...{"prop:name": "paw-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40483,7 +40483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "paw-sharp"}
+            {...{"prop:name": "paw-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40523,7 +40523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pencil"}
+            {...{"prop:name": "pencil"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40563,7 +40563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pencil-outline"}
+            {...{"prop:name": "pencil-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40603,7 +40603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pencil-sharp"}
+            {...{"prop:name": "pencil-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40643,7 +40643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people"}
+            {...{"prop:name": "people"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40683,7 +40683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people-circle"}
+            {...{"prop:name": "people-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40723,7 +40723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people-circle-outline"}
+            {...{"prop:name": "people-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40763,7 +40763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people-circle-sharp"}
+            {...{"prop:name": "people-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40803,7 +40803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people-outline"}
+            {...{"prop:name": "people-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40843,7 +40843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "people-sharp"}
+            {...{"prop:name": "people-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40883,7 +40883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person"}
+            {...{"prop:name": "person"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40923,7 +40923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-add"}
+            {...{"prop:name": "person-add"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -40963,7 +40963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-add-outline"}
+            {...{"prop:name": "person-add-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41003,7 +41003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-add-sharp"}
+            {...{"prop:name": "person-add-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41043,7 +41043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-circle"}
+            {...{"prop:name": "person-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41083,7 +41083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-circle-outline"}
+            {...{"prop:name": "person-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41123,7 +41123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-circle-sharp"}
+            {...{"prop:name": "person-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41163,7 +41163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-outline"}
+            {...{"prop:name": "person-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41203,7 +41203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-remove"}
+            {...{"prop:name": "person-remove"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41243,7 +41243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-remove-outline"}
+            {...{"prop:name": "person-remove-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41283,7 +41283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-remove-sharp"}
+            {...{"prop:name": "person-remove-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41323,7 +41323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "person-sharp"}
+            {...{"prop:name": "person-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41363,7 +41363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-landscape"}
+            {...{"prop:name": "phone-landscape"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41403,7 +41403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-landscape-outline"}
+            {...{"prop:name": "phone-landscape-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41443,7 +41443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-landscape-sharp"}
+            {...{"prop:name": "phone-landscape-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41483,7 +41483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-portrait"}
+            {...{"prop:name": "phone-portrait"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41523,7 +41523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-portrait-outline"}
+            {...{"prop:name": "phone-portrait-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41563,7 +41563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "phone-portrait-sharp"}
+            {...{"prop:name": "phone-portrait-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41603,7 +41603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pie-chart"}
+            {...{"prop:name": "pie-chart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41643,7 +41643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pie-chart-outline"}
+            {...{"prop:name": "pie-chart-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41683,7 +41683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pie-chart-sharp"}
+            {...{"prop:name": "pie-chart-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41723,7 +41723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pin"}
+            {...{"prop:name": "pin"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41763,7 +41763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pin-outline"}
+            {...{"prop:name": "pin-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41803,7 +41803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pin-sharp"}
+            {...{"prop:name": "pin-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41843,7 +41843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pint"}
+            {...{"prop:name": "pint"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41883,7 +41883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pint-outline"}
+            {...{"prop:name": "pint-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41923,7 +41923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pint-sharp"}
+            {...{"prop:name": "pint-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -41963,7 +41963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pizza"}
+            {...{"prop:name": "pizza"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42003,7 +42003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pizza-outline"}
+            {...{"prop:name": "pizza-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42043,7 +42043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pizza-sharp"}
+            {...{"prop:name": "pizza-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42083,7 +42083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "planet"}
+            {...{"prop:name": "planet"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42123,7 +42123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "planet-outline"}
+            {...{"prop:name": "planet-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42163,7 +42163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "planet-sharp"}
+            {...{"prop:name": "planet-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42203,7 +42203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play"}
+            {...{"prop:name": "play"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42243,7 +42243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back"}
+            {...{"prop:name": "play-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42283,7 +42283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back-circle"}
+            {...{"prop:name": "play-back-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42323,7 +42323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back-circle-outline"}
+            {...{"prop:name": "play-back-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42363,7 +42363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back-circle-sharp"}
+            {...{"prop:name": "play-back-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42403,7 +42403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back-outline"}
+            {...{"prop:name": "play-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42443,7 +42443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-back-sharp"}
+            {...{"prop:name": "play-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42483,7 +42483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-circle"}
+            {...{"prop:name": "play-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42523,7 +42523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-circle-outline"}
+            {...{"prop:name": "play-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42563,7 +42563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-circle-sharp"}
+            {...{"prop:name": "play-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42603,7 +42603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward"}
+            {...{"prop:name": "play-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42643,7 +42643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward-circle"}
+            {...{"prop:name": "play-forward-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42683,7 +42683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward-circle-outline"}
+            {...{"prop:name": "play-forward-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42723,7 +42723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward-circle-sharp"}
+            {...{"prop:name": "play-forward-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42763,7 +42763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward-outline"}
+            {...{"prop:name": "play-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42803,7 +42803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-forward-sharp"}
+            {...{"prop:name": "play-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42843,7 +42843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-outline"}
+            {...{"prop:name": "play-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42883,7 +42883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-sharp"}
+            {...{"prop:name": "play-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42923,7 +42923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back"}
+            {...{"prop:name": "play-skip-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -42963,7 +42963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back-circle"}
+            {...{"prop:name": "play-skip-back-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43003,7 +43003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back-circle-outline"}
+            {...{"prop:name": "play-skip-back-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43043,7 +43043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back-circle-sharp"}
+            {...{"prop:name": "play-skip-back-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43083,7 +43083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back-outline"}
+            {...{"prop:name": "play-skip-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43123,7 +43123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-back-sharp"}
+            {...{"prop:name": "play-skip-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43163,7 +43163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward"}
+            {...{"prop:name": "play-skip-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43203,7 +43203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward-circle"}
+            {...{"prop:name": "play-skip-forward-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43243,7 +43243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward-circle-outline"}
+            {...{"prop:name": "play-skip-forward-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43283,7 +43283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward-circle-sharp"}
+            {...{"prop:name": "play-skip-forward-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43323,7 +43323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward-outline"}
+            {...{"prop:name": "play-skip-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43363,7 +43363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "play-skip-forward-sharp"}
+            {...{"prop:name": "play-skip-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43403,7 +43403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "podium"}
+            {...{"prop:name": "podium"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43443,7 +43443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "podium-outline"}
+            {...{"prop:name": "podium-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43483,7 +43483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "podium-sharp"}
+            {...{"prop:name": "podium-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43523,7 +43523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "power"}
+            {...{"prop:name": "power"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43563,7 +43563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "power-outline"}
+            {...{"prop:name": "power-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43603,7 +43603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "power-sharp"}
+            {...{"prop:name": "power-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43643,7 +43643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetag"}
+            {...{"prop:name": "pricetag"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43683,7 +43683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetag-outline"}
+            {...{"prop:name": "pricetag-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43723,7 +43723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetag-sharp"}
+            {...{"prop:name": "pricetag-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43763,7 +43763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetags"}
+            {...{"prop:name": "pricetags"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43803,7 +43803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetags-outline"}
+            {...{"prop:name": "pricetags-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43843,7 +43843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pricetags-sharp"}
+            {...{"prop:name": "pricetags-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43883,7 +43883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "print"}
+            {...{"prop:name": "print"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43923,7 +43923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "print-outline"}
+            {...{"prop:name": "print-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -43963,7 +43963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "print-sharp"}
+            {...{"prop:name": "print-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44003,7 +44003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "prism"}
+            {...{"prop:name": "prism"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44043,7 +44043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "prism-outline"}
+            {...{"prop:name": "prism-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44083,7 +44083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "prism-sharp"}
+            {...{"prop:name": "prism-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44123,7 +44123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pulse"}
+            {...{"prop:name": "pulse"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44163,7 +44163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pulse-outline"}
+            {...{"prop:name": "pulse-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44203,7 +44203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "pulse-sharp"}
+            {...{"prop:name": "pulse-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44243,7 +44243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "push"}
+            {...{"prop:name": "push"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44283,7 +44283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "push-outline"}
+            {...{"prop:name": "push-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44323,7 +44323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "push-sharp"}
+            {...{"prop:name": "push-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44363,7 +44363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "qr-code"}
+            {...{"prop:name": "qr-code"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44403,7 +44403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "qr-code-outline"}
+            {...{"prop:name": "qr-code-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44443,7 +44443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "qr-code-sharp"}
+            {...{"prop:name": "qr-code-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44483,7 +44483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio"}
+            {...{"prop:name": "radio"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44523,7 +44523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-off"}
+            {...{"prop:name": "radio-button-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44563,7 +44563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-off-outline"}
+            {...{"prop:name": "radio-button-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44603,7 +44603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-off-sharp"}
+            {...{"prop:name": "radio-button-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44643,7 +44643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-on"}
+            {...{"prop:name": "radio-button-on"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44683,7 +44683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-on-outline"}
+            {...{"prop:name": "radio-button-on-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44723,7 +44723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-button-on-sharp"}
+            {...{"prop:name": "radio-button-on-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44763,7 +44763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-outline"}
+            {...{"prop:name": "radio-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44803,7 +44803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "radio-sharp"}
+            {...{"prop:name": "radio-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44843,7 +44843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rainy"}
+            {...{"prop:name": "rainy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44883,7 +44883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rainy-outline"}
+            {...{"prop:name": "rainy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44923,7 +44923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rainy-sharp"}
+            {...{"prop:name": "rainy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -44963,7 +44963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reader"}
+            {...{"prop:name": "reader"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45003,7 +45003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reader-outline"}
+            {...{"prop:name": "reader-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45043,7 +45043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reader-sharp"}
+            {...{"prop:name": "reader-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45083,7 +45083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "receipt"}
+            {...{"prop:name": "receipt"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45123,7 +45123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "receipt-outline"}
+            {...{"prop:name": "receipt-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45163,7 +45163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "receipt-sharp"}
+            {...{"prop:name": "receipt-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45203,7 +45203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "recording"}
+            {...{"prop:name": "recording"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45243,7 +45243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "recording-outline"}
+            {...{"prop:name": "recording-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45283,7 +45283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "recording-sharp"}
+            {...{"prop:name": "recording-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45323,7 +45323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh"}
+            {...{"prop:name": "refresh"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45363,7 +45363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh-circle"}
+            {...{"prop:name": "refresh-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45403,7 +45403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh-circle-outline"}
+            {...{"prop:name": "refresh-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45443,7 +45443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh-circle-sharp"}
+            {...{"prop:name": "refresh-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45483,7 +45483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh-outline"}
+            {...{"prop:name": "refresh-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45523,7 +45523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "refresh-sharp"}
+            {...{"prop:name": "refresh-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45563,7 +45563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload"}
+            {...{"prop:name": "reload"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45603,7 +45603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload-circle"}
+            {...{"prop:name": "reload-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45643,7 +45643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload-circle-outline"}
+            {...{"prop:name": "reload-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45683,7 +45683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload-circle-sharp"}
+            {...{"prop:name": "reload-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45723,7 +45723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload-outline"}
+            {...{"prop:name": "reload-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45763,7 +45763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reload-sharp"}
+            {...{"prop:name": "reload-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45803,7 +45803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove"}
+            {...{"prop:name": "remove"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45843,7 +45843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove-circle"}
+            {...{"prop:name": "remove-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45883,7 +45883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove-circle-outline"}
+            {...{"prop:name": "remove-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45923,7 +45923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove-circle-sharp"}
+            {...{"prop:name": "remove-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -45963,7 +45963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove-outline"}
+            {...{"prop:name": "remove-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46003,7 +46003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "remove-sharp"}
+            {...{"prop:name": "remove-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46043,7 +46043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-four"}
+            {...{"prop:name": "reorder-four"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46083,7 +46083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-four-outline"}
+            {...{"prop:name": "reorder-four-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46123,7 +46123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-four-sharp"}
+            {...{"prop:name": "reorder-four-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46163,7 +46163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-three"}
+            {...{"prop:name": "reorder-three"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46203,7 +46203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-three-outline"}
+            {...{"prop:name": "reorder-three-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46243,7 +46243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-three-sharp"}
+            {...{"prop:name": "reorder-three-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46283,7 +46283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-two"}
+            {...{"prop:name": "reorder-two"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46323,7 +46323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-two-outline"}
+            {...{"prop:name": "reorder-two-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46363,7 +46363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "reorder-two-sharp"}
+            {...{"prop:name": "reorder-two-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46403,7 +46403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "repeat"}
+            {...{"prop:name": "repeat"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46443,7 +46443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "repeat-outline"}
+            {...{"prop:name": "repeat-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46483,7 +46483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "repeat-sharp"}
+            {...{"prop:name": "repeat-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46523,7 +46523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "resize"}
+            {...{"prop:name": "resize"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46563,7 +46563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "resize-outline"}
+            {...{"prop:name": "resize-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46603,7 +46603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "resize-sharp"}
+            {...{"prop:name": "resize-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46643,7 +46643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "restaurant"}
+            {...{"prop:name": "restaurant"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46683,7 +46683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "restaurant-outline"}
+            {...{"prop:name": "restaurant-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46723,7 +46723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "restaurant-sharp"}
+            {...{"prop:name": "restaurant-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46763,7 +46763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-back"}
+            {...{"prop:name": "return-down-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46803,7 +46803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-back-outline"}
+            {...{"prop:name": "return-down-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46843,7 +46843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-back-sharp"}
+            {...{"prop:name": "return-down-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46883,7 +46883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-forward"}
+            {...{"prop:name": "return-down-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46923,7 +46923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-forward-outline"}
+            {...{"prop:name": "return-down-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -46963,7 +46963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-down-forward-sharp"}
+            {...{"prop:name": "return-down-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47003,7 +47003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-back"}
+            {...{"prop:name": "return-up-back"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47043,7 +47043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-back-outline"}
+            {...{"prop:name": "return-up-back-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47083,7 +47083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-back-sharp"}
+            {...{"prop:name": "return-up-back-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47123,7 +47123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-forward"}
+            {...{"prop:name": "return-up-forward"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47163,7 +47163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-forward-outline"}
+            {...{"prop:name": "return-up-forward-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47203,7 +47203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "return-up-forward-sharp"}
+            {...{"prop:name": "return-up-forward-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47243,7 +47243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ribbon"}
+            {...{"prop:name": "ribbon"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47283,7 +47283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ribbon-outline"}
+            {...{"prop:name": "ribbon-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47323,7 +47323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ribbon-sharp"}
+            {...{"prop:name": "ribbon-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47363,7 +47363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rocket"}
+            {...{"prop:name": "rocket"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47403,7 +47403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rocket-outline"}
+            {...{"prop:name": "rocket-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47443,7 +47443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rocket-sharp"}
+            {...{"prop:name": "rocket-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47483,7 +47483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rose"}
+            {...{"prop:name": "rose"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47523,7 +47523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rose-outline"}
+            {...{"prop:name": "rose-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47563,7 +47563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "rose-sharp"}
+            {...{"prop:name": "rose-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47603,7 +47603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sad"}
+            {...{"prop:name": "sad"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47643,7 +47643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sad-outline"}
+            {...{"prop:name": "sad-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47683,7 +47683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sad-sharp"}
+            {...{"prop:name": "sad-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47723,7 +47723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "save"}
+            {...{"prop:name": "save"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47763,7 +47763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "save-outline"}
+            {...{"prop:name": "save-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47803,7 +47803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "save-sharp"}
+            {...{"prop:name": "save-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47843,7 +47843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scale"}
+            {...{"prop:name": "scale"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47883,7 +47883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scale-outline"}
+            {...{"prop:name": "scale-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47923,7 +47923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scale-sharp"}
+            {...{"prop:name": "scale-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -47963,7 +47963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan"}
+            {...{"prop:name": "scan"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48003,7 +48003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan-circle"}
+            {...{"prop:name": "scan-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48043,7 +48043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan-circle-outline"}
+            {...{"prop:name": "scan-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48083,7 +48083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan-circle-sharp"}
+            {...{"prop:name": "scan-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48123,7 +48123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan-outline"}
+            {...{"prop:name": "scan-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48163,7 +48163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "scan-sharp"}
+            {...{"prop:name": "scan-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48203,7 +48203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "school"}
+            {...{"prop:name": "school"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48243,7 +48243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "school-outline"}
+            {...{"prop:name": "school-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48283,7 +48283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "school-sharp"}
+            {...{"prop:name": "school-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48323,7 +48323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search"}
+            {...{"prop:name": "search"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48363,7 +48363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search-circle"}
+            {...{"prop:name": "search-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48403,7 +48403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search-circle-outline"}
+            {...{"prop:name": "search-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48443,7 +48443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search-circle-sharp"}
+            {...{"prop:name": "search-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48483,7 +48483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search-outline"}
+            {...{"prop:name": "search-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48523,7 +48523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "search-sharp"}
+            {...{"prop:name": "search-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48563,7 +48563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "send"}
+            {...{"prop:name": "send"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48603,7 +48603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "send-outline"}
+            {...{"prop:name": "send-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48643,7 +48643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "send-sharp"}
+            {...{"prop:name": "send-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48683,7 +48683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "server"}
+            {...{"prop:name": "server"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48723,7 +48723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "server-outline"}
+            {...{"prop:name": "server-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48763,7 +48763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "server-sharp"}
+            {...{"prop:name": "server-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48803,7 +48803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "settings"}
+            {...{"prop:name": "settings"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48843,7 +48843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "settings-outline"}
+            {...{"prop:name": "settings-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48883,7 +48883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "settings-sharp"}
+            {...{"prop:name": "settings-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48923,7 +48923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shapes"}
+            {...{"prop:name": "shapes"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -48963,7 +48963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shapes-outline"}
+            {...{"prop:name": "shapes-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49003,7 +49003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shapes-sharp"}
+            {...{"prop:name": "shapes-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49043,7 +49043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share"}
+            {...{"prop:name": "share"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49083,7 +49083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share-outline"}
+            {...{"prop:name": "share-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49123,7 +49123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share-sharp"}
+            {...{"prop:name": "share-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49163,7 +49163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share-social"}
+            {...{"prop:name": "share-social"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49203,7 +49203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share-social-outline"}
+            {...{"prop:name": "share-social-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49243,7 +49243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "share-social-sharp"}
+            {...{"prop:name": "share-social-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49283,7 +49283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield"}
+            {...{"prop:name": "shield"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49323,7 +49323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-checkmark"}
+            {...{"prop:name": "shield-checkmark"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49363,7 +49363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-checkmark-outline"}
+            {...{"prop:name": "shield-checkmark-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49403,7 +49403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-checkmark-sharp"}
+            {...{"prop:name": "shield-checkmark-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49443,7 +49443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-half"}
+            {...{"prop:name": "shield-half"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49483,7 +49483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-half-outline"}
+            {...{"prop:name": "shield-half-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49523,7 +49523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-half-sharp"}
+            {...{"prop:name": "shield-half-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49563,7 +49563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-outline"}
+            {...{"prop:name": "shield-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49603,7 +49603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shield-sharp"}
+            {...{"prop:name": "shield-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49643,7 +49643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shirt"}
+            {...{"prop:name": "shirt"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49683,7 +49683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shirt-outline"}
+            {...{"prop:name": "shirt-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49723,7 +49723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shirt-sharp"}
+            {...{"prop:name": "shirt-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49763,7 +49763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shuffle"}
+            {...{"prop:name": "shuffle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49803,7 +49803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shuffle-outline"}
+            {...{"prop:name": "shuffle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49843,7 +49843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "shuffle-sharp"}
+            {...{"prop:name": "shuffle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49883,7 +49883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "skull"}
+            {...{"prop:name": "skull"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49923,7 +49923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "skull-outline"}
+            {...{"prop:name": "skull-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -49963,7 +49963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "skull-sharp"}
+            {...{"prop:name": "skull-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50003,7 +50003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "snow"}
+            {...{"prop:name": "snow"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50043,7 +50043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "snow-outline"}
+            {...{"prop:name": "snow-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50083,7 +50083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "snow-sharp"}
+            {...{"prop:name": "snow-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50123,7 +50123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sparkles"}
+            {...{"prop:name": "sparkles"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50163,7 +50163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sparkles-outline"}
+            {...{"prop:name": "sparkles-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50203,7 +50203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sparkles-sharp"}
+            {...{"prop:name": "sparkles-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50243,7 +50243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "speedometer"}
+            {...{"prop:name": "speedometer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50283,7 +50283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "speedometer-outline"}
+            {...{"prop:name": "speedometer-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50323,7 +50323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "speedometer-sharp"}
+            {...{"prop:name": "speedometer-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50363,7 +50363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "square"}
+            {...{"prop:name": "square"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50403,7 +50403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "square-outline"}
+            {...{"prop:name": "square-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50443,7 +50443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "square-sharp"}
+            {...{"prop:name": "square-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50483,7 +50483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star"}
+            {...{"prop:name": "star"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50523,7 +50523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star-half"}
+            {...{"prop:name": "star-half"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50563,7 +50563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star-half-outline"}
+            {...{"prop:name": "star-half-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50603,7 +50603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star-half-sharp"}
+            {...{"prop:name": "star-half-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50643,7 +50643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star-outline"}
+            {...{"prop:name": "star-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50683,7 +50683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "star-sharp"}
+            {...{"prop:name": "star-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50723,7 +50723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stats-chart"}
+            {...{"prop:name": "stats-chart"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50763,7 +50763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stats-chart-outline"}
+            {...{"prop:name": "stats-chart-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50803,7 +50803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stats-chart-sharp"}
+            {...{"prop:name": "stats-chart-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50843,7 +50843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop"}
+            {...{"prop:name": "stop"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50883,7 +50883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop-circle"}
+            {...{"prop:name": "stop-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50923,7 +50923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop-circle-outline"}
+            {...{"prop:name": "stop-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -50963,7 +50963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop-circle-sharp"}
+            {...{"prop:name": "stop-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51003,7 +51003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop-outline"}
+            {...{"prop:name": "stop-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51043,7 +51043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stop-sharp"}
+            {...{"prop:name": "stop-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51083,7 +51083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stopwatch"}
+            {...{"prop:name": "stopwatch"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51123,7 +51123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stopwatch-outline"}
+            {...{"prop:name": "stopwatch-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51163,7 +51163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "stopwatch-sharp"}
+            {...{"prop:name": "stopwatch-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51203,7 +51203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "storefront"}
+            {...{"prop:name": "storefront"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51243,7 +51243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "storefront-outline"}
+            {...{"prop:name": "storefront-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51283,7 +51283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "storefront-sharp"}
+            {...{"prop:name": "storefront-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51323,7 +51323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "subway"}
+            {...{"prop:name": "subway"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51363,7 +51363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "subway-outline"}
+            {...{"prop:name": "subway-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51403,7 +51403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "subway-sharp"}
+            {...{"prop:name": "subway-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51443,7 +51443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sunny"}
+            {...{"prop:name": "sunny"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51483,7 +51483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sunny-outline"}
+            {...{"prop:name": "sunny-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51523,7 +51523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sunny-sharp"}
+            {...{"prop:name": "sunny-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51563,7 +51563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-horizontal"}
+            {...{"prop:name": "swap-horizontal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51603,7 +51603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-horizontal-outline"}
+            {...{"prop:name": "swap-horizontal-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51643,7 +51643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-horizontal-sharp"}
+            {...{"prop:name": "swap-horizontal-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51683,7 +51683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-vertical"}
+            {...{"prop:name": "swap-vertical"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51723,7 +51723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-vertical-outline"}
+            {...{"prop:name": "swap-vertical-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51763,7 +51763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "swap-vertical-sharp"}
+            {...{"prop:name": "swap-vertical-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51803,7 +51803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync"}
+            {...{"prop:name": "sync"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51843,7 +51843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync-circle"}
+            {...{"prop:name": "sync-circle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51883,7 +51883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync-circle-outline"}
+            {...{"prop:name": "sync-circle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51923,7 +51923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync-circle-sharp"}
+            {...{"prop:name": "sync-circle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -51963,7 +51963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync-outline"}
+            {...{"prop:name": "sync-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52003,7 +52003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "sync-sharp"}
+            {...{"prop:name": "sync-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52043,7 +52043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-landscape"}
+            {...{"prop:name": "tablet-landscape"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52083,7 +52083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-landscape-outline"}
+            {...{"prop:name": "tablet-landscape-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52123,7 +52123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-landscape-sharp"}
+            {...{"prop:name": "tablet-landscape-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52163,7 +52163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-portrait"}
+            {...{"prop:name": "tablet-portrait"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52203,7 +52203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-portrait-outline"}
+            {...{"prop:name": "tablet-portrait-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52243,7 +52243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tablet-portrait-sharp"}
+            {...{"prop:name": "tablet-portrait-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52283,7 +52283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "telescope"}
+            {...{"prop:name": "telescope"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52323,7 +52323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "telescope-outline"}
+            {...{"prop:name": "telescope-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52363,7 +52363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "telescope-sharp"}
+            {...{"prop:name": "telescope-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52403,7 +52403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tennisball"}
+            {...{"prop:name": "tennisball"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52443,7 +52443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tennisball-outline"}
+            {...{"prop:name": "tennisball-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52483,7 +52483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tennisball-sharp"}
+            {...{"prop:name": "tennisball-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52523,7 +52523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "terminal"}
+            {...{"prop:name": "terminal"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52563,7 +52563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "terminal-outline"}
+            {...{"prop:name": "terminal-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52603,7 +52603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "terminal-sharp"}
+            {...{"prop:name": "terminal-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52643,7 +52643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "text"}
+            {...{"prop:name": "text"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52683,7 +52683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "text-outline"}
+            {...{"prop:name": "text-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52723,7 +52723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "text-sharp"}
+            {...{"prop:name": "text-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52763,7 +52763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thermometer"}
+            {...{"prop:name": "thermometer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52803,7 +52803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thermometer-outline"}
+            {...{"prop:name": "thermometer-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52843,7 +52843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thermometer-sharp"}
+            {...{"prop:name": "thermometer-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52883,7 +52883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-down"}
+            {...{"prop:name": "thumbs-down"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52923,7 +52923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-down-outline"}
+            {...{"prop:name": "thumbs-down-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -52963,7 +52963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-down-sharp"}
+            {...{"prop:name": "thumbs-down-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53003,7 +53003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-up"}
+            {...{"prop:name": "thumbs-up"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53043,7 +53043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-up-outline"}
+            {...{"prop:name": "thumbs-up-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53083,7 +53083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thumbs-up-sharp"}
+            {...{"prop:name": "thumbs-up-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53123,7 +53123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thunderstorm"}
+            {...{"prop:name": "thunderstorm"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53163,7 +53163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thunderstorm-outline"}
+            {...{"prop:name": "thunderstorm-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53203,7 +53203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "thunderstorm-sharp"}
+            {...{"prop:name": "thunderstorm-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53243,7 +53243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ticket"}
+            {...{"prop:name": "ticket"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53283,7 +53283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ticket-outline"}
+            {...{"prop:name": "ticket-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53323,7 +53323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "ticket-sharp"}
+            {...{"prop:name": "ticket-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53363,7 +53363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "time"}
+            {...{"prop:name": "time"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53403,7 +53403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "time-outline"}
+            {...{"prop:name": "time-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53443,7 +53443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "time-sharp"}
+            {...{"prop:name": "time-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53483,7 +53483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "timer"}
+            {...{"prop:name": "timer"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53523,7 +53523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "timer-outline"}
+            {...{"prop:name": "timer-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53563,7 +53563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "timer-sharp"}
+            {...{"prop:name": "timer-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53603,7 +53603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "today"}
+            {...{"prop:name": "today"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53643,7 +53643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "today-outline"}
+            {...{"prop:name": "today-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53683,7 +53683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "today-sharp"}
+            {...{"prop:name": "today-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53723,7 +53723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "toggle"}
+            {...{"prop:name": "toggle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53763,7 +53763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "toggle-outline"}
+            {...{"prop:name": "toggle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53803,7 +53803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "toggle-sharp"}
+            {...{"prop:name": "toggle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53843,7 +53843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trail-sign"}
+            {...{"prop:name": "trail-sign"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53883,7 +53883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trail-sign-outline"}
+            {...{"prop:name": "trail-sign-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53923,7 +53923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trail-sign-sharp"}
+            {...{"prop:name": "trail-sign-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -53963,7 +53963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "train"}
+            {...{"prop:name": "train"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54003,7 +54003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "train-outline"}
+            {...{"prop:name": "train-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54043,7 +54043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "train-sharp"}
+            {...{"prop:name": "train-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54083,7 +54083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "transgender"}
+            {...{"prop:name": "transgender"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54123,7 +54123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "transgender-outline"}
+            {...{"prop:name": "transgender-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54163,7 +54163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "transgender-sharp"}
+            {...{"prop:name": "transgender-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54203,7 +54203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash"}
+            {...{"prop:name": "trash"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54243,7 +54243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash-bin"}
+            {...{"prop:name": "trash-bin"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54283,7 +54283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash-bin-outline"}
+            {...{"prop:name": "trash-bin-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54323,7 +54323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash-bin-sharp"}
+            {...{"prop:name": "trash-bin-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54363,7 +54363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash-outline"}
+            {...{"prop:name": "trash-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54403,7 +54403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trash-sharp"}
+            {...{"prop:name": "trash-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54443,7 +54443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-down"}
+            {...{"prop:name": "trending-down"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54483,7 +54483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-down-outline"}
+            {...{"prop:name": "trending-down-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54523,7 +54523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-down-sharp"}
+            {...{"prop:name": "trending-down-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54563,7 +54563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-up"}
+            {...{"prop:name": "trending-up"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54603,7 +54603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-up-outline"}
+            {...{"prop:name": "trending-up-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54643,7 +54643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trending-up-sharp"}
+            {...{"prop:name": "trending-up-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54683,7 +54683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "triangle"}
+            {...{"prop:name": "triangle"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54723,7 +54723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "triangle-outline"}
+            {...{"prop:name": "triangle-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54763,7 +54763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "triangle-sharp"}
+            {...{"prop:name": "triangle-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54803,7 +54803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trophy"}
+            {...{"prop:name": "trophy"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54843,7 +54843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trophy-outline"}
+            {...{"prop:name": "trophy-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54883,7 +54883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "trophy-sharp"}
+            {...{"prop:name": "trophy-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54923,7 +54923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tv"}
+            {...{"prop:name": "tv"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -54963,7 +54963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tv-outline"}
+            {...{"prop:name": "tv-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55003,7 +55003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "tv-sharp"}
+            {...{"prop:name": "tv-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55043,7 +55043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "umbrella"}
+            {...{"prop:name": "umbrella"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55083,7 +55083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "umbrella-outline"}
+            {...{"prop:name": "umbrella-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55123,7 +55123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "umbrella-sharp"}
+            {...{"prop:name": "umbrella-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55163,7 +55163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "unlink"}
+            {...{"prop:name": "unlink"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55203,7 +55203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "unlink-outline"}
+            {...{"prop:name": "unlink-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55243,7 +55243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "unlink-sharp"}
+            {...{"prop:name": "unlink-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55283,7 +55283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam"}
+            {...{"prop:name": "videocam"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55323,7 +55323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam-off"}
+            {...{"prop:name": "videocam-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55363,7 +55363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam-off-outline"}
+            {...{"prop:name": "videocam-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55403,7 +55403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam-off-sharp"}
+            {...{"prop:name": "videocam-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55443,7 +55443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam-outline"}
+            {...{"prop:name": "videocam-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55483,7 +55483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "videocam-sharp"}
+            {...{"prop:name": "videocam-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55523,7 +55523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-high"}
+            {...{"prop:name": "volume-high"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55563,7 +55563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-high-outline"}
+            {...{"prop:name": "volume-high-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55603,7 +55603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-high-sharp"}
+            {...{"prop:name": "volume-high-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55643,7 +55643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-low"}
+            {...{"prop:name": "volume-low"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55683,7 +55683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-low-outline"}
+            {...{"prop:name": "volume-low-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55723,7 +55723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-low-sharp"}
+            {...{"prop:name": "volume-low-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55763,7 +55763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-medium"}
+            {...{"prop:name": "volume-medium"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55803,7 +55803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-medium-outline"}
+            {...{"prop:name": "volume-medium-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55843,7 +55843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-medium-sharp"}
+            {...{"prop:name": "volume-medium-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55883,7 +55883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-mute"}
+            {...{"prop:name": "volume-mute"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55923,7 +55923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-mute-outline"}
+            {...{"prop:name": "volume-mute-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -55963,7 +55963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-mute-sharp"}
+            {...{"prop:name": "volume-mute-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56003,7 +56003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-off"}
+            {...{"prop:name": "volume-off"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56043,7 +56043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-off-outline"}
+            {...{"prop:name": "volume-off-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56083,7 +56083,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "volume-off-sharp"}
+            {...{"prop:name": "volume-off-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56123,7 +56123,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "walk"}
+            {...{"prop:name": "walk"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56163,7 +56163,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "walk-outline"}
+            {...{"prop:name": "walk-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56203,7 +56203,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "walk-sharp"}
+            {...{"prop:name": "walk-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56243,7 +56243,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wallet"}
+            {...{"prop:name": "wallet"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56283,7 +56283,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wallet-outline"}
+            {...{"prop:name": "wallet-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56323,7 +56323,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wallet-sharp"}
+            {...{"prop:name": "wallet-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56363,7 +56363,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "warning"}
+            {...{"prop:name": "warning"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56403,7 +56403,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "warning-outline"}
+            {...{"prop:name": "warning-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56443,7 +56443,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "warning-sharp"}
+            {...{"prop:name": "warning-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56483,7 +56483,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "watch"}
+            {...{"prop:name": "watch"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56523,7 +56523,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "watch-outline"}
+            {...{"prop:name": "watch-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56563,7 +56563,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "watch-sharp"}
+            {...{"prop:name": "watch-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56603,7 +56603,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "water"}
+            {...{"prop:name": "water"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56643,7 +56643,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "water-outline"}
+            {...{"prop:name": "water-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56683,7 +56683,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "water-sharp"}
+            {...{"prop:name": "water-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56723,7 +56723,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wifi"}
+            {...{"prop:name": "wifi"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56763,7 +56763,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wifi-outline"}
+            {...{"prop:name": "wifi-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56803,7 +56803,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wifi-sharp"}
+            {...{"prop:name": "wifi-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56843,7 +56843,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wine"}
+            {...{"prop:name": "wine"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56883,7 +56883,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wine-outline"}
+            {...{"prop:name": "wine-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56923,7 +56923,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "wine-sharp"}
+            {...{"prop:name": "wine-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -56963,7 +56963,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "woman"}
+            {...{"prop:name": "woman"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -57003,7 +57003,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "woman-outline"}
+            {...{"prop:name": "woman-outline"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
@@ -57043,7 +57043,7 @@ type Icon =
             let classListObj = state.ClassList
             emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ion-icon
-            {"prop:name": "woman-sharp"}
+            {...{"prop:name": "woman-sharp"}}
             {...($0 !== undefined ? {"prop:color": $0} : {})}
             {...($1 !== undefined ? {"prop:size": $1} : {})}
             {...($2 !== undefined ? {"slot": $2} : {})}
