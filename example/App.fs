@@ -263,7 +263,7 @@ let HtmlElementsPage () =
                 h4 () { "Form State (reactive):" }
                 pre () {
                     code () {
-                        $"Name: {formData().name}\nEmail: {formData().email}"
+                        fun () -> $"Name: {formData().name}\nEmail: {formData().email}"
                     }
                 }
             }
@@ -331,7 +331,7 @@ let SolidApiPage () =
             }
             Ion.cardContent () {
                 Ion.item () {
-                    Ion.label () { $"Count: {count()}" }
+                    Ion.label () { fun () -> $"Count: {count()}" }
                 }
                 Ion.buttons () {
                     Ion.button (color = IonColor.Primary, onClick = fun _ -> setCount (count() + 1)) {
@@ -358,21 +358,19 @@ let SolidApiPage () =
                 Ion.list () {
                     Ion.item () {
                         Ion.label () { "Original" }
-                        Ion.note (slot = "end") { $"{count()}" }
+                        Ion.note (slot = "end") { fun () -> $"{count()}" }
                     }
                     Ion.item () {
                         Ion.label () { "Doubled" }
-                        Ion.note (slot = "end") { $"{doubled()}" }
+                        Ion.note (slot = "end") { fun () -> $"{doubled()}" }
                     }
                     Ion.item () {
                         Ion.label () { "Squared" }
-                        Ion.note (slot = "end") { $"{squared()}" }
+                        Ion.note (slot = "end") { fun () -> $"{squared()}" }
                     }
                     Ion.item () {
                         Ion.label () { "Is Even?" }
-                        Ion.note (slot = "end", color = if isEven() then IonColor.Success else IonColor.Danger) { 
-                            if isEven() then "Yes" else "No"
-                        }
+                        Ion.note (slot = "end") { fun () -> if isEven() then "Yes" else "No" }
                     }
                 }
             }
@@ -458,8 +456,8 @@ let SolidApiPage () =
             }
             Ion.cardContent () {
                 Ion.item () {
-                    Ion.label () { $"Batch Count: {batchCount()}" }
-                    Ion.note (slot = "end") { batchValue() }
+                    Ion.label () { fun () -> $"Batch Count: {batchCount()}" }
+                    Ion.note (slot = "end") { batchValue }
                 }
                 Ion.button (
                     color = IonColor.Primary,
@@ -663,7 +661,7 @@ let FormsPage () =
             Ion.cardContent () {
                 pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px;") {
                     code () {
-                        $"""{{
+                        fun () -> $"""{{
   name: "{name()}" ({if nameValid() then "valid" else "invalid"})
   email: "{email()}" ({if emailValid() then "valid" else "invalid"})
   password: "{"*" |> String.replicate (password().Length)}" ({if passwordValid() then "valid" else "invalid"})
@@ -842,7 +840,7 @@ let DataDisplayPage () =
         Ion.card () {
             Ion.cardHeader () {
                 Ion.cardTitle () { "Users" }
-                Ion.cardSubtitle () { $"{filteredUsers().Length} of {users.Length} shown" }
+                Ion.cardSubtitle () { fun () -> $"{filteredUsers().Length} of {users.Length} shown" }
             }
             Ion.cardContent () {
                 Ion.list () {
@@ -976,7 +974,7 @@ let App () =
                         }
                     }
                 }
-                Ion.title () { pageTitle() }
+                Ion.title () { pageTitle }
             }
         }
         
