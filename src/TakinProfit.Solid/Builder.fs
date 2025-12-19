@@ -71,6 +71,12 @@ type ElementBuilder(render: BuilderState -> JSX.Element) =
     member _.Yield(accessor: unit -> float) : BuilderState = 
         { BuilderState.empty with Children = [ unbox<JSX.Element> accessor ] }
 
+    /// Yield another ElementBuilder as a child (runs it to get JSX.Element)
+    member this.Yield(builder: ElementBuilder) : BuilderState = 
+        // Run the child builder with empty state to get its JSX.Element
+        let childElement = builder.Run(fun () -> BuilderState.empty)
+        { BuilderState.empty with Children = [ childElement ] }
+
     /// Yield multiple children from a sequence
     member _.YieldFrom(xs: JSX.Element list) : BuilderState = 
         { BuilderState.empty with Children = xs }

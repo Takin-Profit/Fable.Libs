@@ -51,38 +51,48 @@ let HomePage (navigate: Page -> unit) =
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate HtmlElements) {
+                Ionicon.codeSlash (slot = "start", color = IonColor.Primary)
                 Ion.label () { 
                     Html.h3 () { "Raw HTML Elements" }
                     Html.p () { "Forms, tables, semantic HTML" }
                 }
+                Ionicon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate SolidApi) {
+                Ionicon.flash (slot = "start", color = IonColor.Warning)
                 Ion.label () {
                     Html.h3 () { "Solid.js API" }
                     Html.p () { "Signals, effects, memos, For, Show, Switch" }
                 }
+                Ionicon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate Forms) {
+                Ionicon.clipboard (slot = "start", color = IonColor.Success)
                 Ion.label () {
                     Html.h3 () { "Form Handling" }
                     Html.p () { "Validation, two-way binding" }
                 }
+                Ionicon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate Modals) {
+                Ionicon.layersOutline (slot = "start", color = IonColor.Tertiary)
                 Ion.label () {
                     Html.h3 () { "Modals & Overlays" }
                     Html.p () { "Modal, popover, action sheet, toast" }
                 }
+                Ionicon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate DataDisplay) {
+                Ionicon.gridOutline (slot = "start", color = IonColor.Secondary)
                 Ion.label () {
                     Html.h3 () { "Data Display" }
                     Html.p () { "Lists, cards, search filtering" }
                 }
+                Ionicon.chevronForward (slot = "end")
             }
         }
     }
@@ -322,13 +332,14 @@ let SolidApiPage () =
                 }
                 Ion.buttons () {
                     Ion.button (color = IonColor.Primary, onClick = fun _ -> setCount (count() + 1)) {
-                        "+"
+                        Ionicon.add ()
                     }
                     Ion.button (color = IonColor.Danger, onClick = fun _ -> setCount (count() - 1)) {
-                        "-"
+                        Ionicon.remove ()
                     }
                     Ion.button (color = IonColor.Medium, onClick = fun _ -> setCount 0) {
-                        "Reset"
+                        Ionicon.refreshOutline ()
+                        " Reset"
                     }
                 }
             }
@@ -397,7 +408,8 @@ let SolidApiPage () =
                             let newId = (items() |> Array.length) + 1
                             setItems (Array.append (items()) [| { Id = newId; Text = $"New task {newId}"; Done = false } |])
                     ) {
-                        "Add"
+                        Ionicon.addCircle ()
+                        " Add"
                     }
                     Ion.button (
                         color = IonColor.Danger,
@@ -406,7 +418,8 @@ let SolidApiPage () =
                             if current.Length > 0 then
                                 setItems (Array.take (current.Length - 1) current)
                     ) {
-                        "Remove"
+                        Ionicon.removeCircle ()
+                        " Remove"
                     }
                 }
                 
@@ -470,10 +483,12 @@ let SolidApiPage () =
                 Solid.Show(
                     ``when`` = isEven,
                     fallback = Ion.chip (color = IonColor.Danger) {
+                        Ionicon.closeCircle ()
                         Ion.label () { "Odd number" }
                     }
                 ) {
                     Ion.chip (color = IonColor.Success) {
+                        Ionicon.checkmarkCircle ()
                         Ion.label () { "Even number" }
                     }
                 }
@@ -631,7 +646,8 @@ let FormsPage () =
                     disabled = not (formValid()),
                     onClick = fun _ -> console.log($"Form submitted: {name()}, {email()}")
                 ) {
-                    "Submit"
+                    Ionicon.send ()
+                    " Submit"
                 }
             }
         }
@@ -681,14 +697,17 @@ let ModalsPage () =
             Ion.cardContent () {
                 Ion.list () {
                     Ion.item (button = true, onClick = fun _ -> setShowModal true) {
+                        Ionicon.albumsOutline (slot = "start", color = IonColor.Primary)
                         Ion.label () { "Open Modal" }
                     }
                     
                     Ion.item (button = true, onClick = fun _ -> setShowActionSheet true) {
+                        Ionicon.listOutline (slot = "start", color = IonColor.Secondary)
                         Ion.label () { "Open Action Sheet" }
                     }
                     
                     Ion.item (button = true, onClick = fun _ -> setShowAlert true) {
+                        Ionicon.alertCircleOutline (slot = "start", color = IonColor.Warning)
                         Ion.label () { "Show Alert" }
                     }
                     
@@ -696,6 +715,7 @@ let ModalsPage () =
                         setToastMessage "Operation completed successfully!"
                         setShowToast true
                     ) {
+                        Ionicon.chatbubbleOutline (slot = "start", color = IonColor.Success)
                         Ion.label () { "Show Toast" }
                     }
                     
@@ -704,6 +724,7 @@ let ModalsPage () =
                         // Auto-hide after 2 seconds
                         window.setTimeout((fun () -> setShowLoading false), 2000) |> ignore
                     ) {
+                        Ionicon.hourglassOutline (slot = "start", color = IonColor.Tertiary)
                         Ion.label () { "Show Loading (2s)" }
                     }
                 }
@@ -717,7 +738,8 @@ let ModalsPage () =
                     Ion.title () { "Example Modal" }
                     Ion.buttons (slot = "end") {
                         Ion.button (onClick = fun _ -> setShowModal false) {
-                            "Close"
+                            Ionicon.close ()
+                            " Close"
                         }
                     }
                 }
@@ -743,7 +765,8 @@ let ModalsPage () =
                     color = IonColor.Primary,
                     onClick = fun _ -> setShowModal false
                 ) {
-                    "Confirm Selection"
+                    Ionicon.checkmark ()
+                    " Confirm Selection"
                 }
             }
         }
@@ -855,6 +878,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Primary) {
                                 Ion.cardHeader () {
+                                    Ionicon.rocketOutline (size = "large")
                                     Ion.cardTitle () { "Fast" }
                                 }
                                 Ion.cardContent () {
@@ -865,6 +889,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Secondary) {
                                 Ion.cardHeader () {
+                                    Ionicon.shieldCheckmarkOutline (size = "large")
                                     Ion.cardTitle () { "Type-Safe" }
                                 }
                                 Ion.cardContent () {
@@ -875,6 +900,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Tertiary) {
                                 Ion.cardHeader () {
+                                    Ionicon.phonePortraitOutline (size = "large")
                                     Ion.cardTitle () { "Cross-Platform" }
                                 }
                                 Ion.cardContent () {
@@ -943,7 +969,7 @@ let App () =
                 Solid.Show(``when`` = showBackButton) {
                     Ion.buttons (slot = "start") {
                         Ion.button (onClick = fun _ -> setCurrentPage Home) {
-                            "Back"
+                            Ionicon.arrowBack (slot = "icon-only")
                         }
                     }
                 }

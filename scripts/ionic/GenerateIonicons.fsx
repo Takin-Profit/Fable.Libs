@@ -12,7 +12,7 @@ open System.Text.Json
 type IconEntry = { name: string; tags: string array }
 type IconsFile = { icons: IconEntry array }
 
-let nl = Environment.NewLine
+let tripleQuote = "\"\"\""
 
 /// Convert kebab-case to PascalCase
 let toPascalCase (name: string) =
@@ -48,92 +48,96 @@ let generateIconMethod (iconName: string) =
     let pascalName = toPascalCase iconName
     let methodName = escapeName (Char.ToLower(pascalName.[0]).ToString() + pascalName.Substring(1))
     
-    $"""    /// <summary>Ionicon: {iconName}</summary>
-    static member {methodName} (
-            ?color: IonColor,
-            ?size: string,
-            ?slot: string,
-            ?class': string,
-            ?style: string,
-            ?id: string,
-            ?ariaLabel: string,
-            ?ariaHidden: bool,
-            ?onClick: Browser.Types.MouseEvent -> unit,
-            ?ref': Browser.Types.Element -> unit
-        ) =
-        ElementBuilder(fun state ->
-            let c = frag state.Children
-            let directivesObj = directivesToObj state.Directives
-            let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
-            let boolAttrsObj = boolAttrsToObj state.BoolAttrs
-            let classListObj = state.ClassList
-            emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) \"\"\"(() => {{
-        return <ion-icon
-            {{"prop:name": "{iconName}"}}
-            {{...($0 !== undefined ? {{"prop:color": $0}} : {{}})}}
-            {{...($1 !== undefined ? {{"prop:size": $1}} : {{}})}}
-            {{...($2 !== undefined ? {{"slot": $2}} : {{}})}}
-            {{...($3 !== undefined ? {{"class": $3}} : {{}})}}
-            {{...($4 !== undefined ? {{"style": $4}} : {{}})}}
-            {{...($5 !== undefined ? {{"id": $5}} : {{}})}}
-            {{...($6 !== undefined ? {{"aria-label": $6}} : {{}})}}
-            {{...($7 !== undefined ? {{"aria-hidden": $7}} : {{}})}}
-            {{...($8 !== undefined ? {{"on:click": $8}} : {{}})}}
-            {{...($9 !== undefined ? {{"ref": $9}} : {{}})}}
-            {{...$11}}
-            {{...$12}}
-            {{...$13}}
-            classList={{$14}}
-        >{{$10}}</ion-icon>
-    }})()\"\"\"
-        )
-"""
+    let jsxTemplate = 
+        "(() => {\n" +
+        "        return <ion-icon\n" +
+        "            {\"prop:name\": \"" + iconName + "\"}\n" +
+        "            {...($0 !== undefined ? {\"prop:color\": $0} : {})}\n" +
+        "            {...($1 !== undefined ? {\"prop:size\": $1} : {})}\n" +
+        "            {...($2 !== undefined ? {\"slot\": $2} : {})}\n" +
+        "            {...($3 !== undefined ? {\"class\": $3} : {})}\n" +
+        "            {...($4 !== undefined ? {\"style\": $4} : {})}\n" +
+        "            {...($5 !== undefined ? {\"id\": $5} : {})}\n" +
+        "            {...($6 !== undefined ? {\"aria-label\": $6} : {})}\n" +
+        "            {...($7 !== undefined ? {\"aria-hidden\": $7} : {})}\n" +
+        "            {...($8 !== undefined ? {\"on:click\": $8} : {})}\n" +
+        "            {...($9 !== undefined ? {\"ref\": $9} : {})}\n" +
+        "            {...$11}\n" +
+        "            {...$12}\n" +
+        "            {...$13}\n" +
+        "            classList={$14}\n" +
+        "        >{$10}</ion-icon>\n" +
+        "    })()"
 
-/// Generate the Ion.icon general-purpose method (for custom icons or src)
+    "    /// <summary>Ionicon: " + iconName + "</summary>\n" +
+    "    static member " + methodName + " (\n" +
+    "            ?color: IonColor,\n" +
+    "            ?size: string,\n" +
+    "            ?slot: string,\n" +
+    "            ?class': string,\n" +
+    "            ?style: string,\n" +
+    "            ?id: string,\n" +
+    "            ?ariaLabel: string,\n" +
+    "            ?ariaHidden: bool,\n" +
+    "            ?onClick: Browser.Types.MouseEvent -> unit,\n" +
+    "            ?ref': Browser.Types.Element -> unit\n" +
+    "        ) =\n" +
+    "        ElementBuilder(fun state ->\n" +
+    "            let c = frag state.Children\n" +
+    "            let directivesObj = directivesToObj state.Directives\n" +
+    "            let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs\n" +
+    "            let boolAttrsObj = boolAttrsToObj state.BoolAttrs\n" +
+    "            let classListObj = state.ClassList\n" +
+    "            emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) " + tripleQuote + jsxTemplate + tripleQuote + "\n" +
+    "        )\n"
+
+/// Generate the Ionicon.icon general-purpose method (for custom icons or src)
 let generateGeneralIconMethod () =
-    """    /// <summary>General-purpose icon component. Use for custom icons or when you need to specify the name dynamically.</summary>
-    static member icon (
-            ?name: string,
-            ?src: string,
-            ?color: IonColor,
-            ?size: string,
-            ?slot: string,
-            ?class': string,
-            ?style: string,
-            ?id: string,
-            ?ariaLabel: string,
-            ?ariaHidden: bool,
-            ?onClick: Browser.Types.MouseEvent -> unit,
-            ?ref': Browser.Types.Element -> unit
-        ) =
-        ElementBuilder(fun state ->
-            let c = frag state.Children
-            let directivesObj = directivesToObj state.Directives
-            let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
-            let boolAttrsObj = boolAttrsToObj state.BoolAttrs
-            let classListObj = state.ClassList
-            emitJsExpr (name, src, color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) \"\"\"(() => {
-        return <ion-icon
-            {...($0 !== undefined ? {"prop:name": $0} : {})}
-            {...($1 !== undefined ? {"prop:src": $1} : {})}
-            {...($2 !== undefined ? {"prop:color": $2} : {})}
-            {...($3 !== undefined ? {"prop:size": $3} : {})}
-            {...($4 !== undefined ? {"slot": $4} : {})}
-            {...($5 !== undefined ? {"class": $5} : {})}
-            {...($6 !== undefined ? {"style": $6} : {})}
-            {...($7 !== undefined ? {"id": $7} : {})}
-            {...($8 !== undefined ? {"aria-label": $8} : {})}
-            {...($9 !== undefined ? {"aria-hidden": $9} : {})}
-            {...($10 !== undefined ? {"on:click": $10} : {})}
-            {...($11 !== undefined ? {"ref": $11} : {})}
-            {...$13}
-            {...$14}
-            {...$15}
-            classList={$16}
-        >{$12}</ion-icon>
-    })()\"\"\"
-        )
-"""
+    let jsxTemplate = 
+        "(() => {\n" +
+        "        return <ion-icon\n" +
+        "            {...($0 !== undefined ? {\"prop:name\": $0} : {})}\n" +
+        "            {...($1 !== undefined ? {\"prop:src\": $1} : {})}\n" +
+        "            {...($2 !== undefined ? {\"prop:color\": $2} : {})}\n" +
+        "            {...($3 !== undefined ? {\"prop:size\": $3} : {})}\n" +
+        "            {...($4 !== undefined ? {\"slot\": $4} : {})}\n" +
+        "            {...($5 !== undefined ? {\"class\": $5} : {})}\n" +
+        "            {...($6 !== undefined ? {\"style\": $6} : {})}\n" +
+        "            {...($7 !== undefined ? {\"id\": $7} : {})}\n" +
+        "            {...($8 !== undefined ? {\"aria-label\": $8} : {})}\n" +
+        "            {...($9 !== undefined ? {\"aria-hidden\": $9} : {})}\n" +
+        "            {...($10 !== undefined ? {\"on:click\": $10} : {})}\n" +
+        "            {...($11 !== undefined ? {\"ref\": $11} : {})}\n" +
+        "            {...$13}\n" +
+        "            {...$14}\n" +
+        "            {...$15}\n" +
+        "            classList={$16}\n" +
+        "        >{$12}</ion-icon>\n" +
+        "    })()"
+
+    "    /// <summary>General-purpose icon component. Use for custom icons or when you need to specify the name dynamically.</summary>\n" +
+    "    static member icon (\n" +
+    "            ?name: string,\n" +
+    "            ?src: string,\n" +
+    "            ?color: IonColor,\n" +
+    "            ?size: string,\n" +
+    "            ?slot: string,\n" +
+    "            ?class': string,\n" +
+    "            ?style: string,\n" +
+    "            ?id: string,\n" +
+    "            ?ariaLabel: string,\n" +
+    "            ?ariaHidden: bool,\n" +
+    "            ?onClick: Browser.Types.MouseEvent -> unit,\n" +
+    "            ?ref': Browser.Types.Element -> unit\n" +
+    "        ) =\n" +
+    "        ElementBuilder(fun state ->\n" +
+    "            let c = frag state.Children\n" +
+    "            let directivesObj = directivesToObj state.Directives\n" +
+    "            let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs\n" +
+    "            let boolAttrsObj = boolAttrsToObj state.BoolAttrs\n" +
+    "            let classListObj = state.ClassList\n" +
+    "            emitJsExpr (name, src, color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) " + tripleQuote + jsxTemplate + tripleQuote + "\n" +
+    "        )\n"
 
 let generateIonicons () =
     let json = File.ReadAllText(".ionic_docs/api/icons.json")
@@ -144,7 +148,7 @@ let generateIonicons () =
     // File header
     sb.AppendLine("// Auto-generated Ionicon component builders") |> ignore
     sb.AppendLine("// Do not edit manually - run: dotnet fsi scripts/ionic/GenerateIonicons.fsx") |> ignore
-    sb.AppendLine(sprintf "// Generated: %s" (DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"))) |> ignore
+    sb.AppendLine("// Generated: " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")) |> ignore
     sb.AppendLine("") |> ignore
     sb.AppendLine("namespace TakinProfit.Solid.Ionic") |> ignore
     sb.AppendLine("") |> ignore
@@ -157,15 +161,15 @@ let generateIonicons () =
     sb.AppendLine("// IONICON NAME CONSTANTS") |> ignore
     sb.AppendLine("// ============================================================================") |> ignore
     sb.AppendLine("") |> ignore
-    sb.AppendLine("/// Icon name constants for use with Ion.icon component") |> ignore
+    sb.AppendLine("/// Icon name constants for use with Ionicon.icon component") |> ignore
     sb.AppendLine("[<RequireQualifiedAccess>]") |> ignore
     sb.AppendLine("module IconName =") |> ignore
     
     // Generate name constants
     for icon in icons.icons do
         let fsharpName = toPascalCase icon.name
-        sb.AppendLine($"    [<Literal>]") |> ignore
-        sb.AppendLine($"    let {fsharpName} = \"{icon.name}\"") |> ignore
+        sb.AppendLine("    [<Literal>]") |> ignore
+        sb.AppendLine("    let " + fsharpName + " = \"" + icon.name + "\"") |> ignore
     
     sb.AppendLine("") |> ignore
     sb.AppendLine("// ============================================================================") |> ignore
@@ -186,7 +190,7 @@ let generateIonicons () =
         sb.AppendLine("") |> ignore
 
     File.WriteAllText("src/TakinProfit.Solid.Ionic/Ionicons.g.fs", sb.ToString())
-    printfn $"Generated Ionicon type with {icons.icons.Length} icon components + general icon method"
-    printfn $"Also generated IconName module with {icons.icons.Length} name constants"
+    printfn "Generated Ionicon type with %d icon components + general icon method" icons.icons.Length
+    printfn "Also generated IconName module with %d name constants" icons.icons.Length
 
 generateIonicons ()
