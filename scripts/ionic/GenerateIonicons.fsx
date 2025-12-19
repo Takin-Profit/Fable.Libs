@@ -91,7 +91,7 @@ let generateIconMethod (iconName: string) =
     "            emitJsExpr (color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) " + tripleQuote + jsxTemplate + tripleQuote + "\n" +
     "        )\n"
 
-/// Generate the Ionicon.icon general-purpose method (for custom icons or src)
+/// Generate the general-purpose icon method (for custom icons or src)
 let generateGeneralIconMethod () =
     let jsxTemplate = 
         "(() => {\n" +
@@ -116,7 +116,7 @@ let generateGeneralIconMethod () =
         "    })()"
 
     "    /// <summary>General-purpose icon component. Use for custom icons or when you need to specify the name dynamically.</summary>\n" +
-    "    static member icon (\n" +
+    "    static member custom (\n" +
     "            ?name: string,\n" +
     "            ?src: string,\n" +
     "            ?color: IonColor,\n" +
@@ -161,7 +161,7 @@ let generateIonicons () =
     sb.AppendLine("// IONICON NAME CONSTANTS") |> ignore
     sb.AppendLine("// ============================================================================") |> ignore
     sb.AppendLine("") |> ignore
-    sb.AppendLine("/// Icon name constants for use with Ionicon.icon component") |> ignore
+    sb.AppendLine("/// Icon name constants for use with Icon.custom component") |> ignore
     sb.AppendLine("[<RequireQualifiedAccess>]") |> ignore
     sb.AppendLine("module IconName =") |> ignore
     
@@ -177,8 +177,9 @@ let generateIonicons () =
     sb.AppendLine("// ============================================================================") |> ignore
     sb.AppendLine("") |> ignore
     sb.AppendLine("/// Ionicon components - each method renders an ion-icon with the specified name.") |> ignore
+    sb.AppendLine("/// Usage: Icon.home(), Icon.add(), Icon.custom(name = \"my-icon\")") |> ignore
     sb.AppendLine("/// Props: color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref'") |> ignore
-    sb.AppendLine("type Ionicon =") |> ignore
+    sb.AppendLine("type Icon =") |> ignore
     
     // Generate general icon method first
     sb.Append(generateGeneralIconMethod()) |> ignore
@@ -190,7 +191,7 @@ let generateIonicons () =
         sb.AppendLine("") |> ignore
 
     File.WriteAllText("src/TakinProfit.Solid.Ionic/Ionicons.g.fs", sb.ToString())
-    printfn "Generated Ionicon type with %d icon components + general icon method" icons.icons.Length
+    printfn "Generated Icon type with %d icon components + custom method" icons.icons.Length
     printfn "Also generated IconName module with %d name constants" icons.icons.Length
 
 generateIonicons ()

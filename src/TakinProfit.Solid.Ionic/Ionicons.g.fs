@@ -1,6 +1,6 @@
 // Auto-generated Ionicon component builders
 // Do not edit manually - run: dotnet fsi scripts/ionic/GenerateIonicons.fsx
-// Generated: 2025-12-18 19:26:17
+// Generated: 2025-12-18 22:24:58
 
 namespace TakinProfit.Solid.Ionic
 
@@ -13,7 +13,7 @@ open TakinProfit.Solid
 // IONICON NAME CONSTANTS
 // ============================================================================
 
-/// Icon name constants for use with Ionicon.icon component
+/// Icon name constants for use with Icon.custom component
 [<RequireQualifiedAccess>]
 module IconName =
     [<Literal>]
@@ -2736,10 +2736,11 @@ module IconName =
 // ============================================================================
 
 /// Ionicon components - each method renders an ion-icon with the specified name.
+/// Usage: Icon.home(), Icon.add(), Icon.custom(name = "my-icon")
 /// Props: color, size, slot, class', style, id, ariaLabel, ariaHidden, onClick, ref'
-type Ionicon =
+type Icon =
     /// <summary>General-purpose icon component. Use for custom icons or when you need to specify the name dynamically.</summary>
-    static member icon (
+    static member custom (
             ?name: string,
             ?src: string,
             ?color: IonColor,

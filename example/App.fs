@@ -7,6 +7,9 @@ open Browser.Types
 open TakinProfit.Solid
 open TakinProfit.Solid.Ionic
 
+// Use 'open type' to access Html members without prefix (h3, section, div, etc.)
+open type Html
+
 // ============================================================================
 // SAMPLE DATA TYPES
 // ============================================================================
@@ -39,7 +42,7 @@ let HomePage (navigate: Page -> unit) =
                 Ion.cardSubtitle () { "F# bindings for building cross-platform apps" }
             }
             Ion.cardContent () {
-                Html.p () { 
+                p () { 
                     "This example app demonstrates how to use TakinProfit.Solid and TakinProfit.Solid.Ionic to build reactive applications with F#."
                 }
             }
@@ -51,48 +54,48 @@ let HomePage (navigate: Page -> unit) =
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate HtmlElements) {
-                Ionicon.codeSlash (slot = "start", color = IonColor.Primary)
+                Icon.codeSlash (slot = "start", color = IonColor.Primary)
                 Ion.label () { 
-                    Html.h3 () { "Raw HTML Elements" }
-                    Html.p () { "Forms, tables, semantic HTML" }
+                    h3 () { "Raw HTML Elements" }
+                    p () { "Forms, tables, semantic HTML" }
                 }
-                Ionicon.chevronForward (slot = "end")
+                Icon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate SolidApi) {
-                Ionicon.flash (slot = "start", color = IonColor.Warning)
+                Icon.flash (slot = "start", color = IonColor.Warning)
                 Ion.label () {
-                    Html.h3 () { "Solid.js API" }
-                    Html.p () { "Signals, effects, memos, For, Show, Switch" }
+                    h3 () { "Solid.js API" }
+                    p () { "Signals, effects, memos, For, Show, Switch" }
                 }
-                Ionicon.chevronForward (slot = "end")
+                Icon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate Forms) {
-                Ionicon.clipboard (slot = "start", color = IonColor.Success)
+                Icon.clipboard (slot = "start", color = IonColor.Success)
                 Ion.label () {
-                    Html.h3 () { "Form Handling" }
-                    Html.p () { "Validation, two-way binding" }
+                    h3 () { "Form Handling" }
+                    p () { "Validation, two-way binding" }
                 }
-                Ionicon.chevronForward (slot = "end")
+                Icon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate Modals) {
-                Ionicon.layersOutline (slot = "start", color = IonColor.Tertiary)
+                Icon.layersOutline (slot = "start", color = IonColor.Tertiary)
                 Ion.label () {
-                    Html.h3 () { "Modals & Overlays" }
-                    Html.p () { "Modal, popover, action sheet, toast" }
+                    h3 () { "Modals & Overlays" }
+                    p () { "Modal, popover, action sheet, toast" }
                 }
-                Ionicon.chevronForward (slot = "end")
+                Icon.chevronForward (slot = "end")
             }
             
             Ion.item (button = true, onClick = fun _ -> navigate DataDisplay) {
-                Ionicon.gridOutline (slot = "start", color = IonColor.Secondary)
+                Icon.gridOutline (slot = "start", color = IonColor.Secondary)
                 Ion.label () {
-                    Html.h3 () { "Data Display" }
-                    Html.p () { "Lists, cards, search filtering" }
+                    h3 () { "Data Display" }
+                    p () { "Lists, cards, search filtering" }
                 }
-                Ionicon.chevronForward (slot = "end")
+                Icon.chevronForward (slot = "end")
             }
         }
     }
@@ -113,62 +116,62 @@ let HtmlElementsPage () =
     
     Ion.content (class' = "ion-padding") {
         // Semantic HTML Section
-        Html.article () {
-            Html.header () {
-                Html.h2 () { "Semantic HTML Elements" }
-                Html.p () { "Using proper semantic elements for accessibility and SEO." }
+        article () {
+            header () {
+                h2 () { "Semantic HTML Elements" }
+                p () { "Using proper semantic elements for accessibility and SEO." }
             }
             
-            Html.section () {
-                Html.h3 () { "Text Formatting" }
-                Html.p () {
+            section () {
+                h3 () { "Text Formatting" }
+                p () {
                     "This is a paragraph with "
-                    Html.strong () { "bold text" }
+                    strong () { "bold text" }
                     ", "
-                    Html.em () { "italic text" }
+                    em () { "italic text" }
                     ", and "
-                    Html.code () { "inline code" }
+                    code () { "inline code" }
                     "."
                 }
                 
-                Html.blockquote () {
-                    Html.p () { "This is a blockquote. Perfect for highlighting important quotes or testimonials." }
-                    Html.footer () { "- A Famous Person" }
+                blockquote () {
+                    p () { "This is a blockquote. Perfect for highlighting important quotes or testimonials." }
+                    footer () { "- A Famous Person" }
                 }
             }
             
-            Html.section () {
-                Html.h3 () { "Lists" }
-                Html.div (style = "display: flex; gap: 2rem; flex-wrap: wrap;") {
-                    Html.div () {
-                        Html.h4 () { "Unordered List" }
-                        Html.ul () {
-                            Html.li () { "First item" }
-                            Html.li () { "Second item" }
-                            Html.li () { 
+            section () {
+                h3 () { "Lists" }
+                div (style = "display: flex; gap: 2rem; flex-wrap: wrap;") {
+                    div () {
+                        h4 () { "Unordered List" }
+                        ul () {
+                            li () { "First item" }
+                            li () { "Second item" }
+                            li () { 
                                 "Nested list:"
-                                Html.ul () {
-                                    Html.li () { "Nested item 1" }
-                                    Html.li () { "Nested item 2" }
+                                ul () {
+                                    li () { "Nested item 1" }
+                                    li () { "Nested item 2" }
                                 }
                             }
                         }
                     }
-                    Html.div () {
-                        Html.h4 () { "Ordered List" }
-                        Html.ol () {
-                            Html.li () { "Step one" }
-                            Html.li () { "Step two" }
-                            Html.li () { "Step three" }
+                    div () {
+                        h4 () { "Ordered List" }
+                        ol () {
+                            li () { "Step one" }
+                            li () { "Step two" }
+                            li () { "Step three" }
                         }
                     }
-                    Html.div () {
-                        Html.h4 () { "Definition List" }
-                        Html.dl () {
-                            Html.dt () { "F#" }
-                            Html.dd () { "A functional-first programming language" }
-                            Html.dt () { "Fable" }
-                            Html.dd () { "F# to JavaScript compiler" }
+                    div () {
+                        h4 () { "Definition List" }
+                        dl () {
+                            dt () { "F#" }
+                            dd () { "A functional-first programming language" }
+                            dt () { "Fable" }
+                            dd () { "F# to JavaScript compiler" }
                         }
                     }
                 }
@@ -176,55 +179,55 @@ let HtmlElementsPage () =
         }
         
         // Table Section
-        Html.section () {
-            Html.h3 () { "HTML Table" }
-            Html.table (style = "width: 100%; border-collapse: collapse;") {
-                Html.thead () {
-                    Html.tr () {
-                        Html.th (style = "border: 1px solid #ddd; padding: 8px; text-align: left;") { "ID" }
-                        Html.th (style = "border: 1px solid #ddd; padding: 8px; text-align: left;") { "Product" }
-                        Html.th (style = "border: 1px solid #ddd; padding: 8px; text-align: right;") { "Price" }
-                        Html.th (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") { "In Stock" }
+        section () {
+            h3 () { "HTML Table" }
+            table (style = "width: 100%; border-collapse: collapse;") {
+                thead () {
+                    tr () {
+                        th (style = "border: 1px solid #ddd; padding: 8px; text-align: left;") { "ID" }
+                        th (style = "border: 1px solid #ddd; padding: 8px; text-align: left;") { "Product" }
+                        th (style = "border: 1px solid #ddd; padding: 8px; text-align: right;") { "Price" }
+                        th (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") { "In Stock" }
                     }
                 }
-                Html.tbody () {
+                tbody () {
                     Solid.For(
                         (fun () -> tableData),
                         (fun item _ ->
-                            Html.tr () {
-                                Html.td (style = "border: 1px solid #ddd; padding: 8px;") { string item.id }
-                                Html.td (style = "border: 1px solid #ddd; padding: 8px;") { item.product }
-                                Html.td (style = "border: 1px solid #ddd; padding: 8px; text-align: right;") { $"${item.price}" }
-                                Html.td (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") { 
+                            tr () {
+                                td (style = "border: 1px solid #ddd; padding: 8px;") { string item.id }
+                                td (style = "border: 1px solid #ddd; padding: 8px;") { item.product }
+                                td (style = "border: 1px solid #ddd; padding: 8px; text-align: right;") { $"${item.price}" }
+                                td (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") { 
                                     if item.inStock then "Yes" else "No"
                                 }
                             }
                         )
                     )
                 }
-                Html.tfoot () {
-                    Html.tr () {
-                        Html.td (style = "border: 1px solid #ddd; padding: 8px;") { () }
-                        Html.td (style = "border: 1px solid #ddd; padding: 8px; font-weight: bold;") { "Total" }
-                        Html.td (style = "border: 1px solid #ddd; padding: 8px; text-align: right; font-weight: bold;") { 
+                tfoot () {
+                    tr () {
+                        td (style = "border: 1px solid #ddd; padding: 8px;") { () }
+                        td (style = "border: 1px solid #ddd; padding: 8px; font-weight: bold;") { "Total" }
+                        td (style = "border: 1px solid #ddd; padding: 8px; text-align: right; font-weight: bold;") { 
                             $"${tableData |> Array.sumBy (fun x -> x.price)}"
                         }
-                        Html.td (style = "border: 1px solid #ddd; padding: 8px;") { () }
+                        td (style = "border: 1px solid #ddd; padding: 8px;") { () }
                     }
                 }
             }
         }
         
         // Raw HTML Form (non-Ionic)
-        Html.section () {
-            Html.h3 () { "Raw HTML Form" }
-            Html.form (onSubmit = fun e -> e.preventDefault()) {
-                Html.fieldset () {
-                    Html.legend () { "Contact Information" }
+        section () {
+            h3 () { "Raw HTML Form" }
+            form (onSubmit = fun e -> e.preventDefault()) {
+                fieldset () {
+                    legend () { "Contact Information" }
                     
-                    Html.div (style = "margin-bottom: 1rem;") {
-                        Html.label (htmlFor = "name") { "Name: " }
-                        Html.input (
+                    div (style = "margin-bottom: 1rem;") {
+                        label (htmlFor = "name") { "Name: " }
+                        input (
                             type' = "text",
                             id = "name",
                             placeholder = "Enter your name",
@@ -234,9 +237,9 @@ let HtmlElementsPage () =
                         ) { () }
                     }
                     
-                    Html.div (style = "margin-bottom: 1rem;") {
-                        Html.label (htmlFor = "email") { "Email: " }
-                        Html.input (
+                    div (style = "margin-bottom: 1rem;") {
+                        label (htmlFor = "email") { "Email: " }
+                        input (
                             type' = "email",
                             id = "email",
                             placeholder = "Enter your email",
@@ -246,20 +249,20 @@ let HtmlElementsPage () =
                         ) { () }
                     }
                     
-                    Html.div (style = "margin-bottom: 1rem;") {
-                        Html.label (htmlFor = "message") { "Message: " }
-                        Html.br () { () }
-                        Html.textarea (id = "message", rows = 4, cols = 50, placeholder = "Enter your message") { () }
+                    div (style = "margin-bottom: 1rem;") {
+                        label (htmlFor = "message") { "Message: " }
+                        br () { () }
+                        textarea (id = "message", rows = 4, cols = 50, placeholder = "Enter your message") { () }
                     }
                     
-                    Html.button (type' = "submit") { "Submit" }
+                    button (type' = "submit") { "Submit" }
                 }
             }
             
-            Html.div (style = "margin-top: 1rem; padding: 1rem; background: #f0f0f0; border-radius: 4px;") {
-                Html.h4 () { "Form State (reactive):" }
-                Html.pre () {
-                    Html.code () {
+            div (style = "margin-top: 1rem; padding: 1rem; background: #f0f0f0; border-radius: 4px;") {
+                h4 () { "Form State (reactive):" }
+                pre () {
+                    code () {
                         $"Name: {formData().name}\nEmail: {formData().email}"
                     }
                 }
@@ -267,15 +270,15 @@ let HtmlElementsPage () =
         }
         
         // Media Elements
-        Html.section () {
-            Html.h3 () { "Media Elements" }
-            Html.figure () {
-                Html.img (
+        section () {
+            h3 () { "Media Elements" }
+            figure () {
+                img (
                     src = "https://via.placeholder.com/300x150",
                     alt = "Placeholder image",
                     style = "border-radius: 8px;"
                 ) { () }
-                Html.figcaption () { "A placeholder image demonstrating the figure element" }
+                figcaption () { "A placeholder image demonstrating the figure element" }
             }
         }
     }
@@ -332,13 +335,13 @@ let SolidApiPage () =
                 }
                 Ion.buttons () {
                     Ion.button (color = IonColor.Primary, onClick = fun _ -> setCount (count() + 1)) {
-                        Ionicon.add ()
+                        Icon.add ()
                     }
                     Ion.button (color = IonColor.Danger, onClick = fun _ -> setCount (count() - 1)) {
-                        Ionicon.remove ()
+                        Icon.remove ()
                     }
                     Ion.button (color = IonColor.Medium, onClick = fun _ -> setCount 0) {
-                        Ionicon.refreshOutline ()
+                        Icon.refreshOutline ()
                         " Reset"
                     }
                 }
@@ -382,11 +385,11 @@ let SolidApiPage () =
                 Ion.cardSubtitle () { "Side effects that run when dependencies change" }
             }
             Ion.cardContent () {
-                Html.pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px; font-size: 0.85rem;") {
+                pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px; font-size: 0.85rem;") {
                     Solid.For(
                         effectLog,
                         (fun logEntry _ -> 
-                            Html.div () { logEntry }
+                            div () { logEntry }
                         )
                     )
                 }
@@ -408,7 +411,7 @@ let SolidApiPage () =
                             let newId = (items() |> Array.length) + 1
                             setItems (Array.append (items()) [| { Id = newId; Text = $"New task {newId}"; Done = false } |])
                     ) {
-                        Ionicon.addCircle ()
+                        Icon.addCircle ()
                         " Add"
                     }
                     Ion.button (
@@ -418,7 +421,7 @@ let SolidApiPage () =
                             if current.Length > 0 then
                                 setItems (Array.take (current.Length - 1) current)
                     ) {
-                        Ionicon.removeCircle ()
+                        Icon.removeCircle ()
                         " Remove"
                     }
                 }
@@ -483,12 +486,12 @@ let SolidApiPage () =
                 Solid.Show(
                     ``when`` = isEven,
                     fallback = Ion.chip (color = IonColor.Danger) {
-                        Ionicon.closeCircle ()
+                        Icon.closeCircle ()
                         Ion.label () { "Odd number" }
                     }
                 ) {
                     Ion.chip (color = IonColor.Success) {
-                        Ionicon.checkmarkCircle ()
+                        Icon.checkmarkCircle ()
                         Ion.label () { "Even number" }
                     }
                 }
@@ -646,7 +649,7 @@ let FormsPage () =
                     disabled = not (formValid()),
                     onClick = fun _ -> console.log($"Form submitted: {name()}, {email()}")
                 ) {
-                    Ionicon.send ()
+                    Icon.send ()
                     " Submit"
                 }
             }
@@ -658,8 +661,8 @@ let FormsPage () =
                 Ion.cardTitle () { "Form State" }
             }
             Ion.cardContent () {
-                Html.pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px;") {
-                    Html.code () {
+                pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px;") {
+                    code () {
                         $"""{{
   name: "{name()}" ({if nameValid() then "valid" else "invalid"})
   email: "{email()}" ({if emailValid() then "valid" else "invalid"})
@@ -697,17 +700,17 @@ let ModalsPage () =
             Ion.cardContent () {
                 Ion.list () {
                     Ion.item (button = true, onClick = fun _ -> setShowModal true) {
-                        Ionicon.albumsOutline (slot = "start", color = IonColor.Primary)
+                        Icon.albumsOutline (slot = "start", color = IonColor.Primary)
                         Ion.label () { "Open Modal" }
                     }
                     
                     Ion.item (button = true, onClick = fun _ -> setShowActionSheet true) {
-                        Ionicon.listOutline (slot = "start", color = IonColor.Secondary)
+                        Icon.listOutline (slot = "start", color = IonColor.Secondary)
                         Ion.label () { "Open Action Sheet" }
                     }
                     
                     Ion.item (button = true, onClick = fun _ -> setShowAlert true) {
-                        Ionicon.alertCircleOutline (slot = "start", color = IonColor.Warning)
+                        Icon.alertCircleOutline (slot = "start", color = IonColor.Warning)
                         Ion.label () { "Show Alert" }
                     }
                     
@@ -715,7 +718,7 @@ let ModalsPage () =
                         setToastMessage "Operation completed successfully!"
                         setShowToast true
                     ) {
-                        Ionicon.chatbubbleOutline (slot = "start", color = IonColor.Success)
+                        Icon.chatbubbleOutline (slot = "start", color = IonColor.Success)
                         Ion.label () { "Show Toast" }
                     }
                     
@@ -724,7 +727,7 @@ let ModalsPage () =
                         // Auto-hide after 2 seconds
                         window.setTimeout((fun () -> setShowLoading false), 2000) |> ignore
                     ) {
-                        Ionicon.hourglassOutline (slot = "start", color = IonColor.Tertiary)
+                        Icon.hourglassOutline (slot = "start", color = IonColor.Tertiary)
                         Ion.label () { "Show Loading (2s)" }
                     }
                 }
@@ -738,15 +741,15 @@ let ModalsPage () =
                     Ion.title () { "Example Modal" }
                     Ion.buttons (slot = "end") {
                         Ion.button (onClick = fun _ -> setShowModal false) {
-                            Ionicon.close ()
+                            Icon.close ()
                             " Close"
                         }
                     }
                 }
             }
             Ion.content (class' = "ion-padding") {
-                Html.h2 () { "Modal Content" }
-                Html.p () { "This is a modal overlay. It slides up from the bottom on mobile devices." }
+                h2 () { "Modal Content" }
+                p () { "This is a modal overlay. It slides up from the bottom on mobile devices." }
                 
                 Ion.list () {
                     Ion.item () {
@@ -765,7 +768,7 @@ let ModalsPage () =
                     color = IonColor.Primary,
                     onClick = fun _ -> setShowModal false
                 ) {
-                    Ionicon.checkmark ()
+                    Icon.checkmark ()
                     " Confirm Selection"
                 }
             }
@@ -849,13 +852,13 @@ let DataDisplayPage () =
                             Ion.item () {
                                 Ion.avatar (slot = "start") {
                                     // Placeholder avatar with initials
-                                    Html.div (style = "width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--ion-color-primary); color: white; font-weight: bold;") {
+                                    div (style = "width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--ion-color-primary); color: white; font-weight: bold;") {
                                         user.Name.Split(' ') |> Array.map (fun s -> if s.Length > 0 then string s.[0] else "") |> String.concat ""
                                     }
                                 }
                                 Ion.label () {
-                                    Html.h2 () { user.Name }
-                                    Html.p () { user.Email }
+                                    h2 () { user.Name }
+                                    p () { user.Email }
                                 }
                             }
                         ),
@@ -878,7 +881,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Primary) {
                                 Ion.cardHeader () {
-                                    Ionicon.rocketOutline (size = "large")
+                                    Icon.rocketOutline (size = "large")
                                     Ion.cardTitle () { "Fast" }
                                 }
                                 Ion.cardContent () {
@@ -889,7 +892,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Secondary) {
                                 Ion.cardHeader () {
-                                    Ionicon.shieldCheckmarkOutline (size = "large")
+                                    Icon.shieldCheckmarkOutline (size = "large")
                                     Ion.cardTitle () { "Type-Safe" }
                                 }
                                 Ion.cardContent () {
@@ -900,7 +903,7 @@ let DataDisplayPage () =
                         Ion.col (size = "12", sizeMd = "6", sizeLg = "4") {
                             Ion.card (color = IonColor.Tertiary) {
                                 Ion.cardHeader () {
-                                    Ionicon.phonePortraitOutline (size = "large")
+                                    Icon.phonePortraitOutline (size = "large")
                                     Ion.cardTitle () { "Cross-Platform" }
                                 }
                                 Ion.cardContent () {
@@ -929,10 +932,10 @@ let DataDisplayPage () =
                                     Ion.skeletonText (animated = true, style = "width: 100%; height: 100%;") { () }
                                 }
                                 Ion.label () {
-                                    Html.h2 () { 
+                                    h2 () { 
                                         Ion.skeletonText (animated = true, style = "width: 80%;") { () }
                                     }
-                                    Html.p () { 
+                                    p () { 
                                         Ion.skeletonText (animated = true, style = "width: 60%;") { () }
                                     }
                                 }
@@ -969,7 +972,7 @@ let App () =
                 Solid.Show(``when`` = showBackButton) {
                     Ion.buttons (slot = "start") {
                         Ion.button (onClick = fun _ -> setCurrentPage Home) {
-                            Ionicon.arrowBack (slot = "icon-only")
+                            Icon.arrowBack (slot = "icon-only")
                         }
                     }
                 }
