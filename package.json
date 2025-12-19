@@ -5,14 +5,15 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "dotnet fable --outDir fable_output --extension .jsx --lang jsx",
-    "build:watch": "dotnet fable --outDir fable_output --extension .jsx --lang jsx --watch",
-    "test:build": "cd tests && dotnet fable --outDir fable_output --extension .jsx --lang jsx",
-    "test:build:watch": "cd tests && dotnet fable --outDir fable_output --extension .jsx --lang jsx --watch",
-    "test": "bun run test:build && cd tests && bun test --preload ./setup.ts fable_output",
-    "test:unit": "cd tests && bun test --preload ./setup.ts fable_output/unit",
+    "build": "dotnet fable --outDir fable_output --extension .jsx",
+    "build:watch": "dotnet fable --outDir fable_output --extension .jsx --watch",
+    "test:build": "cd tests && dotnet fable . -o fable_output -e .jsx",
+    "test:build:watch": "cd tests && dotnet fable . -o fable_output -e .jsx --watch",
+    "test": "bun run test:build && bunx vitest run",
+    "test:run": "bunx vitest run",
+    "test:watch": "bunx vitest",
+    "test:coverage": "bunx vitest run --coverage",
     "test:e2e": "bunx playwright test",
-    "test:watch": "cd tests && bun test --preload ./setup.ts fable_output --watch",
     "clean": "rm -rf fable_output tests/fable_output",
     "example:dev": "cd example && bun run dev",
     "example:install": "cd example && bun install"
@@ -23,11 +24,18 @@
     "solid-js": "^1.9.0"
   },
   "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@happy-dom/global-registrator": "^20.0.11",
     "@playwright/test": "^1.57.0",
+    "@solidjs/testing-library": "^0.8.10",
     "@types/bun": "latest",
     "@types/jsdom": "^27.0.0",
+    "babel-preset-solid": "^1.9.10",
     "jsdom": "^27.3.0",
-    "typescript": "^5.0.0"
+    "typescript": "^5.0.0",
+    "vite-plugin-solid": "^2.11.10",
+    "vitest": "^4.0.16"
   },
   "keywords": [
     "fsharp",

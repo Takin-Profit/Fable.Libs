@@ -1,11 +1,18 @@
 # Bun Configuration for TakinProfit.Fable.Solid.Ionic
 
+# JSX configuration for Solid.js
+jsx = "react-jsx"
+jsxImportSource = "solid-js"
+
+# Force browser exports for solid-js (needed for testing with jsdom)
+[install.scopes]
+
 [test]
 # Test discovery root - exclude e2e tests (use Playwright for those)
 root = "tests"
 
-# Preload global test setup
-preload = ["./tests/setup.ts"]
+# Preload happy-dom for browser globals
+preload = ["./tests/happydom.ts"]
 
 # Default timeout for each test (10 seconds)
 timeout = 10000

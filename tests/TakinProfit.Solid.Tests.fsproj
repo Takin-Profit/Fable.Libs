@@ -7,20 +7,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Bun Test Bindings -->
-    <Compile Include="Bun.Test.fs" />
-
-    <!-- Custom Operations Tests -->
+    <!-- Test Utilities (must come first) -->
+    <Compile Include="TestUtils.fs" />
+    <!-- Unit Tests -->
     <Compile Include="unit/CustomOperations.test.fs" />
-    
-    <!-- Generated Unit Tests (new function-based API) -->
-    <Compile Include="unit/builders/generated/*.test.fs" />
-
-    <!-- Unit Tests - Types (future) -->
-    <!-- <Compile Include="unit/types/*.fs" /> -->
-
-    <!-- E2E Tests (future) -->
-    <!-- <Compile Include="e2e/*.fs" /> -->
+    <Compile Include="unit/Ion.test.fs" />
+    <Compile Include="unit/Ion.Generated.test.fs" />
+    <Compile Include="unit/Html.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -30,6 +23,8 @@
   <ItemGroup>
     <!-- Reference the Ionic library (which transitively includes TakinProfit.Solid) -->
     <ProjectReference Include="../src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
+    <!-- Reference the Vitest bindings for testing -->
+    <ProjectReference Include="../src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
   </ItemGroup>
 
 </Project>

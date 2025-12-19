@@ -1,156 +1,201 @@
 /// Tests for Solid JSX custom operations (use', attr', bool', classList')
 /// These custom operations allow adding Solid-specific JSX attributes
-module TakinProfit.Solid.Ionic.Tests.CustomOperationsTests
+module TakinProfit.Solid.Tests.CustomOperationsTests
 
 open Fable.Core
 open Fable.Core.JsInterop
 open TakinProfit.Solid
 open TakinProfit.Solid.Ionic
-open TakinProfit.Solid.Ionic.Testing
+open TakinProfit.Vitest
+open TakinProfit.Solid.Tests.TestUtils
 
 // ============================================================================
-// CUSTOM OPERATION TESTS
+// ATTR' OPERATION TESTS
 // ============================================================================
 
-describe "Custom Operations" (fun () ->
-
-    describe "attr' operation" (fun () ->
-        
-        it "adds data attribute to element" (fun () ->
-            let el = Ion.item () {
+describe "attr' operation" (fun () ->
+    
+    it "adds data-testid attribute to Ionic element" (fun () ->
+        testRender (
+            Ion.item () {
                 attr' "data-testid" "test-item"
                 Ion.label () { "Test Label" }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "test-item"
+        ))
 
-        it "can add multiple attributes" (fun () ->
-            let el = Ion.item () {
+    it "adds data-testid attribute to HTML element" (fun () ->
+        testRender (
+            Html.div () {
+                attr' "data-testid" "my-div"
+                "Content"
+            }
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "my-div"
+        ))
+
+    it "can add multiple data attributes" (fun () ->
+        testRender (
+            Ion.item () {
                 attr' "data-testid" "test-item"
                 attr' "data-custom" "custom-value"
                 Ion.label () { "Test Label" }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "test-item"
+            expect(getAttribute "data-custom" el).toBe "custom-value"
+        ))
+)
 
-        it "works with various attribute values" (fun () ->
-            let el = Ion.text () {
-                attr' "data-count" 42
-                attr' "data-enabled" true
-                "Content"
-            }
-            expect(el).toBeDefined ())
-    )
+// ============================================================================
+// CLASSLIST' OPERATION TESTS
+// ============================================================================
 
-    describe "classList' operation" (fun () ->
-        
-        it "adds classList to element with static value" (fun () ->
-            let el = Ion.item () {
-                classList' ({| active = true; disabled = false |})
+describe "classList' operation" (fun () ->
+    
+    it "adds active class when true" (fun () ->
+        testRender (
+            Ion.item () {
+                classList' {| active = true; disabled = false |}
                 Ion.label () { "Test Label" }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(hasClass "active" el).toBe true
+            expect(hasClass "disabled" el).toBe false
+        ))
 
-        it "works with dynamic values" (fun () ->
-            let isActive = true
-            let el = Ion.item () {
-                classList' ({| active = isActive; highlighted = not isActive |})
+    it "works with dynamic values" (fun () ->
+        let isActive = true
+        testRender (
+            Html.div () {
+                classList' {| active = isActive; highlighted = not isActive |}
                 "Content"
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(hasClass "active" el).toBe true
+            expect(hasClass "highlighted" el).toBe false
+        ))
 
-        it "combines with other operations" (fun () ->
-            let el = Ion.item () {
+    it "combines with other operations" (fun () ->
+        testRender (
+            Ion.item () {
                 attr' "data-testid" "styled-item"
-                classList' ({| active = true |})
+                classList' {| active = true |}
                 Ion.label () { "Styled Item" }
             }
-            expect(el).toBeDefined ())
-    )
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "styled-item"
+            expect(hasClass "active" el).toBe true
+        ))
+)
 
-    describe "use' operation (directives)" (fun () ->
-        
-        it "adds directive with value" (fun () ->
-            let handler = fun () -> ()
-            let el = Ion.item () {
+// ============================================================================
+// USE' OPERATION TESTS (DIRECTIVES)
+// ============================================================================
+
+describe "use' operation (directives)" (fun () ->
+    
+    // Note: Directives are runtime behaviors, we can only verify elements render
+    it "adds directive without breaking render" (fun () ->
+        let handler = fun () -> ()
+        testRender (
+            Ion.item () {
                 use' "clickOutside" handler
                 Ion.label () { "Click Outside" }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(el.tagName.ToLowerInvariant()).toBe "ion-item"
+        ))
 
-        it "adds directive with object value" (fun () ->
-            let config = {| threshold = 100; debounce = 50 |}
-            let el = Ion.item () {
+    it "adds directive with object value" (fun () ->
+        let config = {| threshold = 100; debounce = 50 |}
+        testRender (
+            Html.div () {
                 use' "scroll" config
                 "Scrollable content"
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(el.tagName.ToLowerInvariant()).toBe "div"
+        ))
 
-        it "adds directive with string value" (fun () ->
-            let el = Ion.item () {
-                use' "logMount" "Item component mounted"
-                Ion.label () { "Logged Item" }
-            }
-            expect(el).toBeDefined ())
-
-        it "combines multiple directives" (fun () ->
-            let el = Ion.item () {
+    it "combines multiple directives" (fun () ->
+        testRender (
+            Ion.item () {
                 use' "directive1" "value1"
                 use' "directive2" "value2"
                 "Content"
             }
-            expect(el).toBeDefined ())
-    )
+        ) (fun el ->
+            expect(el.tagName.ToLowerInvariant()).toBe "ion-item"
+        ))
+)
 
-    describe "useDirective operation (no-value directives)" (fun () ->
-        
-        it "adds directive without value" (fun () ->
-            let el = Ion.item () {
-                useDirective "focus"
-                Ion.label () { "Focused Item" }
-            }
-            expect(el).toBeDefined ())
-    )
+// ============================================================================
+// BOOL' OPERATION TESTS
+// ============================================================================
 
-    describe "bool' operation" (fun () ->
-        
-        it "adds boolean attribute with true" (fun () ->
-            let el = Ion.item () {
+describe "bool' operation" (fun () ->
+    
+    it "adds hidden attribute when true" (fun () ->
+        testRender (
+            Html.div () {
                 bool' "hidden" true
-                Ion.label () { "Hidden Item" }
+                "Hidden content"
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(hasAttribute "hidden" el).toBe true
+        ))
 
-        it "adds boolean attribute with false" (fun () ->
-            let el = Ion.item () {
+    it "omits hidden attribute when false" (fun () ->
+        testRender (
+            Html.div () {
                 bool' "hidden" false
-                Ion.label () { "Visible Item" }
+                "Visible content"
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(hasAttribute "hidden" el).toBe false
+        ))
 
-        it "works with dynamic boolean" (fun () ->
-            let isHidden = false
-            let el = Ion.item () {
+    it "works with dynamic boolean" (fun () ->
+        let isHidden = false
+        testRender (
+            Html.div () {
                 bool' "hidden" isHidden
-                Ion.label () { "Dynamic Visibility" }
+                "Dynamic Visibility"
             }
-            expect(el).toBeDefined ())
-    )
+        ) (fun el ->
+            expect(hasAttribute "hidden" el).toBe false
+        ))
+)
 
-    describe "Combined operations" (fun () ->
-        
-        it "uses all custom operations together" (fun () ->
-            let isActive = true
-            let handleClick = fun () -> ()
-            let el = Ion.item () {
+// ============================================================================
+// COMBINED OPERATIONS TESTS
+// ============================================================================
+
+describe "Combined operations" (fun () ->
+    
+    it "uses all custom operations together" (fun () ->
+        let isActive = true
+        let handleClick = fun () -> ()
+        testRender (
+            Ion.item () {
                 attr' "data-testid" "full-featured"
-                classList' ({| active = isActive; editing = false |})
+                classList' {| active = isActive; editing = false |}
                 use' "clickOutside" handleClick
                 bool' "hidden" false
                 Ion.label () { "Full Featured Item" }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "full-featured"
+            expect(hasClass "active" el).toBe true
+            expect(hasClass "editing" el).toBe false
+            expect(hasAttribute "hidden" el).toBe false
+        ))
 
-        it "maintains children with custom operations" (fun () ->
-            let el = Ion.card () {
+    it "maintains children with custom operations" (fun () ->
+        testRender (
+            Ion.card () {
                 attr' "data-testid" "card-with-children"
                 
                 Ion.cardHeader () {
@@ -161,29 +206,36 @@ describe "Custom Operations" (fun () ->
                     "Card content here"
                 }
             }
-            expect(el).toBeDefined ())
+        ) (fun el ->
+            expect(getAttribute "data-testid" el).toBe "card-with-children"
+            expect(childCount el).toBeGreaterThan 0
+        ))
 
-        it "custom operations with component props" (fun () ->
-            let el = Ion.button (color = IonColor.Primary, fill = ButtonFill.Solid) {
+    it "custom operations with component props" (fun () ->
+        testRender (
+            Ion.button (color = IonColor.Primary, fill = ButtonFill.Solid) {
                 attr' "data-analytics" "cta-button"
                 "Click Me"
             }
-            expect(el).toBeDefined ())
-    )
+        ) (fun el ->
+            expect(getAttribute "data-analytics" el).toBe "cta-button"
+            expect(el.textContent).toBe "Click Me"
+        ))
 )
 
 // ============================================================================
-// BUILDER STATE TESTS
+// BUILDERSTATE TESTS
 // ============================================================================
 
 describe "BuilderState" (fun () ->
     
     it "BuilderState.empty has empty collections" (fun () ->
         let empty = BuilderState.empty
-        expect(empty.Children).toEqual ([])
-        expect(empty.Directives).toEqual ([])
-        expect(empty.ForcedAttrs).toEqual ([])
-        expect(empty.BoolAttrs).toEqual ([])
-        expect(empty.OnceValues).toEqual ([])
-        expect(empty.ClassList).toBeUndefined ())
+        expect(empty.Children).toEqual []
+        expect(empty.Directives).toEqual []
+        expect(empty.ForcedAttrs).toEqual []
+        expect(empty.BoolAttrs).toEqual []
+        expect(empty.OnceValues).toEqual []
+        expect(empty.ClassList).toBeUndefined ()
+    )
 )

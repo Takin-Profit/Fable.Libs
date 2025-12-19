@@ -1,6 +1,10 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
     <Project Path="src/TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
+    <Project Path="src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
   </Folder>
 </Solution>

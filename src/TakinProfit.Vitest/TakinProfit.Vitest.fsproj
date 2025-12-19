@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Vitest</PackageId>
+    <Description>F# bindings for Vitest testing framework using Fable</Description>
+    <PackageTags>fsharp;fable;vitest;testing;unit-testing;bindings</PackageTags>
+    
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="vitest" Version=">= 3.0.0 &lt; 4.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Vitest.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

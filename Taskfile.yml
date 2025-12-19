@@ -114,14 +114,14 @@ tasks:
     dir: "{{.SOLID_PATH}}"
     cmds:
       - rm -rf {{.FABLE_OUTPUT}}
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
 
   fable:ionic:
     desc: Compile TakinProfit.Solid.Ionic with Fable
     dir: "{{.IONIC_PATH}}"
     cmds:
       - rm -rf {{.FABLE_OUTPUT}}
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
 
   fable:watch:
     desc: Watch and compile all projects with Fable
@@ -134,13 +134,13 @@ tasks:
     desc: Watch TakinProfit.Solid
     dir: "{{.SOLID_PATH}}"
     cmds:
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx --watch
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --watch
 
   fable:ionic:watch:
     desc: Watch TakinProfit.Solid.Ionic
     dir: "{{.IONIC_PATH}}"
     cmds:
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx --watch
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --watch
 
   # ============================================================================
   # CODE GENERATION TASKS
@@ -190,25 +190,27 @@ tasks:
     dir: "{{.TESTS_DIR}}"
     cmds:
       - rm -rf {{.FABLE_OUTPUT}}
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
 
   test:run:
-    desc: Run tests with Bun
-    dir: "{{.TESTS_DIR}}"
+    desc: Run tests with Vitest
     cmds:
-      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}}
+      - bunx vitest run
 
   test:watch:
     desc: Watch and run tests
-    dir: "{{.TESTS_DIR}}"
     cmds:
-      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}} --watch
+      - bunx vitest
 
   test:unit:
     desc: Run unit tests only
-    dir: "{{.TESTS_DIR}}"
     cmds:
-      - bun test --preload ./setup.ts {{.FABLE_OUTPUT}}/unit
+      - bunx vitest run tests/fable_output/unit
+
+  test:coverage:
+    desc: Run tests with coverage
+    cmds:
+      - bunx vitest run --coverage
 
   test:e2e:
     desc: Run E2E tests with Playwright
@@ -231,7 +233,7 @@ tasks:
     dir: "{{.EXAMPLE_DIR}}"
     cmds:
       - rm -rf {{.FABLE_OUTPUT}}
-      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --lang jsx
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
 
   example:dev:
     desc: Run example app in dev mode with Vite
