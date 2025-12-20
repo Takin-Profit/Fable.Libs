@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Primitives.Resource</PackageId>
+    <Description>Solid.js resource primitives (caching, retrying, aborting) for F# Fable applications</Description>
+    <PackageTags>fsharp;fable;solid-js;resource;caching;fetch;primitives;reactive</PackageTags>
+
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="@solid-primitives/resource" Version=">= 0.3.0 &lt; 1.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Resource.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <!-- For AbortSignal type -->
+    <PackageReference Include="Fable.Fetch" Version="2.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+</Project>

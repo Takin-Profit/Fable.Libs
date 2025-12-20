@@ -9,6 +9,7 @@
         "@solid-primitives/connectivity": "^0.4.3",
         "@solid-primitives/event-listener": "^2.4.3",
         "@solid-primitives/permission": "^1.3.2",
+        "@solid-primitives/resource": "^0.4.3",
         "@solid-primitives/scheduled": "^1.5.2",
         "@solid-primitives/storage": "^4.3.3",
         "@solid-primitives/timer": "^1.4.3",
@@ -354,6 +355,8 @@
     "@solid-primitives/event-listener": ["@solid-primitives/event-listener@2.4.3", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-h4VqkYFv6Gf+L7SQj+Y6puigL/5DIi7x5q07VZET7AWcS+9/G3WfIE9WheniHWJs51OEkRB43w6lDys5YeFceg=="],
 
     "@solid-primitives/permission": ["@solid-primitives/permission@1.3.2", "", { "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-rTWJgl+KCY7DP1njODUvDMB6ra3TC6vEaldI5yy3MK1DdmO7jO1u9/iDF1NtkJC2E4fGCSmfcij/FK4t2X8Xqg=="],
+
+    "@solid-primitives/resource": ["@solid-primitives/resource@0.4.3", "", { "peerDependencies": { "solid-js": "^1.6.0" } }, "sha512-bu9z9yORJLZPJzrPSuL+yfhq/8WFWNI4EPTz2j9NeMym1WlZFGH0j0hGULRJY3/1PeQeWayEc0bM+X/8ICHVBQ=="],
 
     "@solid-primitives/rootless": ["@solid-primitives/rootless@1.5.2", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-9HULb0QAzL2r47CCad0M+NKFtQ+LrGGNHZfteX/ThdGvKIg2o2GYhBooZubTCd/RTu2l2+Nw4s+dEfiDGvdrrQ=="],
 

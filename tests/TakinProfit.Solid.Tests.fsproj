@@ -35,6 +35,8 @@
     <Compile Include="unit/Scheduled.test.fs" />
     <!-- Timer Tests -->
     <Compile Include="unit/Timer.test.fs" />
+    <!-- Resource Tests -->
+    <Compile Include="unit/Resource.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -63,6 +65,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Scheduled/TakinProfit.Solid.Primitives.Scheduled.fsproj" />
     <!-- Reference Timer primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Timer/TakinProfit.Solid.Primitives.Timer.fsproj" />
+    <!-- Reference Resource primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Resource/TakinProfit.Solid.Primitives.Resource.fsproj" />
   </ItemGroup>
 
 </Project>
