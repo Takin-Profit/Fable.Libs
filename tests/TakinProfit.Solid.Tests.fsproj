@@ -25,6 +25,8 @@
     <Compile Include="unit/JwtDecode.test.fs" />
     <!-- JwtPrimitives Tests -->
     <Compile Include="unit/JwtPrimitives.test.fs" />
+    <!-- Permission Tests -->
+    <Compile Include="unit/Permission.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -43,6 +45,8 @@
     <ProjectReference Include="../src/TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
     <!-- Reference JWT primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Jwt/TakinProfit.Solid.Primitives.Jwt.fsproj" />
+    <!-- Reference Permission primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Permission/TakinProfit.Solid.Primitives.Permission.fsproj" />
   </ItemGroup>
 
 </Project>
