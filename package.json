@@ -27,6 +27,7 @@
     "@solid-primitives/permission": "^1.3.2",
     "@solid-primitives/resource": "^0.4.3",
     "@solid-primitives/scheduled": "^1.5.2",
+    "@solid-primitives/scroll": "^2.1.3",
     "@solid-primitives/storage": "^4.3.3",
     "@solid-primitives/timer": "^1.4.3",
     "@solidjs/meta": "^0.29.4",
