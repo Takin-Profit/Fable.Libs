@@ -14,6 +14,15 @@
     <Compile Include="unit/Ion.test.fs" />
     <Compile Include="unit/Ion.Generated.test.fs" />
     <Compile Include="unit/Html.test.fs" />
+    <Compile Include="unit/SecondaryPrimitives.test.fs" />
+    <Compile Include="unit/ReactiveUtilities.test.fs" />
+    <!-- Router Tests -->
+    <Compile Include="unit/Router.Components.test.fs" />
+    <Compile Include="unit/Router.Hooks.test.fs" />
+    <!-- Meta Tests -->
+    <Compile Include="unit/Meta.test.fs" />
+    <!-- JwtDecode Tests -->
+    <Compile Include="unit/JwtDecode.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -23,8 +32,13 @@
   <ItemGroup>
     <!-- Reference the Ionic library (which transitively includes TakinProfit.Solid) -->
     <ProjectReference Include="../src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
+    <!-- Reference Router and Meta packages -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Router/TakinProfit.Solid.Router.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.Solid.Meta/TakinProfit.Solid.Meta.fsproj" />
     <!-- Reference the Vitest bindings for testing -->
     <ProjectReference Include="../src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
+    <!-- Reference jwt-decode bindings -->
+    <ProjectReference Include="../src/TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
   </ItemGroup>
 
 </Project>

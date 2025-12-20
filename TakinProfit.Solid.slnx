@@ -2,7 +2,10 @@
   <Folder Name="/src/">
     <Project Path="src/TakinProfit.Solid/TakinProfit.Solid.fsproj" />
     <Project Path="src/TakinProfit.Solid.Ionic/TakinProfit.Solid.Ionic.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Router/TakinProfit.Solid.Router.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Meta/TakinProfit.Solid.Meta.fsproj" />
     <Project Path="src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
+    <Project Path="src/TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
