@@ -27,6 +27,7 @@
     "@solid-primitives/date": "^2.1.4",
     "@solid-primitives/event-listener": "^2.4.3",
     "@solid-primitives/fullscreen": "^1.3.3",
+    "@solid-primitives/geolocation": "^1.5.2",
     "@solid-primitives/keyed": "^1.5.2",
     "@solid-primitives/map": "^0.7.2",
     "@solid-primitives/memo": "^1.4.3",

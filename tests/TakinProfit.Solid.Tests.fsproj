@@ -65,6 +65,8 @@
     <Compile Include="unit/MutationObserver.test.fs" />
     <!-- Fullscreen Tests -->
     <Compile Include="unit/Fullscreen.test.fs" />
+    <!-- Geolocation Tests -->
+    <Compile Include="unit/Geolocation.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -123,6 +125,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.MutationObserver/TakinProfit.Solid.Primitives.MutationObserver.fsproj" />
     <!-- Reference Fullscreen primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Fullscreen/TakinProfit.Solid.Primitives.Fullscreen.fsproj" />
+    <!-- Reference Geolocation primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Geolocation/TakinProfit.Solid.Primitives.Geolocation.fsproj" />
   </ItemGroup>
 
 </Project>
