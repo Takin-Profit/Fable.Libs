@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Primitives.Promise</PackageId>
+    <Description>Solid.js promise primitives for F# Fable applications</Description>
+    <PackageTags>fsharp;fable;solid-js;promise;async;timeout;reactive</PackageTags>
+
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="@solid-primitives/promise" Version=">= 1.0.0 &lt; 2.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Promise.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Fable.Promise" Version="3.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+</Project>

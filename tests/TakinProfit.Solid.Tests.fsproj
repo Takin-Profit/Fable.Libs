@@ -51,6 +51,8 @@
     <Compile Include="unit/Memo.test.fs" />
     <!-- Keyed Tests -->
     <Compile Include="unit/Keyed.test.fs" />
+    <!-- Promise Tests -->
+    <Compile Include="unit/Promise.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -95,6 +97,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Memo/TakinProfit.Solid.Primitives.Memo.fsproj" />
     <!-- Reference Keyed primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Keyed/TakinProfit.Solid.Primitives.Keyed.fsproj" />
+    <!-- Reference Promise primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Promise/TakinProfit.Solid.Primitives.Promise.fsproj" />
   </ItemGroup>
 
 </Project>
