@@ -69,6 +69,8 @@
     <Compile Include="unit/Geolocation.test.fs" />
     <!-- EventProps Tests -->
     <Compile Include="unit/EventProps.test.fs" />
+    <!-- TransitionGroup Tests -->
+    <Compile Include="unit/TransitionGroup.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -131,6 +133,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Geolocation/TakinProfit.Solid.Primitives.Geolocation.fsproj" />
     <!-- Reference EventProps primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
+    <!-- Reference TransitionGroup -->
+    <ProjectReference Include="../src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
   </ItemGroup>
 
 </Project>
