@@ -29,6 +29,8 @@
     <Compile Include="unit/Permission.test.fs" />
     <!-- Storage Tests -->
     <Compile Include="unit/Storage.test.fs" />
+    <!-- EventListener Tests -->
+    <Compile Include="unit/EventListener.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -51,6 +53,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Permission/TakinProfit.Solid.Primitives.Permission.fsproj" />
     <!-- Reference Storage primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Storage/TakinProfit.Solid.Primitives.Storage.fsproj" />
+    <!-- Reference EventListener primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventListener/TakinProfit.Solid.Primitives.EventListener.fsproj" />
   </ItemGroup>
 
 </Project>
