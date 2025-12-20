@@ -14,6 +14,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.Scheduled/TakinProfit.Solid.Primitives.Scheduled.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Timer/TakinProfit.Solid.Primitives.Timer.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Resource/TakinProfit.Solid.Primitives.Resource.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.ActiveElement/TakinProfit.Solid.Primitives.ActiveElement.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
