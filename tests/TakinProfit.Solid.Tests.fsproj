@@ -47,6 +47,8 @@
     <Compile Include="unit/Clipboard.test.fs" />
     <!-- Date Tests -->
     <Compile Include="unit/Date.test.fs" />
+    <!-- Memo Tests -->
+    <Compile Include="unit/Memo.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -87,6 +89,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Clipboard/TakinProfit.Solid.Primitives.Clipboard.fsproj" />
     <!-- Reference Date primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Date/TakinProfit.Solid.Primitives.Date.fsproj" />
+    <!-- Reference Memo primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Memo/TakinProfit.Solid.Primitives.Memo.fsproj" />
   </ItemGroup>
 
 </Project>
