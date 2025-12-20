@@ -31,6 +31,8 @@
     <Compile Include="unit/Storage.test.fs" />
     <!-- EventListener Tests -->
     <Compile Include="unit/EventListener.test.fs" />
+    <!-- Scheduled Tests -->
+    <Compile Include="unit/Scheduled.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -55,6 +57,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Storage/TakinProfit.Solid.Primitives.Storage.fsproj" />
     <!-- Reference EventListener primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventListener/TakinProfit.Solid.Primitives.EventListener.fsproj" />
+    <!-- Reference Scheduled primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Scheduled/TakinProfit.Solid.Primitives.Scheduled.fsproj" />
   </ItemGroup>
 
 </Project>
