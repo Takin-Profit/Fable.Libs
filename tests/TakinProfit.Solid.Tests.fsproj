@@ -55,6 +55,8 @@
     <Compile Include="unit/Promise.test.fs" />
     <!-- Props Tests -->
     <Compile Include="unit/Props.test.fs" />
+    <!-- Share Tests -->
+    <Compile Include="unit/Share.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -103,6 +105,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Promise/TakinProfit.Solid.Primitives.Promise.fsproj" />
     <!-- Reference Props primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Props/TakinProfit.Solid.Primitives.Props.fsproj" />
+    <!-- Reference Share primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Share/TakinProfit.Solid.Primitives.Share.fsproj" />
   </ItemGroup>
 
 </Project>
