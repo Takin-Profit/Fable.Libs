@@ -49,6 +49,8 @@
     <Compile Include="unit/Date.test.fs" />
     <!-- Memo Tests -->
     <Compile Include="unit/Memo.test.fs" />
+    <!-- Keyed Tests -->
+    <Compile Include="unit/Keyed.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -91,6 +93,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Date/TakinProfit.Solid.Primitives.Date.fsproj" />
     <!-- Reference Memo primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Memo/TakinProfit.Solid.Primitives.Memo.fsproj" />
+    <!-- Reference Keyed primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Keyed/TakinProfit.Solid.Primitives.Keyed.fsproj" />
   </ItemGroup>
 
 </Project>

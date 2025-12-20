@@ -20,6 +20,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.Clipboard/TakinProfit.Solid.Primitives.Clipboard.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Date/TakinProfit.Solid.Primitives.Date.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Memo/TakinProfit.Solid.Primitives.Memo.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Keyed/TakinProfit.Solid.Primitives.Keyed.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
