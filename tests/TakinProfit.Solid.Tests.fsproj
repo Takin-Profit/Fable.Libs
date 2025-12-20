@@ -39,6 +39,8 @@
     <Compile Include="unit/Resource.test.fs" />
     <!-- ActiveElement Tests -->
     <Compile Include="unit/ActiveElement.test.fs" />
+    <!-- Audio Tests -->
+    <Compile Include="unit/Audio.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -71,6 +73,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Resource/TakinProfit.Solid.Primitives.Resource.fsproj" />
     <!-- Reference ActiveElement primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.ActiveElement/TakinProfit.Solid.Primitives.ActiveElement.fsproj" />
+    <!-- Reference Audio primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Audio/TakinProfit.Solid.Primitives.Audio.fsproj" />
   </ItemGroup>
 
 </Project>
