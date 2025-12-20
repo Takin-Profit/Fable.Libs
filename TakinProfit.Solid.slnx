@@ -17,6 +17,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.ActiveElement/TakinProfit.Solid.Primitives.ActiveElement.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Audio/TakinProfit.Solid.Primitives.Audio.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Scroll/TakinProfit.Solid.Primitives.Scroll.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Clipboard/TakinProfit.Solid.Primitives.Clipboard.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />

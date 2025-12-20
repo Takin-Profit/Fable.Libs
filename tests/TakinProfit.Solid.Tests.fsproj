@@ -43,6 +43,8 @@
     <Compile Include="unit/Audio.test.fs" />
     <!-- Scroll Tests -->
     <Compile Include="unit/Scroll.test.fs" />
+    <!-- Clipboard Tests -->
+    <Compile Include="unit/Clipboard.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -79,6 +81,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Audio/TakinProfit.Solid.Primitives.Audio.fsproj" />
     <!-- Reference Scroll primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Scroll/TakinProfit.Solid.Primitives.Scroll.fsproj" />
+    <!-- Reference Clipboard primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Clipboard/TakinProfit.Solid.Primitives.Clipboard.fsproj" />
   </ItemGroup>
 
 </Project>
