@@ -29,14 +29,14 @@ let malformedToken = "not.a.valid.token"
 // useJwt Tests
 // =============================================================================
 
-describe "JwtPrimitives.useJwt" (fun () ->
+describe "useJwt" (fun () ->
 
     it "decodes valid token payload" (fun () ->
         Solid.createRoot (fun _ ->
             let token, _ = Solid.createSignal validToken
-            let jwt = JwtPrimitives.useJwtSimple token
+            let jwt = useJwt<JwtPayload, JwtHeader, unit> token { fallbackValue = (); onError = None }
 
-            match jwt.Payload() with
+            match jwt.payload() with
             | Ok payload ->
                 expect(payload.sub).toEqual(Some "1234567890")
             | Error _ ->
@@ -47,9 +47,9 @@ describe "JwtPrimitives.useJwt" (fun () ->
     it "decodes valid token header" (fun () ->
         Solid.createRoot (fun _ ->
             let token, _ = Solid.createSignal validToken
-            let jwt = JwtPrimitives.useJwtSimple token
+            let jwt = useJwt<JwtPayload, JwtHeader, unit> token { fallbackValue = (); onError = None }
 
-            match jwt.Header() with
+            match jwt.header() with
             | Ok header ->
                 expect(header.alg).toEqual(Some "HS256")
                 expect(header.typ).toEqual(Some "JWT")
@@ -61,9 +61,9 @@ describe "JwtPrimitives.useJwt" (fun () ->
     it "returns error for malformed token" (fun () ->
         Solid.createRoot (fun _ ->
             let token, _ = Solid.createSignal malformedToken
-            let jwt = JwtPrimitives.useJwtSimple token
+            let jwt = useJwt<JwtPayload, JwtHeader, unit> token { fallbackValue = (); onError = None }
 
-            match jwt.Payload() with
+            match jwt.payload() with
             | Ok _ -> failwith "Expected Error"
             | Error () -> expect(true).toBe true
         )
@@ -72,10 +72,10 @@ describe "JwtPrimitives.useJwt" (fun () ->
     it "reactively updates when token changes" (fun () ->
         Solid.createRoot (fun _ ->
             let token, setToken = Solid.createSignal validToken
-            let jwt = JwtPrimitives.useJwtSimple token
+            let jwt = useJwt<JwtPayload, JwtHeader, unit> token { fallbackValue = (); onError = None }
 
             // Initial value
-            match jwt.Payload() with
+            match jwt.payload() with
             | Ok p1 -> expect(p1.sub).toEqual(Some "1234567890")
             | Error _ -> failwith "Expected Ok"
 
@@ -83,7 +83,7 @@ describe "JwtPrimitives.useJwt" (fun () ->
             setToken expiredToken
 
             // Should reflect new token
-            match jwt.Payload() with
+            match jwt.payload() with
             | Ok p2 -> expect(p2.sub).toEqual(Some "user456")
             | Error _ -> failwith "Expected Ok after update"
         )
@@ -93,15 +93,15 @@ describe "JwtPrimitives.useJwt" (fun () ->
         Solid.createRoot (fun _ ->
             let mutable errorCalled = false
             let options: UseJwtOptions<unit> = {
-                FallbackValue = ()
-                OnError = Some (fun _ -> errorCalled <- true)
+                fallbackValue = ()
+                onError = Some (fun _ -> errorCalled <- true)
             }
 
             let token, _ = Solid.createSignal malformedToken
-            let jwt = JwtPrimitives.useJwtStandard token options
+            let jwt = useJwt<JwtPayload, JwtHeader, unit> token options
 
             // Access payload to trigger decode
-            let _ = jwt.Payload()
+            let _ = jwt.payload()
 
             expect(errorCalled).toBe true
         )
@@ -112,101 +112,44 @@ describe "JwtPrimitives.useJwt" (fun () ->
 // Utility Function Tests
 // =============================================================================
 
-describe "JwtPrimitives.isExpired" (fun () ->
+describe "isJwtExpired" (fun () ->
 
     it "returns true for expired token" (fun () ->
         let payload = JwtDecode.decode expiredToken
-        let result = JwtPrimitives.isExpired payload
+        let result = isJwtExpired payload
         expect(result).toBe true
     )
 
     it "returns false for future token" (fun () ->
         let payload = JwtDecode.decode futureToken
-        let result = JwtPrimitives.isExpired payload
+        let result = isJwtExpired payload
         expect(result).toBe false
     )
 
     it "returns true for token without exp" (fun () ->
         let payload = JwtDecode.decode validToken
-        let result = JwtPrimitives.isExpired payload
+        let result = isJwtExpired payload
         expect(result).toBe true
     )
 )
 
-describe "JwtPrimitives.getTimeToExpiry" (fun () ->
+describe "getJwtTimeToExpiry" (fun () ->
 
     it "returns zero for expired token" (fun () ->
         let payload = JwtDecode.decode expiredToken
-        let result = JwtPrimitives.getTimeToExpiry payload
-        expect(result).toEqual TimeSpan.Zero
+        let result = getJwtTimeToExpiry payload
+        expect(result).toBe 0.0
     )
 
     it "returns positive time for future token" (fun () ->
         let payload = JwtDecode.decode futureToken
-        let result = JwtPrimitives.getTimeToExpiry payload
-        expect(result > TimeSpan.Zero).toBe true
+        let result = getJwtTimeToExpiry payload
+        expect(result > 0.0).toBe true
     )
 
     it "returns zero for token without exp" (fun () ->
         let payload = JwtDecode.decode validToken
-        let result = JwtPrimitives.getTimeToExpiry payload
-        expect(result).toEqual TimeSpan.Zero
-    )
-)
-
-describe "JwtPrimitives.isTokenExpired" (fun () ->
-
-    it "returns true for expired token string" (fun () ->
-        expect(JwtPrimitives.isTokenExpired expiredToken).toBe true
-    )
-
-    it "returns false for future token string" (fun () ->
-        expect(JwtPrimitives.isTokenExpired futureToken).toBe false
-    )
-
-    it "returns true for malformed token" (fun () ->
-        expect(JwtPrimitives.isTokenExpired malformedToken).toBe true
-    )
-)
-
-// =============================================================================
-// Reactive Accessor Tests
-// =============================================================================
-
-describe "JwtPrimitives.createExpiredAccessor" (fun () ->
-
-    it "returns reactive expiration status" (fun () ->
-        Solid.createRoot (fun _ ->
-            let token, setToken = Solid.createSignal futureToken
-            let isExpired = JwtPrimitives.createExpiredAccessor token
-
-            // Future token is not expired
-            expect(isExpired()).toBe false
-
-            // Change to expired token
-            setToken expiredToken
-
-            // Should now be expired
-            expect(isExpired()).toBe true
-        )
-    )
-)
-
-describe "JwtPrimitives.createTimeToExpiryAccessor" (fun () ->
-
-    it "returns reactive time to expiry" (fun () ->
-        Solid.createRoot (fun _ ->
-            let token, setToken = Solid.createSignal futureToken
-            let timeToExpiry = JwtPrimitives.createTimeToExpiryAccessor token
-
-            // Future token has positive time
-            expect(timeToExpiry() > TimeSpan.Zero).toBe true
-
-            // Change to expired token
-            setToken expiredToken
-
-            // Expired token has zero time
-            expect(timeToExpiry()).toEqual TimeSpan.Zero
-        )
+        let result = getJwtTimeToExpiry payload
+        expect(result).toBe 0.0
     )
 )

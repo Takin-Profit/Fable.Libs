@@ -7,6 +7,7 @@
     <Project Path="src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
     <Project Path="src/TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Jwt/TakinProfit.Solid.Primitives.Jwt.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Connectivity/TakinProfit.Solid.Primitives.Connectivity.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
