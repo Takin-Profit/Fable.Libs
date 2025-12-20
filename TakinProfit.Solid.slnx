@@ -31,6 +31,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.Geolocation/TakinProfit.Solid.Primitives.Geolocation.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
     <Project Path="src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />

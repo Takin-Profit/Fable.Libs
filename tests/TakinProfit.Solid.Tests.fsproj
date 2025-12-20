@@ -71,6 +71,8 @@
     <Compile Include="unit/EventProps.test.fs" />
     <!-- TransitionGroup Tests -->
     <Compile Include="unit/TransitionGroup.test.fs" />
+    <!-- Refs Tests -->
+    <Compile Include="unit/Refs.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -135,6 +137,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
     <!-- Reference TransitionGroup -->
     <ProjectReference Include="../src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
+    <!-- Reference Refs primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
   </ItemGroup>
 
 </Project>
