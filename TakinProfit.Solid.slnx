@@ -29,6 +29,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.MutationObserver/TakinProfit.Solid.Primitives.MutationObserver.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Fullscreen/TakinProfit.Solid.Primitives.Fullscreen.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Geolocation/TakinProfit.Solid.Primitives.Geolocation.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />

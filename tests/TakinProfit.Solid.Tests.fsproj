@@ -67,6 +67,8 @@
     <Compile Include="unit/Fullscreen.test.fs" />
     <!-- Geolocation Tests -->
     <Compile Include="unit/Geolocation.test.fs" />
+    <!-- EventProps Tests -->
+    <Compile Include="unit/EventProps.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -127,6 +129,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Fullscreen/TakinProfit.Solid.Primitives.Fullscreen.fsproj" />
     <!-- Reference Geolocation primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Geolocation/TakinProfit.Solid.Primitives.Geolocation.fsproj" />
+    <!-- Reference EventProps primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
   </ItemGroup>
 
 </Project>

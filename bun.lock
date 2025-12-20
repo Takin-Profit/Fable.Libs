@@ -12,6 +12,7 @@
         "@solid-primitives/connectivity": "^0.4.3",
         "@solid-primitives/date": "^2.1.4",
         "@solid-primitives/event-listener": "^2.4.3",
+        "@solid-primitives/event-props": "^0.3.1",
         "@solid-primitives/fullscreen": "^1.3.3",
         "@solid-primitives/geolocation": "^1.5.2",
         "@solid-primitives/keyed": "^1.5.2",
@@ -376,6 +377,8 @@
     "@solid-primitives/date": ["@solid-primitives/date@2.1.4", "", { "dependencies": { "@solid-primitives/memo": "^1.4.3", "@solid-primitives/timer": "^1.4.3", "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-HN5r2991UlMP4yQvbSppGzbQWuGqV2aSvIs6R19XwFG1yvlnClYaYDupUssl23mnTbXby0jJK33H3diURtPLMA=="],
 
     "@solid-primitives/event-listener": ["@solid-primitives/event-listener@2.4.3", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-h4VqkYFv6Gf+L7SQj+Y6puigL/5DIi7x5q07VZET7AWcS+9/G3WfIE9WheniHWJs51OEkRB43w6lDys5YeFceg=="],
+
+    "@solid-primitives/event-props": ["@solid-primitives/event-props@0.3.1", "", { "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-KCQBRf2dFMSiGztzO8hHbd0OKcbCk622Mfup0gGIiR4xqmmFjcgs36d6F3fIQ5UEYoewyi4AANmZ/srqjzVOFA=="],
 
     "@solid-primitives/fullscreen": ["@solid-primitives/fullscreen@1.3.3", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-gjonOjhNosS40yWG2R7/5JwB5DiLgV5lu1h3H7bnvQQXvwS2fJYY+8hnsE/vQKTHv/vwfNFArUezYM55kGm0+w=="],
 
