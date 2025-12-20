@@ -8,6 +8,7 @@
         "@ionic/core": "^8.4.0",
         "@solid-primitives/connectivity": "^0.4.3",
         "@solid-primitives/permission": "^1.3.2",
+        "@solid-primitives/storage": "^4.3.3",
         "@solidjs/meta": "^0.29.4",
         "@solidjs/router": "^0.15.4",
         "ionicons": "^7.4.0",
@@ -352,6 +353,8 @@
     "@solid-primitives/permission": ["@solid-primitives/permission@1.3.2", "", { "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-rTWJgl+KCY7DP1njODUvDMB6ra3TC6vEaldI5yy3MK1DdmO7jO1u9/iDF1NtkJC2E4fGCSmfcij/FK4t2X8Xqg=="],
 
     "@solid-primitives/rootless": ["@solid-primitives/rootless@1.5.2", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-9HULb0QAzL2r47CCad0M+NKFtQ+LrGGNHZfteX/ThdGvKIg2o2GYhBooZubTCd/RTu2l2+Nw4s+dEfiDGvdrrQ=="],
+
+    "@solid-primitives/storage": ["@solid-primitives/storage@4.3.3", "", { "dependencies": { "@solid-primitives/utils": "^6.3.2" }, "peerDependencies": { "@tauri-apps/plugin-store": "*", "solid-js": "^1.6.12" }, "optionalPeers": ["@tauri-apps/plugin-store"] }, "sha512-ACbNwMZ1s8VAvld6EUXkDkX/US3IhtlPLxg6+B2s9MwNUugwdd51I98LPEaHrdLpqPmyzqgoJe0TxEFlf3Dqrw=="],
 
     "@solid-primitives/utils": ["@solid-primitives/utils@6.3.2", "", { "peerDependencies": { "solid-js": "^1.6.12" } }, "sha512-hZ/M/qr25QOCcwDPOHtGjxTD8w2mNyVAYvcfgwzBHq2RwNqHNdDNsMZYap20+ruRwW4A3Cdkczyoz0TSxLCAPQ=="],
 

@@ -27,6 +27,8 @@
     <Compile Include="unit/JwtPrimitives.test.fs" />
     <!-- Permission Tests -->
     <Compile Include="unit/Permission.test.fs" />
+    <!-- Storage Tests -->
+    <Compile Include="unit/Storage.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -47,6 +49,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Jwt/TakinProfit.Solid.Primitives.Jwt.fsproj" />
     <!-- Reference Permission primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Permission/TakinProfit.Solid.Primitives.Permission.fsproj" />
+    <!-- Reference Storage primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Storage/TakinProfit.Solid.Primitives.Storage.fsproj" />
   </ItemGroup>
 
 </Project>

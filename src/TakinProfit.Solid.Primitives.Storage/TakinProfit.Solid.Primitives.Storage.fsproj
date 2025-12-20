@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Primitives.Storage</PackageId>
+    <Description>Solid.js storage primitives for persistent reactive state in F# Fable applications</Description>
+    <PackageTags>fsharp;fable;solid-js;storage;localStorage;sessionStorage;cookies;persistence;primitives;reactive</PackageTags>
+
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="@solid-primitives/storage" Version=">= 4.0.0 &lt; 5.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Storage.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+</Project>

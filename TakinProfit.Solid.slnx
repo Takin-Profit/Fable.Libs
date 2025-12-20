@@ -9,6 +9,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.Jwt/TakinProfit.Solid.Primitives.Jwt.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Connectivity/TakinProfit.Solid.Primitives.Connectivity.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Permission/TakinProfit.Solid.Primitives.Permission.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Storage/TakinProfit.Solid.Primitives.Storage.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
