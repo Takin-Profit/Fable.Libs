@@ -22,6 +22,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.Memo/TakinProfit.Solid.Primitives.Memo.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Keyed/TakinProfit.Solid.Primitives.Keyed.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Promise/TakinProfit.Solid.Primitives.Promise.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.Props/TakinProfit.Solid.Primitives.Props.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />

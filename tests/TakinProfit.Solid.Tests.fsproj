@@ -53,6 +53,8 @@
     <Compile Include="unit/Keyed.test.fs" />
     <!-- Promise Tests -->
     <Compile Include="unit/Promise.test.fs" />
+    <!-- Props Tests -->
+    <Compile Include="unit/Props.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -99,6 +101,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Keyed/TakinProfit.Solid.Primitives.Keyed.fsproj" />
     <!-- Reference Promise primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Promise/TakinProfit.Solid.Primitives.Promise.fsproj" />
+    <!-- Reference Props primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Props/TakinProfit.Solid.Primitives.Props.fsproj" />
   </ItemGroup>
 
 </Project>
