@@ -45,6 +45,8 @@
     <Compile Include="unit/Scroll.test.fs" />
     <!-- Clipboard Tests -->
     <Compile Include="unit/Clipboard.test.fs" />
+    <!-- Date Tests -->
+    <Compile Include="unit/Date.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -83,6 +85,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Scroll/TakinProfit.Solid.Primitives.Scroll.fsproj" />
     <!-- Reference Clipboard primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Clipboard/TakinProfit.Solid.Primitives.Clipboard.fsproj" />
+    <!-- Reference Date primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Date/TakinProfit.Solid.Primitives.Date.fsproj" />
   </ItemGroup>
 
 </Project>
