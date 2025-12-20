@@ -61,6 +61,8 @@
     <Compile Include="unit/Map.test.fs" />
     <!-- Set Tests -->
     <Compile Include="unit/Set.test.fs" />
+    <!-- MutationObserver Tests -->
+    <Compile Include="unit/MutationObserver.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -115,6 +117,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Map/TakinProfit.Solid.Primitives.Map.fsproj" />
     <!-- Reference Set primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Set/TakinProfit.Solid.Primitives.Set.fsproj" />
+    <!-- Reference MutationObserver primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.MutationObserver/TakinProfit.Solid.Primitives.MutationObserver.fsproj" />
   </ItemGroup>
 
 </Project>
