@@ -23,6 +23,8 @@
     <Compile Include="unit/Meta.test.fs" />
     <!-- JwtDecode Tests -->
     <Compile Include="unit/JwtDecode.test.fs" />
+    <!-- JwtPrimitives Tests -->
+    <Compile Include="unit/JwtPrimitives.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -39,6 +41,8 @@
     <ProjectReference Include="../src/TakinProfit.Vitest/TakinProfit.Vitest.fsproj" />
     <!-- Reference jwt-decode bindings -->
     <ProjectReference Include="../src/TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
+    <!-- Reference JWT primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Jwt/TakinProfit.Solid.Primitives.Jwt.fsproj" />
   </ItemGroup>
 
 </Project>

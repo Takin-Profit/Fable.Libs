@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Primitives.Jwt</PackageId>
+    <Description>Solid.js JWT primitives for reactive token management in F# Fable applications</Description>
+    <PackageTags>fsharp;fable;solid-js;jwt;authentication;primitives;reactive</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Jwt.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+    <ProjectReference Include="../TakinProfit.JwtDecode/TakinProfit.JwtDecode.fsproj" />
+  </ItemGroup>
+
+</Project>
