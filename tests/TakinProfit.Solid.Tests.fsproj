@@ -73,6 +73,8 @@
     <Compile Include="unit/TransitionGroup.test.fs" />
     <!-- Refs Tests -->
     <Compile Include="unit/Refs.test.fs" />
+    <!-- LogLevel Tests -->
+    <Compile Include="unit/LogLevel.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -139,6 +141,8 @@
     <ProjectReference Include="../src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
     <!-- Reference Refs primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
+    <!-- Reference LogLevel -->
+    <ProjectReference Include="../src/TakinProfit.LogLevel/TakinProfit.LogLevel.fsproj" />
   </ItemGroup>
 
 </Project>

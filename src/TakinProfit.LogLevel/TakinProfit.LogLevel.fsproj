@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.LogLevel</PackageId>
+    <Description>Fable bindings for loglevel - minimal lightweight logging for JavaScript</Description>
+    <PackageTags>fsharp;fable;logging;loglevel;console</PackageTags>
+
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="loglevel" Version=">= 1.9.0 &lt; 2.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="LogLevel.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="4.*" />
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>

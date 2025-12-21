@@ -32,6 +32,7 @@
     <Project Path="src/TakinProfit.Solid.Primitives.EventProps/TakinProfit.Solid.Primitives.EventProps.fsproj" />
     <Project Path="src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
+    <Project Path="src/TakinProfit.LogLevel/TakinProfit.LogLevel.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
