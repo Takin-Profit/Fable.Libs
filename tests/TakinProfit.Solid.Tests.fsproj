@@ -80,6 +80,8 @@
     <Compile Include="unit/SolidDevtools.Logger.test.fs" />
     <Compile Include="unit/SolidDevtools.Overlay.test.fs" />
     <Compile Include="unit/SolidDevtools.test.fs" />
+    <!-- VitePluginPwa Tests -->
+    <Compile Include="unit/VitePluginPwa.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -153,6 +155,8 @@
     <ProjectReference Include="../src/TakinProfit.SolidDevtools.Logger/TakinProfit.SolidDevtools.Logger.fsproj" />
     <ProjectReference Include="../src/TakinProfit.SolidDevtools.Overlay/TakinProfit.SolidDevtools.Overlay.fsproj" />
     <ProjectReference Include="../src/TakinProfit.SolidDevtools/TakinProfit.SolidDevtools.fsproj" />
+    <!-- Reference VitePluginPwa -->
+    <ProjectReference Include="../src/TakinProfit.Solid.VitePluginPwa/TakinProfit.Solid.VitePluginPwa.fsproj" />
   </ItemGroup>
 
 </Project>
