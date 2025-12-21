@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.SolidDevtools.Logger</PackageId>
+    <Description>Fable bindings for @solid-devtools/logger - console debugging utilities</Description>
+    <PackageTags>fsharp;fable;solid-js;devtools;logger;debug</PackageTags>
+
+    <!-- Femto: Native dependency -->
+    <NpmDependencies>
+      <NpmPackage Name="@solid-devtools/logger" Version=">= 0.9.0 &lt; 1.0.0" ResolutionStrategy="Max" />
+    </NpmDependencies>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Logger.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Core" Version="4.*" />
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+</Project>

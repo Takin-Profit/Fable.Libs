@@ -75,6 +75,11 @@
     <Compile Include="unit/Refs.test.fs" />
     <!-- LogLevel Tests -->
     <Compile Include="unit/LogLevel.test.fs" />
+    <!-- SolidDevtools Tests -->
+    <Compile Include="unit/SolidDevtools.Debugger.test.fs" />
+    <Compile Include="unit/SolidDevtools.Logger.test.fs" />
+    <Compile Include="unit/SolidDevtools.Overlay.test.fs" />
+    <Compile Include="unit/SolidDevtools.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -143,6 +148,11 @@
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
     <!-- Reference LogLevel -->
     <ProjectReference Include="../src/TakinProfit.LogLevel/TakinProfit.LogLevel.fsproj" />
+    <!-- Reference SolidDevtools -->
+    <ProjectReference Include="../src/TakinProfit.SolidDevtools.Debugger/TakinProfit.SolidDevtools.Debugger.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.SolidDevtools.Logger/TakinProfit.SolidDevtools.Logger.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.SolidDevtools.Overlay/TakinProfit.SolidDevtools.Overlay.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.SolidDevtools/TakinProfit.SolidDevtools.fsproj" />
   </ItemGroup>
 
 </Project>

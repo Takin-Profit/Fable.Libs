@@ -33,6 +33,10 @@
     <Project Path="src/TakinProfit.Solid.TransitionGroup/TakinProfit.Solid.TransitionGroup.fsproj" />
     <Project Path="src/TakinProfit.Solid.Primitives.Refs/TakinProfit.Solid.Primitives.Refs.fsproj" />
     <Project Path="src/TakinProfit.LogLevel/TakinProfit.LogLevel.fsproj" />
+    <Project Path="src/TakinProfit.SolidDevtools.Debugger/TakinProfit.SolidDevtools.Debugger.fsproj" />
+    <Project Path="src/TakinProfit.SolidDevtools.Logger/TakinProfit.SolidDevtools.Logger.fsproj" />
+    <Project Path="src/TakinProfit.SolidDevtools.Overlay/TakinProfit.SolidDevtools.Overlay.fsproj" />
+    <Project Path="src/TakinProfit.SolidDevtools/TakinProfit.SolidDevtools.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />
