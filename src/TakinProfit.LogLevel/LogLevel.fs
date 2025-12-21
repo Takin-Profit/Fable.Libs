@@ -277,3 +277,100 @@ module LogLevelPresets =
     /// Check if info logging is enabled
     let isInfoEnabled () : bool =
         getLevel() <= LogLevelNumber.Info
+
+// =============================================================================
+// Prefix Plugin (loglevel-plugin-prefix)
+// =============================================================================
+
+/// Options for configuring the prefix plugin
+type PrefixOptions =
+    { /// Template string with placeholders: %t (timestamp), %l (level), %n (name)
+      template: string option
+      /// Function to format the level string
+      levelFormatter: (string -> string) option
+      /// Function to format the logger name
+      nameFormatter: (string option -> string) option
+      /// Function to format the timestamp
+      timestampFormatter: (System.DateTime -> string) option
+      /// Custom format function (overrides template)
+      format: (string -> string option -> System.DateTime -> string) option }
+
+module PrefixOptions =
+    /// Default/empty options
+    let empty: PrefixOptions =
+        { template = None
+          levelFormatter = None
+          nameFormatter = None
+          timestampFormatter = None
+          format = None }
+
+    /// Default template: "[%t] %l:"
+    let defaults: PrefixOptions =
+        { empty with template = Some "[%t] %l:" }
+
+    /// Template with logger name: "[%t] %l (%n):"
+    let withName: PrefixOptions =
+        { empty with template = Some "[%t] %l (%n):" }
+
+    /// Create options with a custom template
+    let withTemplate (template: string) : PrefixOptions =
+        { empty with template = Some template }
+
+    /// Create options with a custom format function
+    let withFormat (format: string -> string option -> System.DateTime -> string) : PrefixOptions =
+        { empty with format = Some format }
+
+    /// Convert to JS object
+    let toJsObj (opts: PrefixOptions) : obj =
+        createObj [
+            if opts.template.IsSome then "template" ==> opts.template.Value
+            if opts.levelFormatter.IsSome then "levelFormatter" ==> opts.levelFormatter.Value
+            if opts.nameFormatter.IsSome then "nameFormatter" ==> opts.nameFormatter.Value
+            if opts.timestampFormatter.IsSome then "timestampFormatter" ==> opts.timestampFormatter.Value
+            if opts.format.IsSome then
+                "format" ==> (fun level name timestamp -> opts.format.Value level name timestamp)
+        ]
+
+/// Prefix plugin module
+module Prefix =
+
+    [<Import("default", "loglevel-plugin-prefix")>]
+    let private prefixPlugin: obj = jsNative
+
+    /// Register the prefix plugin with loglevel (must be called once before apply)
+    let reg () : unit =
+        emitJsExpr (prefixPlugin, log) "$0.reg($1)"
+
+    /// Apply prefix formatting to the root logger with default options
+    let apply () : Logger =
+        emitJsExpr (prefixPlugin, log) "$0.apply($1)"
+
+    /// Apply prefix formatting to the root logger with options
+    let applyWithOptions (options: PrefixOptions) : Logger =
+        let jsOpts = PrefixOptions.toJsObj options
+        emitJsExpr (prefixPlugin, log, jsOpts) "$0.apply($1, $2)"
+
+    /// Apply prefix formatting to a specific logger
+    let applyToLogger (logger: Logger) : Logger =
+        emitJsExpr (prefixPlugin, logger) "$0.apply($1)"
+
+    /// Apply prefix formatting to a specific logger with options
+    let applyToLoggerWithOptions (logger: Logger) (options: PrefixOptions) : Logger =
+        let jsOpts = PrefixOptions.toJsObj options
+        emitJsExpr (prefixPlugin, logger, jsOpts) "$0.apply($1, $2)"
+
+    /// Quick setup: register and apply with default prefix
+    let setup () : unit =
+        reg()
+        apply() |> ignore
+
+    /// Quick setup with custom template
+    let setupWithTemplate (template: string) : unit =
+        reg()
+        applyWithOptions (PrefixOptions.withTemplate template) |> ignore
+
+    /// Quick setup with custom format function
+    let setupWithFormat (format: string -> string option -> System.DateTime -> string) : unit =
+        reg()
+        applyWithOptions (PrefixOptions.withFormat format) |> ignore
+

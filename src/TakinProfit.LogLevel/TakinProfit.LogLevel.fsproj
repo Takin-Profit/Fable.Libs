@@ -8,6 +8,7 @@
     <!-- Femto: Native dependency -->
     <NpmDependencies>
       <NpmPackage Name="loglevel" Version=">= 1.9.0 &lt; 2.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="loglevel-plugin-prefix" Version=">= 0.8.0 &lt; 1.0.0" ResolutionStrategy="Max" />
     </NpmDependencies>
   </PropertyGroup>
 

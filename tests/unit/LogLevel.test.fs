@@ -250,3 +250,76 @@ describe "LogLevel Presets" (fun () ->
         expect(result = true || result = false).toBe true
     )
 )
+
+// =============================================================================
+// Prefix Plugin Tests
+// =============================================================================
+
+describe "PrefixOptions" (fun () ->
+
+    it "empty creates default options" (fun () ->
+        let opts = PrefixOptions.empty
+        expect(opts.template).toBe None
+        expect(opts.format).toBe None
+    )
+
+    it "defaults has template" (fun () ->
+        let opts = PrefixOptions.defaults
+        expect(opts.template.IsSome).toBe true
+    )
+
+    it "withName has template with name placeholder" (fun () ->
+        let opts = PrefixOptions.withName
+        expect(opts.template.IsSome).toBe true
+    )
+
+    it "withTemplate creates options with template" (fun () ->
+        let opts = PrefixOptions.withTemplate "[%t] %l:"
+        expect(opts.template).toBe (Some "[%t] %l:")
+    )
+
+    it "withFormat creates options with format function" (fun () ->
+        let format = fun level name timestamp -> sprintf "%s: %A" level name
+        let opts = PrefixOptions.withFormat format
+        expect(opts.format.IsSome).toBe true
+    )
+
+    it "toJsObj is defined" (fun () ->
+        expect(PrefixOptions.toJsObj).toBeDefined()
+    )
+)
+
+describe "Prefix Module" (fun () ->
+
+    it "Prefix.reg is defined" (fun () ->
+        expect(Prefix.reg).toBeDefined()
+    )
+
+    it "Prefix.apply is defined" (fun () ->
+        expect(Prefix.apply).toBeDefined()
+    )
+
+    it "Prefix.applyWithOptions is defined" (fun () ->
+        expect(Prefix.applyWithOptions).toBeDefined()
+    )
+
+    it "Prefix.applyToLogger is defined" (fun () ->
+        expect(Prefix.applyToLogger).toBeDefined()
+    )
+
+    it "Prefix.applyToLoggerWithOptions is defined" (fun () ->
+        expect(Prefix.applyToLoggerWithOptions).toBeDefined()
+    )
+
+    it "Prefix.setup is defined" (fun () ->
+        expect(Prefix.setup).toBeDefined()
+    )
+
+    it "Prefix.setupWithTemplate is defined" (fun () ->
+        expect(Prefix.setupWithTemplate).toBeDefined()
+    )
+
+    it "Prefix.setupWithFormat is defined" (fun () ->
+        expect(Prefix.setupWithFormat).toBeDefined()
+    )
+)
