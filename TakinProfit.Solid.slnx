@@ -38,6 +38,7 @@
     <Project Path="src/TakinProfit.SolidDevtools.Overlay/TakinProfit.SolidDevtools.Overlay.fsproj" />
     <Project Path="src/TakinProfit.SolidDevtools/TakinProfit.SolidDevtools.fsproj" />
     <Project Path="src/TakinProfit.Solid.VitePluginPwa/TakinProfit.Solid.VitePluginPwa.fsproj" />
+    <Project Path="src/TakinProfit.Solid.Primitives.EventSource/TakinProfit.Solid.Primitives.EventSource.fsproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/TakinProfit.Solid.Tests.fsproj" />

@@ -16,6 +16,7 @@
     <Compile Include="unit/Html.test.fs" />
     <Compile Include="unit/SecondaryPrimitives.test.fs" />
     <Compile Include="unit/ReactiveUtilities.test.fs" />
+    <Compile Include="unit/ForIndex.test.fs" />
     <!-- Router Tests -->
     <Compile Include="unit/Router.Components.test.fs" />
     <Compile Include="unit/Router.Hooks.test.fs" />
@@ -82,6 +83,8 @@
     <Compile Include="unit/SolidDevtools.test.fs" />
     <!-- VitePluginPwa Tests -->
     <Compile Include="unit/VitePluginPwa.test.fs" />
+    <!-- EventSource Tests -->
+    <Compile Include="unit/EventSource.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -157,6 +160,8 @@
     <ProjectReference Include="../src/TakinProfit.SolidDevtools/TakinProfit.SolidDevtools.fsproj" />
     <!-- Reference VitePluginPwa -->
     <ProjectReference Include="../src/TakinProfit.Solid.VitePluginPwa/TakinProfit.Solid.VitePluginPwa.fsproj" />
+    <!-- Reference EventSource primitives -->
+    <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventSource/TakinProfit.Solid.Primitives.EventSource.fsproj" />
   </ItemGroup>
 
 </Project>

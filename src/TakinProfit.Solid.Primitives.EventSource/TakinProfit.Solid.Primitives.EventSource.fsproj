@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>TakinProfit.Solid.Primitives.EventSource</PackageId>
+    <Description>Server-Sent Events (SSE) primitives for reactive streaming in F# Fable SolidJS applications</Description>
+    <PackageTags>fsharp;fable;solid-js;sse;server-sent-events;eventsource;streaming;primitives;reactive</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="EventSource.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Fable.Package.SDK" Version="1.*">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Fable.Browser.EventSource" Version="1.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../TakinProfit.Solid/TakinProfit.Solid.fsproj" />
+  </ItemGroup>
+
+</Project>
