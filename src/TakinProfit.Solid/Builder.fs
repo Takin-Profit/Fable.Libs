@@ -14,7 +14,7 @@ type Directive = { name: string; value: obj }
 /// Represents a forced attribute (attr:name)
 type ForcedAttr = { name: string; value: obj }
 
-/// Represents a boolean attribute (bool:name)  
+/// Represents a boolean attribute (bool:name)
 type BoolAttr = { name: string; value: bool }
 
 /// Represents a @once static value override for a prop
@@ -52,41 +52,41 @@ type ElementBuilder(render: BuilderState -> JSX.Element) =
     member _.Zero() : BuilderState = BuilderState.empty
 
     /// Yield a JSX element child
-    member _.Yield(x: JSX.Element) : BuilderState = 
+    member _.Yield(x: JSX.Element) : BuilderState =
         { BuilderState.empty with Children = [ x ] }
 
     /// Yield text content as a child
-    member _.Yield(x: string) : BuilderState = 
+    member _.Yield(x: string) : BuilderState =
         { BuilderState.empty with Children = [ unbox<JSX.Element> x ] }
 
     /// Yield reactive int accessor (signal)
-    member _.Yield(accessor: unit -> int) : BuilderState = 
+    member _.Yield(accessor: unit -> int) : BuilderState =
         { BuilderState.empty with Children = [ unbox<JSX.Element> accessor ] }
 
     /// Yield reactive string accessor (signal)
-    member _.Yield(accessor: unit -> string) : BuilderState = 
+    member _.Yield(accessor: unit -> string) : BuilderState =
         { BuilderState.empty with Children = [ unbox<JSX.Element> accessor ] }
 
     /// Yield reactive float accessor (signal)
-    member _.Yield(accessor: unit -> float) : BuilderState = 
+    member _.Yield(accessor: unit -> float) : BuilderState =
         { BuilderState.empty with Children = [ unbox<JSX.Element> accessor ] }
 
     /// Yield another ElementBuilder as a child (runs it to get JSX.Element)
-    member this.Yield(builder: ElementBuilder) : BuilderState = 
+    member this.Yield(builder: ElementBuilder) : BuilderState =
         // Run the child builder with empty state to get its JSX.Element
         let childElement = builder.Run(fun () -> BuilderState.empty)
         { BuilderState.empty with Children = [ childElement ] }
 
     /// Yield multiple children from a sequence
-    member _.YieldFrom(xs: JSX.Element list) : BuilderState = 
+    member _.YieldFrom(xs: JSX.Element list) : BuilderState =
         { BuilderState.empty with Children = xs }
 
     /// Yield multiple children from an array
-    member _.YieldFrom(xs: JSX.Element array) : BuilderState = 
+    member _.YieldFrom(xs: JSX.Element array) : BuilderState =
         { BuilderState.empty with Children = xs |> Array.toList }
 
     /// Combine two states
-    member _.Combine(a: BuilderState, b: unit -> BuilderState) : BuilderState = 
+    member _.Combine(a: BuilderState, b: unit -> BuilderState) : BuilderState =
         let bState = b ()
         {
             Children = a.Children @ bState.Children
@@ -165,14 +165,14 @@ type ElementBuilder(render: BuilderState -> JSX.Element) =
 [<AutoOpen>]
 module BuilderHelpers =
     /// Helper to wrap children as a fragment for JSX interpolation.
-    /// Handles empty, single, and multiple children cases.
+    /// Always wraps in a fragment to ensure reactive functions are properly handled.
     let frag (items: JSX.Element list) : JSX.Element =
         let arr = items |> List.toArray
 
         match arr with
         | [||] -> JSX.html $"""<></>"""
-        | [| single |] -> single
-        | many -> JSX.html $"""<>{many}</>"""
+        // Always wrap in fragment to preserve reactivity for function children
+        | _ -> JSX.html $"""<>{arr}</>"""
 
     /// Convert directives list to a JS object for spreading
     /// Creates: { "use:name1": value1, "use:name2": value2 }
@@ -225,3 +225,5 @@ module BuilderHelpers =
         not (List.isEmpty state.BoolAttrs) ||
         not (List.isEmpty state.OnceValues) ||
         Option.isSome state.ClassList
+
+

@@ -49,3 +49,6 @@ playwright-report/
 *.tmp
 *.temp
 ionic-solidjs/
+Hawaii/
+solid-devtools/
+solid-docs/

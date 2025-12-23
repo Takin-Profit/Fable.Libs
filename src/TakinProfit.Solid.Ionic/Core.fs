@@ -42,15 +42,20 @@ module Core =
     [<ImportAll("@ionic/core/css/ionic.bundle.css")>]
     let private ionicCss: obj = jsNative
 
-    /// Import Ionicons (side effect)
+    /// Import all Ionicons
     [<ImportAll("ionicons/icons")>]
-    let private ionicons: obj = jsNative
+    let private allIcons: obj = jsNative
 
-    /// Force CSS and icon imports (side effects)
+    /// Register icons globally so ion-icon can find them by name
+    [<Import("addIcons", "ionicons")>]
+    let private addIcons: obj -> unit = jsNative
+
+    /// Force CSS imports and register all icons
     let private ensureImports () =
-        // Force evaluation to ensure imports happen
+        // Force evaluation to ensure CSS import happens
         ionicCss |> ignore
-        ionicons |> ignore
+        // Register all icons so they can be referenced by name
+        addIcons allIcons
 
     // ============================================================================
     // APP STARTUP HELPER

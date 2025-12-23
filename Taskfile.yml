@@ -5,14 +5,20 @@ vars:
   TESTS_DIR: tests
   EXAMPLE_DIR: example
   FABLE_OUTPUT: fable_output
-  
+
   # Project names
   SOLID_PROJECT: TakinProfit.Solid
   IONIC_PROJECT: TakinProfit.Solid.Ionic
-  
+  ROUTER_PROJECT: TakinProfit.Solid.Router
+  META_PROJECT: TakinProfit.Solid.Meta
+  VITEST_PROJECT: TakinProfit.Vitest
+
   # Paths
   SOLID_PATH: "{{.SRC_DIR}}/{{.SOLID_PROJECT}}"
   IONIC_PATH: "{{.SRC_DIR}}/{{.IONIC_PROJECT}}"
+  ROUTER_PATH: "{{.SRC_DIR}}/{{.ROUTER_PROJECT}}"
+  META_PATH: "{{.SRC_DIR}}/{{.META_PROJECT}}"
+  VITEST_PATH: "{{.SRC_DIR}}/{{.VITEST_PROJECT}}"
 
 tasks:
   default:
@@ -23,7 +29,7 @@ tasks:
   # ============================================================================
   # CLEAN TASKS
   # ============================================================================
-  
+
   clean:
     desc: Clean all build outputs
     cmds:
@@ -81,7 +87,7 @@ tasks:
   # ============================================================================
 
   build:
-    desc: Build all projects
+    desc: Build all projects (solid + ionic)
     deps: [restore:dotnet]
     cmds:
       - task: build:solid
@@ -99,12 +105,39 @@ tasks:
     cmds:
       - dotnet build {{.IONIC_PATH}}/{{.IONIC_PROJECT}}.fsproj
 
+  build:router:
+    desc: Build TakinProfit.Solid.Router
+    deps: [build:solid]
+    cmds:
+      - dotnet build {{.ROUTER_PATH}}/{{.ROUTER_PROJECT}}.fsproj
+
+  build:meta:
+    desc: Build TakinProfit.Solid.Meta
+    deps: [build:solid]
+    cmds:
+      - dotnet build {{.META_PATH}}/{{.META_PROJECT}}.fsproj
+
+  build:vitest:
+    desc: Build TakinProfit.Vitest
+    deps: [restore:dotnet]
+    cmds:
+      - dotnet build {{.VITEST_PATH}}/{{.VITEST_PROJECT}}.fsproj
+
+  build:all:
+    desc: Build all packages including router, meta, vitest
+    cmds:
+      - task: build:solid
+      - task: build:ionic
+      - task: build:router
+      - task: build:meta
+      - task: build:vitest
+
   # ============================================================================
   # FABLE COMPILATION TASKS
   # ============================================================================
 
   fable:
-    desc: Compile all projects with Fable
+    desc: Compile solid + ionic with Fable
     cmds:
       - task: fable:solid
       - task: fable:ionic
@@ -123,8 +156,30 @@ tasks:
       - rm -rf {{.FABLE_OUTPUT}}
       - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
 
+  fable:router:
+    desc: Compile TakinProfit.Solid.Router with Fable
+    dir: "{{.ROUTER_PATH}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
+
+  fable:meta:
+    desc: Compile TakinProfit.Solid.Meta with Fable
+    dir: "{{.META_PATH}}"
+    cmds:
+      - rm -rf {{.FABLE_OUTPUT}}
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx
+
+  fable:all:
+    desc: Compile all packages with Fable
+    cmds:
+      - task: fable:solid
+      - task: fable:ionic
+      - task: fable:router
+      - task: fable:meta
+
   fable:watch:
-    desc: Watch and compile all projects with Fable
+    desc: Watch and compile solid + ionic with Fable
     cmds:
       - task: fable:solid:watch &
       - task: fable:ionic:watch &
@@ -139,6 +194,18 @@ tasks:
   fable:ionic:watch:
     desc: Watch TakinProfit.Solid.Ionic
     dir: "{{.IONIC_PATH}}"
+    cmds:
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --watch
+
+  fable:router:watch:
+    desc: Watch TakinProfit.Solid.Router
+    dir: "{{.ROUTER_PATH}}"
+    cmds:
+      - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --watch
+
+  fable:meta:watch:
+    desc: Watch TakinProfit.Solid.Meta
+    dir: "{{.META_PATH}}"
     cmds:
       - dotnet fable . -o {{.FABLE_OUTPUT}} -e .jsx --watch
 
@@ -173,6 +240,29 @@ tasks:
     desc: Generate Ionic component tests
     cmds:
       - dotnet fsi scripts/ionic/GenerateIonicTests.fsx
+
+  generate:tests:solid:
+    desc: Generate Solid.js API test scaffolds
+    cmds:
+      - dotnet fsi scripts/tests/GenerateSolidTests.fsx
+
+  generate:tests:router:
+    desc: Generate Router test scaffolds
+    cmds:
+      - dotnet fsi scripts/tests/GenerateRouterTests.fsx
+
+  generate:tests:meta:
+    desc: Generate Meta component test scaffolds
+    cmds:
+      - dotnet fsi scripts/tests/GenerateMetaTests.fsx
+
+  generate:tests:all:
+    desc: Generate all test scaffolds
+    cmds:
+      - task: generate:tests
+      - task: generate:tests:solid
+      - task: generate:tests:router
+      - task: generate:tests:meta
 
   # ============================================================================
   # TEST TASKS
@@ -218,6 +308,90 @@ tasks:
     cmds:
       - bunx playwright test
 
+  test:primitives:
+    desc: Run secondary primitives tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Solid.Primitives.test.js
+
+  test:utilities:
+    desc: Run reactive utilities tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Solid.Utilities.test.js
+
+  test:store:
+    desc: Run store API tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Solid.Store.test.js
+
+  test:ssr:
+    desc: Run SSR/rendering tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Solid.SSR.test.js
+
+  test:router:
+    desc: Run all router tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Router.*.test.js
+
+  test:router:components:
+    desc: Run router component tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Router.Components.test.js
+
+  test:router:hooks:
+    desc: Run router hooks tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Router.Hooks.test.js
+
+  test:router:data:
+    desc: Run router data API tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Router.Data.test.js
+
+  test:meta:
+    desc: Run meta component tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Meta.test.js
+
+  test:solid:
+    desc: Run all Solid.js core tests (primitives + utilities + store)
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/unit/Solid.*.test.js
+
+  test:new:
+    desc: Run all tests for new implementations
+    deps: [test:build]
+    cmds:
+      - task: test:solid
+      - task: test:router
+      - task: test:meta
+
+  test:integration:
+    desc: Run integration tests
+    deps: [test:build]
+    cmds:
+      - bunx vitest run tests/fable_output/integration
+
+  test:failed:
+    desc: Re-run only failed tests
+    cmds:
+      - bunx vitest run --failed
+
+  test:ui:
+    desc: Open Vitest UI for interactive testing
+    cmds:
+      - bunx vitest --ui
+
   # ============================================================================
   # EXAMPLE APP TASKS
   # ============================================================================
@@ -253,7 +427,7 @@ tasks:
   # ============================================================================
 
   pack:
-    desc: Create NuGet packages for all projects
+    desc: Create NuGet packages for solid + ionic
     deps: [build]
     cmds:
       - task: pack:solid
@@ -268,6 +442,31 @@ tasks:
     desc: Create NuGet package for TakinProfit.Solid.Ionic
     cmds:
       - dotnet pack {{.IONIC_PATH}}/{{.IONIC_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  pack:router:
+    desc: Create NuGet package for TakinProfit.Solid.Router
+    cmds:
+      - dotnet pack {{.ROUTER_PATH}}/{{.ROUTER_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  pack:meta:
+    desc: Create NuGet package for TakinProfit.Solid.Meta
+    cmds:
+      - dotnet pack {{.META_PATH}}/{{.META_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  pack:vitest:
+    desc: Create NuGet package for TakinProfit.Vitest
+    cmds:
+      - dotnet pack {{.VITEST_PATH}}/{{.VITEST_PROJECT}}.fsproj -c Release -o ./nupkgs
+
+  pack:all:
+    desc: Create NuGet packages for all projects
+    deps: [build:all]
+    cmds:
+      - task: pack:solid
+      - task: pack:ionic
+      - task: pack:router
+      - task: pack:meta
+      - task: pack:vitest
 
   # ============================================================================
   # PUBLISH TASKS
@@ -329,6 +528,81 @@ tasks:
       - task: build
       - task: test
       - task: pack
+
+  # ============================================================================
+  # PACKAGE-SPECIFIC DEVELOPMENT TASKS
+  # ============================================================================
+
+  dev:solid:
+    desc: Develop Solid core package with watch + tests
+    cmds:
+      - task: fable:solid:watch &
+      - sleep 2
+      - bunx vitest watch tests/fable_output/unit/Solid.*.test.js
+
+  dev:router:
+    desc: Develop Router package with watch + tests
+    cmds:
+      - task: fable:router:watch &
+      - sleep 2
+      - bunx vitest watch tests/fable_output/unit/Router.*.test.js
+
+  dev:meta:
+    desc: Develop Meta package with watch + tests
+    cmds:
+      - task: fable:meta:watch &
+      - sleep 2
+      - bunx vitest watch tests/fable_output/unit/Meta.test.js
+
+  dev:test:
+    desc: Watch tests while developing
+    cmds:
+      - task: test:build
+      - task: test:watch
+
+  dev:test:solid:
+    desc: Watch Solid.js tests while developing
+    cmds:
+      - task: test:build
+      - bunx vitest watch tests/fable_output/unit/Solid.*.test.js
+
+  dev:test:router:
+    desc: Watch Router tests while developing
+    cmds:
+      - task: test:build
+      - bunx vitest watch tests/fable_output/unit/Router.*.test.js
+
+  # ============================================================================
+  # VALIDATION TASKS
+  # ============================================================================
+
+  validate:router:
+    desc: Validate Router package (build + fable + test)
+    cmds:
+      - task: build:router
+      - task: fable:router
+      - task: test:router
+
+  validate:meta:
+    desc: Validate Meta package (build + fable + test)
+    cmds:
+      - task: build:meta
+      - task: fable:meta
+      - task: test:meta
+
+  validate:all:
+    desc: Validate all packages
+    cmds:
+      - task: build:all
+      - task: fable:all
+      - task: test
+
+  check:tests:
+    desc: Verify all tests pass before commit
+    cmds:
+      - task: test:build
+      - task: test:run
+      - task: test:coverage
 
   # ============================================================================
   # FORMAT & LINT TASKS

@@ -1,6 +1,6 @@
 // Auto-generated from scripts/html/elements.json
 // Do not edit manually - run: dotnet fsi scripts/html/GenerateHtmlElements.fsx
-// Generated: 2025-12-18 17:06:40
+// Generated: 2025-12-23 00:10:47
 
 namespace TakinProfit.Solid
 
@@ -77,6 +77,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -85,7 +86,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (href, target, rel, download, hreflang, type', referrerpolicy, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (href, target, rel, download, hreflang, type', referrerpolicy, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <a
             {...($0 !== undefined ? {"href": $0} : {})}
             {...($1 !== undefined ? {"target": $1} : {})}
@@ -146,12 +147,13 @@ type Html =
             {...($56 !== undefined ? {"aria-atomic": $56} : {})}
             {...($57 !== undefined ? {"aria-relevant": $57} : {})}
             {...($58 !== undefined ? {"aria-busy": $58} : {})}
-            {...$61}
+            {...($59 !== undefined ? {classList: $59} : {})}
             {...$62}
             {...$63}
-            {...($64 !== undefined ? {classList: $64} : {})}
-            ref={$59}
-        >{$60}</a>;
+            {...$64}
+            {...($65 !== undefined ? {classList: $65} : {})}
+            ref={$60}
+        >{$61}</a>;
     })()"""
         )
 
@@ -209,6 +211,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -217,7 +220,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <abbr
             {...($1 !== undefined ? {"on:click": $1} : {})}
             {...($2 !== undefined ? {"on:dblclick": $2} : {})}
@@ -271,12 +274,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</abbr>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</abbr>;
     })()"""
         )
 
@@ -334,6 +338,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -342,7 +347,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <article
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -396,12 +401,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</article>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</article>;
     })()"""
         )
 
@@ -459,6 +465,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -467,7 +474,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <aside
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -521,12 +528,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</aside>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</aside>;
     })()"""
         )
 
@@ -590,6 +598,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -598,7 +607,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (src, controls, autoplay, loop, muted, preload, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (src, controls, autoplay, loop, muted, preload, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <audio
             {...($0 !== undefined ? {"src": $0} : {})}
             {...($1 !== undefined ? {"controls": $1} : {})}
@@ -658,12 +667,13 @@ type Html =
             {...($55 !== undefined ? {"aria-atomic": $55} : {})}
             {...($56 !== undefined ? {"aria-relevant": $56} : {})}
             {...($57 !== undefined ? {"aria-busy": $57} : {})}
-            {...$60}
+            {...($58 !== undefined ? {classList: $58} : {})}
             {...$61}
             {...$62}
-            {...($63 !== undefined ? {classList: $63} : {})}
-            ref={$58}
-        >{$59}</audio>;
+            {...$63}
+            {...($64 !== undefined ? {classList: $64} : {})}
+            ref={$59}
+        >{$60}</audio>;
     })()"""
         )
 
@@ -722,6 +732,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -730,7 +741,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (cite, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (cite, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <blockquote
             {...($0 !== undefined ? {"cite": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -785,12 +796,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</blockquote>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</blockquote>;
     })()"""
         )
 
@@ -848,6 +860,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -856,7 +869,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <br
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -910,11 +923,12 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
         />;
     })()"""
         )
@@ -983,6 +997,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -991,7 +1006,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (type', disabled, name, value, form, formaction, formenctype, formmethod, formnovalidate, formtarget, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (type', disabled, name, value, form, formaction, formenctype, formmethod, formnovalidate, formtarget, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <button
             {...($0 !== undefined ? {"type": $0} : {})}
             {...($1 !== undefined ? {"disabled": $1} : {})}
@@ -1055,12 +1070,13 @@ type Html =
             {...($59 !== undefined ? {"aria-atomic": $59} : {})}
             {...($60 !== undefined ? {"aria-relevant": $60} : {})}
             {...($61 !== undefined ? {"aria-busy": $61} : {})}
-            {...$64}
+            {...($62 !== undefined ? {classList: $62} : {})}
             {...$65}
             {...$66}
-            {...($67 !== undefined ? {classList: $67} : {})}
-            ref={$62}
-        >{$63}</button>;
+            {...$67}
+            {...($68 !== undefined ? {classList: $68} : {})}
+            ref={$63}
+        >{$64}</button>;
     })()"""
         )
 
@@ -1120,6 +1136,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1128,7 +1145,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (width, height, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (width, height, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <canvas
             {...($0 !== undefined ? {"width": $0} : {})}
             {...($1 !== undefined ? {"height": $1} : {})}
@@ -1184,12 +1201,13 @@ type Html =
             {...($51 !== undefined ? {"aria-atomic": $51} : {})}
             {...($52 !== undefined ? {"aria-relevant": $52} : {})}
             {...($53 !== undefined ? {"aria-busy": $53} : {})}
-            {...$56}
+            {...($54 !== undefined ? {classList: $54} : {})}
             {...$57}
             {...$58}
-            {...($59 !== undefined ? {classList: $59} : {})}
-            ref={$54}
-        >{$55}</canvas>;
+            {...$59}
+            {...($60 !== undefined ? {classList: $60} : {})}
+            ref={$55}
+        >{$56}</canvas>;
     })()"""
         )
 
@@ -1247,6 +1265,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1255,7 +1274,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <code
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -1309,12 +1328,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</code>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</code>;
     })()"""
         )
 
@@ -1372,6 +1392,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1380,7 +1401,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <dd
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -1434,12 +1455,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</dd>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</dd>;
     })()"""
         )
 
@@ -1498,6 +1520,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1506,7 +1529,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (isOpen, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (isOpen, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <details
             {...($0 !== undefined ? {"open": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -1561,12 +1584,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</details>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</details>;
     })()"""
         )
 
@@ -1625,6 +1649,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1633,7 +1658,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (isOpen, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (isOpen, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <dialog
             {...($0 !== undefined ? {"open": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -1688,12 +1713,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</dialog>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</dialog>;
     })()"""
         )
 
@@ -1751,6 +1777,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1759,7 +1786,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <div
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -1813,12 +1840,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</div>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</div>;
     })()"""
         )
 
@@ -1876,6 +1904,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -1884,7 +1913,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <dl
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -1938,12 +1967,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</dl>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</dl>;
     })()"""
         )
 
@@ -2001,6 +2031,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2009,7 +2040,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <dt
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2063,12 +2094,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</dt>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</dt>;
     })()"""
         )
 
@@ -2126,6 +2158,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2134,7 +2167,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <em
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2188,12 +2221,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</em>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</em>;
     })()"""
         )
 
@@ -2253,6 +2287,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2261,7 +2296,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (disabled, name, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (disabled, name, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <fieldset
             {...($0 !== undefined ? {"disabled": $0} : {})}
             {...($1 !== undefined ? {"name": $1} : {})}
@@ -2317,12 +2352,13 @@ type Html =
             {...($51 !== undefined ? {"aria-atomic": $51} : {})}
             {...($52 !== undefined ? {"aria-relevant": $52} : {})}
             {...($53 !== undefined ? {"aria-busy": $53} : {})}
-            {...$56}
+            {...($54 !== undefined ? {classList: $54} : {})}
             {...$57}
             {...$58}
-            {...($59 !== undefined ? {classList: $59} : {})}
-            ref={$54}
-        >{$55}</fieldset>;
+            {...$59}
+            {...($60 !== undefined ? {classList: $60} : {})}
+            ref={$55}
+        >{$56}</fieldset>;
     })()"""
         )
 
@@ -2380,6 +2416,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2388,7 +2425,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <figcaption
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2442,12 +2479,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</figcaption>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</figcaption>;
     })()"""
         )
 
@@ -2505,6 +2543,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2513,7 +2552,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <figure
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2567,12 +2606,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</figure>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</figure>;
     })()"""
         )
 
@@ -2630,6 +2670,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2638,7 +2679,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <footer
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2692,12 +2733,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</footer>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</footer>;
     })()"""
         )
 
@@ -2762,6 +2804,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2770,7 +2813,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (action, method, enctype, target, novalidate, autocomplete, name, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (action, method, enctype, target, novalidate, autocomplete, name, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <form
             {...($0 !== undefined ? {"action": $0} : {})}
             {...($1 !== undefined ? {"method": $1} : {})}
@@ -2831,12 +2874,13 @@ type Html =
             {...($56 !== undefined ? {"aria-atomic": $56} : {})}
             {...($57 !== undefined ? {"aria-relevant": $57} : {})}
             {...($58 !== undefined ? {"aria-busy": $58} : {})}
-            {...$61}
+            {...($59 !== undefined ? {classList: $59} : {})}
             {...$62}
             {...$63}
-            {...($64 !== undefined ? {classList: $64} : {})}
-            ref={$59}
-        >{$60}</form>;
+            {...$64}
+            {...($65 !== undefined ? {classList: $65} : {})}
+            ref={$60}
+        >{$61}</form>;
     })()"""
         )
 
@@ -2894,6 +2938,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -2902,7 +2947,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h1
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -2956,12 +3001,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h1>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h1>;
     })()"""
         )
 
@@ -3019,6 +3065,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3027,7 +3074,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h2
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3081,12 +3128,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h2>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h2>;
     })()"""
         )
 
@@ -3144,6 +3192,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3152,7 +3201,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h3
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3206,12 +3255,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h3>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h3>;
     })()"""
         )
 
@@ -3269,6 +3319,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3277,7 +3328,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h4
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3331,12 +3382,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h4>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h4>;
     })()"""
         )
 
@@ -3394,6 +3446,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3402,7 +3455,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h5
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3456,12 +3509,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h5>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h5>;
     })()"""
         )
 
@@ -3519,6 +3573,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3527,7 +3582,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <h6
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3581,12 +3636,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</h6>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</h6>;
     })()"""
         )
 
@@ -3644,6 +3700,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3652,7 +3709,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <header
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3706,12 +3763,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</header>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</header>;
     })()"""
         )
 
@@ -3769,6 +3827,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3777,7 +3836,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <hr
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -3831,11 +3890,12 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
         />;
     })()"""
         )
@@ -3902,6 +3962,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -3910,7 +3971,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (src, width, height, name, sandbox, allow, loading, referrerpolicy, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (src, width, height, name, sandbox, allow, loading, referrerpolicy, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <iframe
             {...($0 !== undefined ? {"src": $0} : {})}
             {...($1 !== undefined ? {"width": $1} : {})}
@@ -3972,12 +4033,13 @@ type Html =
             {...($57 !== undefined ? {"aria-atomic": $57} : {})}
             {...($58 !== undefined ? {"aria-relevant": $58} : {})}
             {...($59 !== undefined ? {"aria-busy": $59} : {})}
-            {...$62}
+            {...($60 !== undefined ? {classList: $60} : {})}
             {...$63}
             {...$64}
-            {...($65 !== undefined ? {classList: $65} : {})}
-            ref={$60}
-        >{$61}</iframe>;
+            {...$65}
+            {...($66 !== undefined ? {classList: $66} : {})}
+            ref={$61}
+        >{$62}</iframe>;
     })()"""
         )
 
@@ -4044,6 +4106,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4052,7 +4115,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (src, alt, width, height, loading, decoding, crossorigin, srcset, sizes, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (src, alt, width, height, loading, decoding, crossorigin, srcset, sizes, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <img
             {...($0 !== undefined ? {"src": $0} : {})}
             {...($1 !== undefined ? {"alt": $1} : {})}
@@ -4115,11 +4178,12 @@ type Html =
             {...($58 !== undefined ? {"aria-atomic": $58} : {})}
             {...($59 !== undefined ? {"aria-relevant": $59} : {})}
             {...($60 !== undefined ? {"aria-busy": $60} : {})}
-            {...$63}
+            {...($61 !== undefined ? {classList: $61} : {})}
             {...$64}
             {...$65}
-            {...($66 !== undefined ? {classList: $66} : {})}
-            ref={$61}
+            {...$66}
+            {...($67 !== undefined ? {classList: $67} : {})}
+            ref={$62}
         />;
     })()"""
         )
@@ -4199,6 +4263,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4207,7 +4272,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (type', value, name, placeholder, disabled, readonly, required, isChecked, min, max, step, minlength, maxlength, pattern, autocomplete, autofocus, multiple, accept, alt, size, src, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (type', value, name, placeholder, disabled, readonly, required, isChecked, min, max, step, minlength, maxlength, pattern, autocomplete, autofocus, multiple, accept, alt, size, src, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <input
             {...($0 !== undefined ? {"type": $0} : {})}
             {...($1 !== undefined ? {"value": $1} : {})}
@@ -4282,11 +4347,12 @@ type Html =
             {...($70 !== undefined ? {"aria-atomic": $70} : {})}
             {...($71 !== undefined ? {"aria-relevant": $71} : {})}
             {...($72 !== undefined ? {"aria-busy": $72} : {})}
-            {...$75}
+            {...($73 !== undefined ? {classList: $73} : {})}
             {...$76}
             {...$77}
-            {...($78 !== undefined ? {classList: $78} : {})}
-            ref={$73}
+            {...$78}
+            {...($79 !== undefined ? {classList: $79} : {})}
+            ref={$74}
         />;
     })()"""
         )
@@ -4346,6 +4412,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4354,7 +4421,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (htmlFor, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (htmlFor, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <label
             {...($0 !== undefined ? {"htmlFor": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -4409,12 +4476,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</label>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</label>;
     })()"""
         )
 
@@ -4472,6 +4540,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4480,7 +4549,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <legend
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -4534,12 +4603,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</legend>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</legend>;
     })()"""
         )
 
@@ -4598,6 +4668,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4606,7 +4677,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (value, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (value, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <li
             {...($0 !== undefined ? {"value": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -4661,12 +4732,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</li>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</li>;
     })()"""
         )
 
@@ -4724,6 +4796,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4732,7 +4805,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <main
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -4786,12 +4859,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</main>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</main>;
     })()"""
         )
 
@@ -4849,6 +4923,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4857,7 +4932,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <mark
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -4911,12 +4986,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</mark>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</mark>;
     })()"""
         )
 
@@ -4980,6 +5056,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -4988,7 +5065,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (value, min, max, low, high, optimum, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (value, min, max, low, high, optimum, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <meter
             {...($0 !== undefined ? {"value": $0} : {})}
             {...($1 !== undefined ? {"min": $1} : {})}
@@ -5048,12 +5125,13 @@ type Html =
             {...($55 !== undefined ? {"aria-atomic": $55} : {})}
             {...($56 !== undefined ? {"aria-relevant": $56} : {})}
             {...($57 !== undefined ? {"aria-busy": $57} : {})}
-            {...$60}
+            {...($58 !== undefined ? {classList: $58} : {})}
             {...$61}
             {...$62}
-            {...($63 !== undefined ? {classList: $63} : {})}
-            ref={$58}
-        >{$59}</meter>;
+            {...$63}
+            {...($64 !== undefined ? {classList: $64} : {})}
+            ref={$59}
+        >{$60}</meter>;
     })()"""
         )
 
@@ -5111,6 +5189,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5119,7 +5198,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <nav
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -5173,12 +5252,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</nav>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</nav>;
     })()"""
         )
 
@@ -5239,6 +5319,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5247,7 +5328,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (reversed, start, type', onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (reversed, start, type', onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ol
             {...($0 !== undefined ? {"reversed": $0} : {})}
             {...($1 !== undefined ? {"start": $1} : {})}
@@ -5304,12 +5385,13 @@ type Html =
             {...($52 !== undefined ? {"aria-atomic": $52} : {})}
             {...($53 !== undefined ? {"aria-relevant": $53} : {})}
             {...($54 !== undefined ? {"aria-busy": $54} : {})}
-            {...$57}
+            {...($55 !== undefined ? {classList: $55} : {})}
             {...$58}
             {...$59}
-            {...($60 !== undefined ? {classList: $60} : {})}
-            ref={$55}
-        >{$56}</ol>;
+            {...$60}
+            {...($61 !== undefined ? {classList: $61} : {})}
+            ref={$56}
+        >{$57}</ol>;
     })()"""
         )
 
@@ -5371,6 +5453,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5379,7 +5462,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (value, selected, disabled, label, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (value, selected, disabled, label, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <option
             {...($0 !== undefined ? {"value": $0} : {})}
             {...($1 !== undefined ? {"selected": $1} : {})}
@@ -5437,12 +5520,13 @@ type Html =
             {...($53 !== undefined ? {"aria-atomic": $53} : {})}
             {...($54 !== undefined ? {"aria-relevant": $54} : {})}
             {...($55 !== undefined ? {"aria-busy": $55} : {})}
-            {...$58}
+            {...($56 !== undefined ? {classList: $56} : {})}
             {...$59}
             {...$60}
-            {...($61 !== undefined ? {classList: $61} : {})}
-            ref={$56}
-        >{$57}</option>;
+            {...$61}
+            {...($62 !== undefined ? {classList: $62} : {})}
+            ref={$57}
+        >{$58}</option>;
     })()"""
         )
 
@@ -5500,6 +5584,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5508,7 +5593,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <p
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -5562,12 +5647,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</p>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</p>;
     })()"""
         )
 
@@ -5625,6 +5711,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5633,7 +5720,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <pre
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -5687,12 +5774,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</pre>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</pre>;
     })()"""
         )
 
@@ -5752,6 +5840,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5760,7 +5849,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (value, max, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (value, max, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <progress
             {...($0 !== undefined ? {"value": $0} : {})}
             {...($1 !== undefined ? {"max": $1} : {})}
@@ -5816,12 +5905,13 @@ type Html =
             {...($51 !== undefined ? {"aria-atomic": $51} : {})}
             {...($52 !== undefined ? {"aria-relevant": $52} : {})}
             {...($53 !== undefined ? {"aria-busy": $53} : {})}
-            {...$56}
+            {...($54 !== undefined ? {classList: $54} : {})}
             {...$57}
             {...$58}
-            {...($59 !== undefined ? {classList: $59} : {})}
-            ref={$54}
-        >{$55}</progress>;
+            {...$59}
+            {...($60 !== undefined ? {classList: $60} : {})}
+            ref={$55}
+        >{$56}</progress>;
     })()"""
         )
 
@@ -5879,6 +5969,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -5887,7 +5978,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <section
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -5941,12 +6032,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</section>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</section>;
     })()"""
         )
 
@@ -6010,6 +6102,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6018,7 +6111,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (name, disabled, required, multiple, size, autofocus, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (name, disabled, required, multiple, size, autofocus, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <select
             {...($0 !== undefined ? {"name": $0} : {})}
             {...($1 !== undefined ? {"disabled": $1} : {})}
@@ -6078,12 +6171,13 @@ type Html =
             {...($55 !== undefined ? {"aria-atomic": $55} : {})}
             {...($56 !== undefined ? {"aria-relevant": $56} : {})}
             {...($57 !== undefined ? {"aria-busy": $57} : {})}
-            {...$60}
+            {...($58 !== undefined ? {classList: $58} : {})}
             {...$61}
             {...$62}
-            {...($63 !== undefined ? {classList: $63} : {})}
-            ref={$58}
-        >{$59}</select>;
+            {...$63}
+            {...($64 !== undefined ? {classList: $64} : {})}
+            ref={$59}
+        >{$60}</select>;
     })()"""
         )
 
@@ -6141,6 +6235,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6149,7 +6244,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <small
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6203,12 +6298,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</small>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</small>;
     })()"""
         )
 
@@ -6266,6 +6362,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6274,7 +6371,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <span
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6328,12 +6425,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</span>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</span>;
     })()"""
         )
 
@@ -6391,6 +6489,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6399,7 +6498,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <strong
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6453,12 +6552,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</strong>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</strong>;
     })()"""
         )
 
@@ -6516,6 +6616,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6524,7 +6625,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <summary
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6578,12 +6679,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</summary>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</summary>;
     })()"""
         )
 
@@ -6645,6 +6747,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6653,7 +6756,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (width, height, viewBox, xmlns, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (width, height, viewBox, xmlns, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <svg
             {...($0 !== undefined ? {"width": $0} : {})}
             {...($1 !== undefined ? {"height": $1} : {})}
@@ -6711,12 +6814,13 @@ type Html =
             {...($53 !== undefined ? {"aria-atomic": $53} : {})}
             {...($54 !== undefined ? {"aria-relevant": $54} : {})}
             {...($55 !== undefined ? {"aria-busy": $55} : {})}
-            {...$58}
+            {...($56 !== undefined ? {classList: $56} : {})}
             {...$59}
             {...$60}
-            {...($61 !== undefined ? {classList: $61} : {})}
-            ref={$56}
-        >{$57}</svg>;
+            {...$61}
+            {...($62 !== undefined ? {classList: $62} : {})}
+            ref={$57}
+        >{$58}</svg>;
     })()"""
         )
 
@@ -6774,6 +6878,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6782,7 +6887,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <table
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6836,12 +6941,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</table>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</table>;
     })()"""
         )
 
@@ -6899,6 +7005,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -6907,7 +7014,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <tbody
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -6961,12 +7068,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</tbody>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</tbody>;
     })()"""
         )
 
@@ -7026,6 +7134,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7034,7 +7143,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (colspan, rowspan, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (colspan, rowspan, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <td
             {...($0 !== undefined ? {"colspan": $0} : {})}
             {...($1 !== undefined ? {"rowspan": $1} : {})}
@@ -7090,12 +7199,13 @@ type Html =
             {...($51 !== undefined ? {"aria-atomic": $51} : {})}
             {...($52 !== undefined ? {"aria-relevant": $52} : {})}
             {...($53 !== undefined ? {"aria-busy": $53} : {})}
-            {...$56}
+            {...($54 !== undefined ? {classList: $54} : {})}
             {...$57}
             {...$58}
-            {...($59 !== undefined ? {classList: $59} : {})}
-            ref={$54}
-        >{$55}</td>;
+            {...$59}
+            {...($60 !== undefined ? {classList: $60} : {})}
+            ref={$55}
+        >{$56}</td>;
     })()"""
         )
 
@@ -7166,6 +7276,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7174,7 +7285,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (value, name, placeholder, disabled, readonly, required, rows, cols, minlength, maxlength, wrap, autocomplete, autofocus, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (value, name, placeholder, disabled, readonly, required, rows, cols, minlength, maxlength, wrap, autocomplete, autofocus, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <textarea
             {...($0 !== undefined ? {"value": $0} : {})}
             {...($1 !== undefined ? {"name": $1} : {})}
@@ -7241,12 +7352,13 @@ type Html =
             {...($62 !== undefined ? {"aria-atomic": $62} : {})}
             {...($63 !== undefined ? {"aria-relevant": $63} : {})}
             {...($64 !== undefined ? {"aria-busy": $64} : {})}
-            {...$67}
+            {...($65 !== undefined ? {classList: $65} : {})}
             {...$68}
             {...$69}
-            {...($70 !== undefined ? {classList: $70} : {})}
-            ref={$65}
-        >{$66}</textarea>;
+            {...$70}
+            {...($71 !== undefined ? {classList: $71} : {})}
+            ref={$66}
+        >{$67}</textarea>;
     })()"""
         )
 
@@ -7304,6 +7416,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7312,7 +7425,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <tfoot
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -7366,12 +7479,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</tfoot>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</tfoot>;
     })()"""
         )
 
@@ -7433,6 +7547,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7441,7 +7556,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (colspan, rowspan, scope, abbr, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (colspan, rowspan, scope, abbr, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <th
             {...($0 !== undefined ? {"colspan": $0} : {})}
             {...($1 !== undefined ? {"rowspan": $1} : {})}
@@ -7499,12 +7614,13 @@ type Html =
             {...($53 !== undefined ? {"aria-atomic": $53} : {})}
             {...($54 !== undefined ? {"aria-relevant": $54} : {})}
             {...($55 !== undefined ? {"aria-busy": $55} : {})}
-            {...$58}
+            {...($56 !== undefined ? {classList: $56} : {})}
             {...$59}
             {...$60}
-            {...($61 !== undefined ? {classList: $61} : {})}
-            ref={$56}
-        >{$57}</th>;
+            {...$61}
+            {...($62 !== undefined ? {classList: $62} : {})}
+            ref={$57}
+        >{$58}</th>;
     })()"""
         )
 
@@ -7562,6 +7678,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7570,7 +7687,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <thead
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -7624,12 +7741,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</thead>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</thead>;
     })()"""
         )
 
@@ -7688,6 +7806,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7696,7 +7815,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (datetime, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (datetime, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <time
             {...($0 !== undefined ? {"datetime": $0} : {})}
             {...($1 !== undefined ? {"on:click": $1} : {})}
@@ -7751,12 +7870,13 @@ type Html =
             {...($50 !== undefined ? {"aria-atomic": $50} : {})}
             {...($51 !== undefined ? {"aria-relevant": $51} : {})}
             {...($52 !== undefined ? {"aria-busy": $52} : {})}
-            {...$55}
+            {...($53 !== undefined ? {classList: $53} : {})}
             {...$56}
             {...$57}
-            {...($58 !== undefined ? {classList: $58} : {})}
-            ref={$53}
-        >{$54}</time>;
+            {...$58}
+            {...($59 !== undefined ? {classList: $59} : {})}
+            ref={$54}
+        >{$55}</time>;
     })()"""
         )
 
@@ -7814,6 +7934,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7822,7 +7943,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <tr
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -7876,12 +7997,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</tr>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</tr>;
     })()"""
         )
 
@@ -7939,6 +8061,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -7947,7 +8070,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <ul
             {...($0 !== undefined ? {"on:click": $0} : {})}
             {...($1 !== undefined ? {"on:dblclick": $1} : {})}
@@ -8001,12 +8124,13 @@ type Html =
             {...($49 !== undefined ? {"aria-atomic": $49} : {})}
             {...($50 !== undefined ? {"aria-relevant": $50} : {})}
             {...($51 !== undefined ? {"aria-busy": $51} : {})}
-            {...$54}
+            {...($52 !== undefined ? {classList: $52} : {})}
             {...$55}
             {...$56}
-            {...($57 !== undefined ? {classList: $57} : {})}
-            ref={$52}
-        >{$53}</ul>;
+            {...$57}
+            {...($58 !== undefined ? {classList: $58} : {})}
+            ref={$53}
+        >{$54}</ul>;
     })()"""
         )
 
@@ -8073,6 +8197,7 @@ type Html =
             ?ariaAtomic: bool,
             ?ariaRelevant: string,
             ?ariaBusy: bool,
+            ?classList: obj,
             ?ref': Browser.Types.Element -> unit
         ) =
         ElementBuilder(fun state ->
@@ -8081,7 +8206,7 @@ type Html =
             let forcedAttrsObj = forcedAttrsToObj state.ForcedAttrs
             let boolAttrsObj = boolAttrsToObj state.BoolAttrs
             let classListObj = state.ClassList
-            emitJsExpr (src, controls, autoplay, loop, muted, preload, poster, width, height, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
+            emitJsExpr (src, controls, autoplay, loop, muted, preload, poster, width, height, onClick, onDblClick, onMouseDown, onMouseUp, onMouseEnter, onMouseLeave, onMouseMove, onMouseOver, onMouseOut, onContextMenu, onKeyDown, onKeyUp, onKeyPress, onFocus, onBlur, onInput, onChange, onSubmit, onScroll, onWheel, onTouchStart, onTouchMove, onTouchEnd, onTouchCancel, onPointerDown, onPointerUp, onPointerMove, onPointerEnter, onPointerLeave, onPointerCancel, class', style, slot, id, title, lang, dir, hidden, tabindex, accesskey, contenteditable, draggable, spellcheck, translate, role, ariaLabel, ariaDescribedBy, ariaHidden, ariaLive, ariaAtomic, ariaRelevant, ariaBusy, classList, ref', c, directivesObj, forcedAttrsObj, boolAttrsObj, classListObj) """(() => {
         return <video
             {...($0 !== undefined ? {"src": $0} : {})}
             {...($1 !== undefined ? {"controls": $1} : {})}
@@ -8144,12 +8269,13 @@ type Html =
             {...($58 !== undefined ? {"aria-atomic": $58} : {})}
             {...($59 !== undefined ? {"aria-relevant": $59} : {})}
             {...($60 !== undefined ? {"aria-busy": $60} : {})}
-            {...$63}
+            {...($61 !== undefined ? {classList: $61} : {})}
             {...$64}
             {...$65}
-            {...($66 !== undefined ? {classList: $66} : {})}
-            ref={$61}
-        >{$62}</video>;
+            {...$66}
+            {...($67 !== undefined ? {classList: $67} : {})}
+            ref={$62}
+        >{$63}</video>;
     })()"""
         )
 

@@ -4,9 +4,26 @@ import solidPlugin from "vite-plugin-solid";
 export default defineConfig({
   plugins: [solidPlugin()],
 
+  // Ensure @solidjs packages are processed by Vite (they export .jsx files)
+  optimizeDeps: {
+    include: ["@solidjs/router", "@solidjs/meta"],
+  },
+
+  // Force @solidjs packages to be transformed
+  ssr: {
+    noExternal: ["@solidjs/router", "@solidjs/meta"],
+  },
+
   test: {
     // Test environment - happy-dom for browser globals
     environment: "happy-dom",
+
+    // Transform @solidjs packages that export .jsx files
+    server: {
+      deps: {
+        inline: [/@solidjs/],
+      },
+    },
 
     // Setup file - runs before each test file
     setupFiles: ["./tests/setup.ts"],

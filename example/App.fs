@@ -42,26 +42,26 @@ let HomePage (navigate: Page -> unit) =
                 Ion.cardSubtitle () { "F# bindings for building cross-platform apps" }
             }
             Ion.cardContent () {
-                p () { 
+                p () {
                     "This example app demonstrates how to use TakinProfit.Solid and TakinProfit.Solid.Ionic to build reactive applications with F#."
                 }
             }
         }
 
         Ion.list () {
-            Ion.listHeader () { 
+            Ion.listHeader () {
                 Ion.label () { "Examples" }
             }
-            
+
             Ion.item (button = true, onClick = fun _ -> navigate HtmlElements) {
                 Icon.codeSlash (slot = "start", color = IonColor.Primary)
-                Ion.label () { 
+                Ion.label () {
                     h3 () { "Raw HTML Elements" }
                     p () { "Forms, tables, semantic HTML" }
                 }
                 Icon.chevronForward (slot = "end")
             }
-            
+
             Ion.item (button = true, onClick = fun _ -> navigate SolidApi) {
                 Icon.flash (slot = "start", color = IonColor.Warning)
                 Ion.label () {
@@ -70,7 +70,7 @@ let HomePage (navigate: Page -> unit) =
                 }
                 Icon.chevronForward (slot = "end")
             }
-            
+
             Ion.item (button = true, onClick = fun _ -> navigate Forms) {
                 Icon.clipboard (slot = "start", color = IonColor.Success)
                 Ion.label () {
@@ -79,7 +79,7 @@ let HomePage (navigate: Page -> unit) =
                 }
                 Icon.chevronForward (slot = "end")
             }
-            
+
             Ion.item (button = true, onClick = fun _ -> navigate Modals) {
                 Icon.layersOutline (slot = "start", color = IonColor.Tertiary)
                 Ion.label () {
@@ -88,7 +88,7 @@ let HomePage (navigate: Page -> unit) =
                 }
                 Icon.chevronForward (slot = "end")
             }
-            
+
             Ion.item (button = true, onClick = fun _ -> navigate DataDisplay) {
                 Icon.gridOutline (slot = "start", color = IonColor.Secondary)
                 Ion.label () {
@@ -113,7 +113,7 @@ let HtmlElementsPage () =
         {| id = 3; product = "Keyboard"; price = 79.99; inStock = false |}
         {| id = 4; product = "Monitor"; price = 349.99; inStock = true |}
     |]
-    
+
     Ion.content (class' = "ion-padding") {
         // Semantic HTML Section
         article () {
@@ -121,7 +121,7 @@ let HtmlElementsPage () =
                 h2 () { "Semantic HTML Elements" }
                 p () { "Using proper semantic elements for accessibility and SEO." }
             }
-            
+
             section () {
                 h3 () { "Text Formatting" }
                 p () {
@@ -133,13 +133,13 @@ let HtmlElementsPage () =
                     code () { "inline code" }
                     "."
                 }
-                
+
                 blockquote () {
                     p () { "This is a blockquote. Perfect for highlighting important quotes or testimonials." }
                     footer () { "- A Famous Person" }
                 }
             }
-            
+
             section () {
                 h3 () { "Lists" }
                 div (style = "display: flex; gap: 2rem; flex-wrap: wrap;") {
@@ -148,7 +148,7 @@ let HtmlElementsPage () =
                         ul () {
                             li () { "First item" }
                             li () { "Second item" }
-                            li () { 
+                            li () {
                                 "Nested list:"
                                 ul () {
                                     li () { "Nested item 1" }
@@ -177,7 +177,7 @@ let HtmlElementsPage () =
                 }
             }
         }
-        
+
         // Table Section
         section () {
             h3 () { "HTML Table" }
@@ -191,25 +191,23 @@ let HtmlElementsPage () =
                     }
                 }
                 tbody () {
-                    Solid.For(
-                        (fun () -> tableData),
-                        (fun item _ ->
+                    Solid.For(each = (fun () -> tableData)) {
+                        fun (item: {| id: int; product: string; price: float; inStock: bool |}) _ ->
                             tr () {
                                 td (style = "border: 1px solid #ddd; padding: 8px;") { string item.id }
                                 td (style = "border: 1px solid #ddd; padding: 8px;") { item.product }
                                 td (style = "border: 1px solid #ddd; padding: 8px; text-align: right;") { $"${item.price}" }
-                                td (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") { 
+                                td (style = "border: 1px solid #ddd; padding: 8px; text-align: center;") {
                                     if item.inStock then "Yes" else "No"
                                 }
                             }
-                        )
-                    )
+                    }
                 }
                 tfoot () {
                     tr () {
                         td (style = "border: 1px solid #ddd; padding: 8px;") { () }
                         td (style = "border: 1px solid #ddd; padding: 8px; font-weight: bold;") { "Total" }
-                        td (style = "border: 1px solid #ddd; padding: 8px; text-align: right; font-weight: bold;") { 
+                        td (style = "border: 1px solid #ddd; padding: 8px; text-align: right; font-weight: bold;") {
                             $"${tableData |> Array.sumBy (fun x -> x.price)}"
                         }
                         td (style = "border: 1px solid #ddd; padding: 8px;") { () }
@@ -217,26 +215,26 @@ let HtmlElementsPage () =
                 }
             }
         }
-        
+
         // Raw HTML Form (non-Ionic)
         section () {
             h3 () { "Raw HTML Form" }
             form (onSubmit = fun e -> e.preventDefault()) {
                 fieldset () {
                     legend () { "Contact Information" }
-                    
+
                     div (style = "margin-bottom: 1rem;") {
                         label (htmlFor = "name") { "Name: " }
                         input (
                             type' = "text",
                             id = "name",
                             placeholder = "Enter your name",
-                            onInput = fun e -> 
+                            onInput = fun e ->
                                 let target = e.target :?> HTMLInputElement
                                 setFormData {| formData() with name = target.value |}
                         ) { () }
                     }
-                    
+
                     div (style = "margin-bottom: 1rem;") {
                         label (htmlFor = "email") { "Email: " }
                         input (
@@ -248,17 +246,17 @@ let HtmlElementsPage () =
                                 setFormData {| formData() with email = target.value |}
                         ) { () }
                     }
-                    
+
                     div (style = "margin-bottom: 1rem;") {
                         label (htmlFor = "message") { "Message: " }
                         br () { () }
                         textarea (id = "message", rows = 4, cols = 50, placeholder = "Enter your message") { () }
                     }
-                    
+
                     button (type' = "submit") { "Submit" }
                 }
             }
-            
+
             div (style = "margin-top: 1rem; padding: 1rem; background: #f0f0f0; border-radius: 4px;") {
                 h4 () { "Form State (reactive):" }
                 pre () {
@@ -268,7 +266,7 @@ let HtmlElementsPage () =
                 }
             }
         }
-        
+
         // Media Elements
         section () {
             h3 () { "Media Elements" }
@@ -291,37 +289,40 @@ let HtmlElementsPage () =
 let SolidApiPage () =
     // createSignal - basic reactivity
     let count, setCount = Solid.createSignal 0
-    
+
     // createMemo - derived/computed values
     let doubled = Solid.createMemo (fun () -> count() * 2)
     let squared = Solid.createMemo (fun () -> count() * count())
     let isEven = Solid.createMemo (fun () -> count() % 2 = 0)
-    
+
     // Effect tracking demo
     let effectLog, setEffectLog = Solid.createSignal [| "Effect initialized" |]
-    
+
     // createEffect - side effects
+    // Note: We use untrack when reading effectLog to avoid circular dependency
+    // (reading and writing the same signal in an effect causes infinite loops)
     Solid.createEffect (fun () ->
         let currentCount = count()
-        let newLog = Array.append (effectLog()) [| $"Count changed to: {currentCount}" |]
+        let currentLog = Solid.untrack effectLog
+        let newLog = Array.append currentLog [| $"Count changed to: {currentCount}" |]
         // Keep only last 5 entries
-        let trimmedLog = 
-            if newLog.Length > 5 then Array.skip (newLog.Length - 5) newLog 
+        let trimmedLog =
+            if newLog.Length > 5 then Array.skip (newLog.Length - 5) newLog
             else newLog
         setEffectLog trimmedLog
     )
-    
+
     // Array signal for For demo
     let items, setItems = Solid.createSignal [|
         { Id = 1; Text = "Learn Solid.js"; Done = true }
         { Id = 2; Text = "Build with F#"; Done = false }
         { Id = 3; Text = "Deploy app"; Done = false }
     |]
-    
+
     // Batch updates demo
     let batchCount, setBatchCount = Solid.createSignal 0
     let batchValue, setBatchValue = Solid.createSignal "initial"
-    
+
     Ion.content (class' = "ion-padding") {
         // createSignal demo
         Ion.card () {
@@ -333,7 +334,9 @@ let SolidApiPage () =
                 Ion.item () {
                     Ion.label () { fun () -> $"Count: {count()}" }
                 }
-                Ion.buttons () {
+                // Note: Ion.buttons is designed for use inside ion-toolbar only
+                // For standalone buttons, use a simple div or ion-item container
+                div (style = "display: flex; gap: 8px; padding: 8px;") {
                     Ion.button (color = IonColor.Primary, onClick = fun _ -> setCount (count() + 1)) {
                         Icon.add ()
                     }
@@ -347,7 +350,7 @@ let SolidApiPage () =
                 }
             }
         }
-        
+
         // createMemo demo
         Ion.card () {
             Ion.cardHeader () {
@@ -375,7 +378,7 @@ let SolidApiPage () =
                 }
             }
         }
-        
+
         // createEffect demo
         Ion.card () {
             Ion.cardHeader () {
@@ -384,17 +387,14 @@ let SolidApiPage () =
             }
             Ion.cardContent () {
                 pre (style = "background: #f5f5f5; padding: 1rem; border-radius: 8px; font-size: 0.85rem;") {
-                    Solid.For(
-                        effectLog,
-                        (fun logEntry _ -> 
-                            div () { logEntry }
-                        )
-                    )
+                    Solid.For(each = effectLog) {
+                        fun logEntry _ -> div () { logEntry }
+                    }
                 }
                 Ion.note () { "The effect above logs every time count changes" }
             }
         }
-        
+
         // Solid.For demo
         Ion.card () {
             Ion.cardHeader () {
@@ -402,7 +402,7 @@ let SolidApiPage () =
                 Ion.cardSubtitle () { "Iterate over reactive arrays with automatic keying" }
             }
             Ion.cardContent () {
-                Ion.buttons () {
+                div (style = "display: flex; gap: 8px; padding: 8px;") {
                     Ion.button (
                         color = IonColor.Success,
                         onClick = fun _ ->
@@ -423,17 +423,16 @@ let SolidApiPage () =
                         " Remove"
                     }
                 }
-                
+
                 Ion.list () {
-                    Solid.For(
-                        items,
-                        (fun item getIndex ->
+                    Solid.For(each = items, fallback = Ion.item () { Ion.label (color = IonColor.Medium) { "No items yet" } }) {
+                        fun item getIndex ->
                             Ion.item () {
                                 Ion.checkbox (
                                     slot = "start",
                                     isChecked = item.Done,
                                     onIonChange = fun _ ->
-                                        let updated = items() |> Array.mapi (fun i t -> 
+                                        let updated = items() |> Array.mapi (fun i t ->
                                             if i = getIndex() then { t with Done = not t.Done } else t
                                         )
                                         setItems updated
@@ -441,13 +440,11 @@ let SolidApiPage () =
                                 Ion.label () { item.Text }
                                 Ion.note (slot = "end") { $"#{getIndex()}" }
                             }
-                        ),
-                        fallback = Ion.item () { Ion.label (color = IonColor.Medium) { "No items yet" } }
-                    )
+                    }
                 }
             }
         }
-        
+
         // batch demo
         Ion.card () {
             Ion.cardHeader () {
@@ -473,7 +470,7 @@ let SolidApiPage () =
                 Ion.note () { "Both values update in a single render cycle" }
             }
         }
-        
+
         // Show/Switch demo
         Ion.card () {
             Ion.cardHeader () {
@@ -493,7 +490,7 @@ let SolidApiPage () =
                         Ion.label () { "Even number" }
                     }
                 }
-                
+
                 Solid.Switch() {
                     Solid.Match(``when`` = (fun () -> count() < 0)) {
                         Ion.item (color = IonColor.Danger) {
@@ -533,16 +530,16 @@ let FormsPage () =
     let favoriteColor, setFavoriteColor = Solid.createSignal "primary"
     let newsletter, setNewsletter = Solid.createSignal false
     let rating, setRating = Solid.createSignal 50.0
-    
+
     // Validation memos
     let nameValid = Solid.createMemo (fun () -> name().Length >= 2)
-    let emailValid = Solid.createMemo (fun () -> 
+    let emailValid = Solid.createMemo (fun () ->
         let e = email()
         e.Contains("@") && e.Contains(".")
     )
     let passwordValid = Solid.createMemo (fun () -> password().Length >= 8)
     let formValid = Solid.createMemo (fun () -> nameValid() && emailValid() && passwordValid())
-    
+
     Ion.content (class' = "ion-padding") {
         Ion.card () {
             Ion.cardHeader () {
@@ -566,7 +563,7 @@ let FormsPage () =
                             if nameValid() then "Name is valid" else "Name must be at least 2 characters"
                         }
                     }
-                    
+
                     // Email input
                     Ion.item () {
                         Ion.input (
@@ -583,7 +580,7 @@ let FormsPage () =
                             if emailValid() then "Email is valid" else "Please enter a valid email"
                         }
                     }
-                    
+
                     // Password input
                     Ion.item () {
                         Ion.input (
@@ -600,7 +597,7 @@ let FormsPage () =
                             if passwordValid() then "Password is valid" else "Password must be at least 8 characters"
                         }
                     }
-                    
+
                     // Rating range
                     Ion.item () {
                         Ion.range (
@@ -609,12 +606,12 @@ let FormsPage () =
                             max = 100.0,
                             step = 1.0,
                             value = rating(),
-                            onIonChange = fun e -> 
+                            onIonChange = fun e ->
                                 let v: float = e.detail?value
                                 setRating v
                         ) { () }
                     }
-                    
+
                     // Color select
                     Ion.item () {
                         Ion.select (
@@ -629,7 +626,7 @@ let FormsPage () =
                             Ion.selectOption (value = "tertiary") { "Purple" }
                         }
                     }
-                    
+
                     // Newsletter toggle
                     Ion.item () {
                         Ion.toggle (
@@ -640,7 +637,7 @@ let FormsPage () =
                         }
                     }
                 }
-                
+
                 Ion.button (
                     expand = ButtonExpand.Block,
                     color = (if formValid() then IonColor.Success else IonColor.Medium),
@@ -652,7 +649,7 @@ let FormsPage () =
                 }
             }
         }
-        
+
         // Form state display
         Ion.card () {
             Ion.cardHeader () {
@@ -688,7 +685,7 @@ let ModalsPage () =
     let showToast, setShowToast = Solid.createSignal false
     let showLoading, setShowLoading = Solid.createSignal false
     let toastMessage, setToastMessage = Solid.createSignal "Hello from toast!"
-    
+
     Ion.content (class' = "ion-padding") {
         Ion.card () {
             Ion.cardHeader () {
@@ -701,26 +698,26 @@ let ModalsPage () =
                         Icon.albumsOutline (slot = "start", color = IonColor.Primary)
                         Ion.label () { "Open Modal" }
                     }
-                    
+
                     Ion.item (button = true, onClick = fun _ -> setShowActionSheet true) {
                         Icon.listOutline (slot = "start", color = IonColor.Secondary)
                         Ion.label () { "Open Action Sheet" }
                     }
-                    
+
                     Ion.item (button = true, onClick = fun _ -> setShowAlert true) {
                         Icon.alertCircleOutline (slot = "start", color = IonColor.Warning)
                         Ion.label () { "Show Alert" }
                     }
-                    
-                    Ion.item (button = true, onClick = fun _ -> 
+
+                    Ion.item (button = true, onClick = fun _ ->
                         setToastMessage "Operation completed successfully!"
                         setShowToast true
                     ) {
                         Icon.chatbubbleOutline (slot = "start", color = IonColor.Success)
                         Ion.label () { "Show Toast" }
                     }
-                    
-                    Ion.item (button = true, onClick = fun _ -> 
+
+                    Ion.item (button = true, onClick = fun _ ->
                         setShowLoading true
                         // Auto-hide after 2 seconds
                         window.setTimeout((fun () -> setShowLoading false), 2000) |> ignore
@@ -731,7 +728,7 @@ let ModalsPage () =
                 }
             }
         }
-        
+
         // Modal
         Ion.modal (isOpen = showModal(), onDidDismiss = fun _ -> setShowModal false) {
             Ion.header () {
@@ -748,7 +745,7 @@ let ModalsPage () =
             Ion.content (class' = "ion-padding") {
                 h2 () { "Modal Content" }
                 p () { "This is a modal overlay. It slides up from the bottom on mobile devices." }
-                
+
                 Ion.list () {
                     Ion.item () {
                         Ion.label () { "Option 1" }
@@ -760,7 +757,7 @@ let ModalsPage () =
                         Ion.label () { "Option 3" }
                     }
                 }
-                
+
                 Ion.button (
                     expand = ButtonExpand.Block,
                     color = IonColor.Primary,
@@ -771,14 +768,14 @@ let ModalsPage () =
                 }
             }
         }
-        
+
         // Action Sheet
         Ion.actionSheet (
             isOpen = showActionSheet(),
             header = "Actions",
             onDidDismiss = fun _ -> setShowActionSheet false
         ) { () }
-        
+
         // Alert
         Ion.alert (
             isOpen = showAlert(),
@@ -786,7 +783,7 @@ let ModalsPage () =
             message = "Are you sure you want to proceed?",
             onDidDismiss = fun _ -> setShowAlert false
         ) { () }
-        
+
         // Toast
         Ion.toast (
             isOpen = showToast(),
@@ -795,7 +792,7 @@ let ModalsPage () =
             position = ToastPosition.Bottom,
             onDidDismiss = fun _ -> setShowToast false
         ) { () }
-        
+
         // Loading
         Ion.loading (
             isOpen = showLoading(),
@@ -817,17 +814,17 @@ let DataDisplayPage () =
         { Id = 4; Name = "David Brown"; Email = "david@example.com" }
         { Id = 5; Name = "Eve Davis"; Email = "eve@example.com" }
     |]
-    
+
     let searchTerm, setSearchTerm = Solid.createSignal ""
     let filteredUsers = Solid.createMemo (fun () ->
         let term = searchTerm().ToLowerInvariant()
         if term = "" then users
-        else users |> Array.filter (fun u -> 
-            u.Name.ToLowerInvariant().Contains(term) || 
+        else users |> Array.filter (fun u ->
+            u.Name.ToLowerInvariant().Contains(term) ||
             u.Email.ToLowerInvariant().Contains(term)
         )
     )
-    
+
     Ion.content (class' = "ion-padding") {
         // Search bar
         Ion.searchbar (
@@ -835,7 +832,7 @@ let DataDisplayPage () =
             value = searchTerm(),
             onIonInput = fun e -> setSearchTerm (e.detail?value |> Option.ofObj |> Option.defaultValue "")
         ) { () }
-        
+
         // User list
         Ion.card () {
             Ion.cardHeader () {
@@ -844,9 +841,8 @@ let DataDisplayPage () =
             }
             Ion.cardContent () {
                 Ion.list () {
-                    Solid.For(
-                        filteredUsers,
-                        (fun user _ ->
+                    Solid.For(each = filteredUsers, fallback = Ion.item () { Ion.label (color = IonColor.Medium) { "No users found" } }) {
+                        fun user _ ->
                             Ion.item () {
                                 Ion.avatar (slot = "start") {
                                     // Placeholder avatar with initials
@@ -859,15 +855,11 @@ let DataDisplayPage () =
                                     p () { user.Email }
                                 }
                             }
-                        ),
-                        fallback = Ion.item () { 
-                            Ion.label (color = IonColor.Medium) { "No users found" } 
-                        }
-                    )
+                    }
                 }
             }
         }
-        
+
         // Card grid
         Ion.card () {
             Ion.cardHeader () {
@@ -913,7 +905,7 @@ let DataDisplayPage () =
                 }
             }
         }
-        
+
         // Skeleton loading example
         Ion.card () {
             Ion.cardHeader () {
@@ -922,23 +914,20 @@ let DataDisplayPage () =
             }
             Ion.cardContent () {
                 Ion.list () {
-                    Solid.For(
-                        (fun () -> [| 1; 2; 3 |]),
-                        (fun _ _ ->
-                            Ion.item () {
-                                Ion.avatar (slot = "start") {
-                                    Ion.skeletonText (animated = true, style = "width: 100%; height: 100%;") { () }
+                    Solid.For(each = (fun () -> [| 1; 2; 3 |]), children = fun _ _ ->
+                        Ion.item () {
+                            Ion.avatar (slot = "start") {
+                                Ion.skeletonText (animated = true, style = "width: 100%; height: 100%;") { () }
+                            }
+                            Ion.label () {
+                                h2 () {
+                                    Ion.skeletonText (animated = true, style = "width: 80%;") { () }
                                 }
-                                Ion.label () {
-                                    h2 () { 
-                                        Ion.skeletonText (animated = true, style = "width: 80%;") { () }
-                                    }
-                                    p () { 
-                                        Ion.skeletonText (animated = true, style = "width: 60%;") { () }
-                                    }
+                                p () {
+                                    Ion.skeletonText (animated = true, style = "width: 60%;") { () }
                                 }
                             }
-                        )
+                        }
                     )
                 }
             }
@@ -952,7 +941,7 @@ let DataDisplayPage () =
 [<JSX.Component>]
 let App () =
     let currentPage, setCurrentPage = Solid.createSignal Home
-    
+
     let pageTitle () =
         match currentPage() with
         | Home -> "Ionic + Fable + Solid"
@@ -961,9 +950,9 @@ let App () =
         | Forms -> "Form Handling"
         | Modals -> "Modals & Overlays"
         | DataDisplay -> "Data Display"
-    
+
     let showBackButton () = currentPage() <> Home
-    
+
     Ion.app () {
         Ion.header () {
             Ion.toolbar (color = IonColor.Primary) {
@@ -977,7 +966,7 @@ let App () =
                 Ion.title () { pageTitle }
             }
         }
-        
+
         Solid.Switch() {
             Solid.Match(``when`` = (fun () -> currentPage() = Home)) {
                 HomePage setCurrentPage
@@ -1008,18 +997,18 @@ let main () =
     if document.readyState = "loading" then
         document.addEventListener("DOMContentLoaded", fun _ ->
             match document.getElementById "app" with
-            | null -> 
+            | null ->
                 console.error "Could not find element with id 'app'"
                 failwith "Missing #app element"
-            | root -> 
+            | root ->
                 Core.startApp root App
         )
     else
         match document.getElementById "app" with
-        | null -> 
+        | null ->
             console.error "Could not find element with id 'app'"
             failwith "Missing #app element"
-        | root -> 
+        | root ->
             Core.startApp root App
 
 main ()

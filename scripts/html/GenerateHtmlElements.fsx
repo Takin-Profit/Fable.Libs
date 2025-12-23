@@ -62,7 +62,7 @@ let fsharpKeywords =
 let renameParam (name: string) : string =
     match name with
     | "checked" -> "isChecked"  // Avoid F# reserved word
-    | "type" -> "type'"         // Avoid F# reserved word  
+    | "type" -> "type'"         // Avoid F# reserved word
     | "open" -> "isOpen"        // Avoid F# reserved word
     | "default" -> "defaultValue" // Avoid F# reserved word
     | "for" -> "htmlFor"        // Avoid F# reserved word
@@ -166,6 +166,7 @@ let generateParams (api: ElementAPI) : string =
         "?ariaAtomic: bool"
         "?ariaRelevant: string"
         "?ariaBusy: bool"
+        "?classList: obj"  // Accepts anonymous record, record, Map, etc.
     |]
 
     // Add ref parameter
@@ -247,6 +248,7 @@ let generateUniversalAttrSpreads (startIndex: int) : string array =
         sprintf "{...($%d !== undefined ? {\"aria-atomic\": $%d} : {})}" (startIndex + 19) (startIndex + 19)
         sprintf "{...($%d !== undefined ? {\"aria-relevant\": $%d} : {})}" (startIndex + 20) (startIndex + 20)
         sprintf "{...($%d !== undefined ? {\"aria-busy\": $%d} : {})}" (startIndex + 21) (startIndex + 21)
+        sprintf "{...($%d !== undefined ? {classList: $%d} : {})}" (startIndex + 22) (startIndex + 22)
     |]
 
 /// Generate the Emit template string for JSX with conditional spreads
@@ -254,13 +256,13 @@ let generateEmitTemplate (api: ElementAPI) : string =
     let tag = api.tag
     let attrCount = api.attributes.Length
     let domEventCount = 30 // Fixed number of DOM events
-    let universalAttrCount = 22 // Fixed number of universal attributes
-    
+    let universalAttrCount = 23 // Fixed number of universal attributes (including classList)
+
     // Calculate parameter indices for function params
     let domEventStart = attrCount
     let universalAttrStart = domEventStart + domEventCount
     let refIndex = universalAttrStart + universalAttrCount
-    
+
     // After ref, we have state-derived params:
     // childrenIndex, directivesIndex, forcedAttrsIndex, boolAttrsIndex, classListIndex
     let childrenIndex = refIndex + 1
@@ -268,12 +270,12 @@ let generateEmitTemplate (api: ElementAPI) : string =
     let forcedAttrsIndex = directivesIndex + 1
     let boolAttrsIndex = forcedAttrsIndex + 1
     let classListIndex = boolAttrsIndex + 1
-    
+
     // Generate all spreads for function params
     let attrSpreads = generateAttrSpreads api
     let domEventSpreads = generateDomEventSpreads domEventStart
     let universalAttrSpreads = generateUniversalAttrSpreads universalAttrStart
-    
+
     // Add spreads for Solid-specific attributes from BuilderState
     let solidSpreads = [|
         // Spread directives object (use:name)
@@ -285,19 +287,19 @@ let generateEmitTemplate (api: ElementAPI) : string =
         // classList if present
         sprintf "{...($%d !== undefined ? {classList: $%d} : {})}" classListIndex classListIndex
     |]
-    
+
     let allSpreads = Array.concat [| attrSpreads; domEventSpreads; universalAttrSpreads; solidSpreads |]
-    
+
     // Build JSX template
-    let spreadsStr = 
+    let spreadsStr =
         if allSpreads.Length > 0 then
             "\n            " + String.Join("\n            ", allSpreads)
         else
             ""
-    
+
     // Check if element is self-closing (void elements)
     let voidElements = Set.ofList ["br"; "hr"; "img"; "input"; "meta"; "link"; "area"; "base"; "col"; "embed"; "param"; "source"; "track"; "wbr"]
-    
+
     if voidElements.Contains tag then
         sprintf "<%s%s\n            ref={$%d}\n        />" tag spreadsStr refIndex
     else
@@ -311,7 +313,7 @@ let generateEmitParams (api: ElementAPI) : string =
             // Skip attributes that are already in universal attributes
             not (a.name = "title" || a.name = "id" || a.name = "class" || a.name = "style" || a.name = "slot"))
         |> Array.map (fun a -> escapeParamName a.name)
-    
+
     let domEvents = [|
         "onClick"; "onDblClick"; "onMouseDown"; "onMouseUp"; "onMouseEnter"
         "onMouseLeave"; "onMouseMove"; "onMouseOver"; "onMouseOut"; "onContextMenu"
@@ -321,18 +323,18 @@ let generateEmitParams (api: ElementAPI) : string =
         "onPointerDown"; "onPointerUp"; "onPointerMove"; "onPointerEnter"
         "onPointerLeave"; "onPointerCancel"
     |]
-    
-    let universalAttrs = [| 
+
+    let universalAttrs = [|
         "class'"; "style"; "slot"; "id"; "title"; "lang"; "dir"; "hidden"
         "tabindex"; "accesskey"; "contenteditable"; "draggable"; "spellcheck"
         "translate"; "role"; "ariaLabel"; "ariaDescribedBy"; "ariaHidden"
-        "ariaLive"; "ariaAtomic"; "ariaRelevant"; "ariaBusy"
+        "ariaLive"; "ariaAtomic"; "ariaRelevant"; "ariaBusy"; "classList"
     |]
     let refParam = [| "ref'" |]
-    
+
     // State-derived params: children, directives obj, forced attrs obj, bool attrs obj, classList
     let stateParams = [| "c"; "directivesObj"; "forcedAttrsObj"; "boolAttrsObj"; "classListObj" |]
-    
+
     let allParams = Array.concat [| attrs; domEvents; universalAttrs; refParam; stateParams |]
     String.Join(", ", allParams)
 
@@ -343,7 +345,7 @@ let generateComponent (api: ElementAPI) : string =
 
     // Truncate description
     let desc = if api.description.Length > 80 then api.description.Substring(0, 77) + "..." else api.description
-    
+
     // Generate Emit template and params
     let emitTemplate = generateEmitTemplate api
     let emitParams = generateEmitParams api
@@ -441,7 +443,7 @@ let generateFile (apis: ElementAPI array) : string =
 
 let generateModuleLevelBindings (apis: ElementAPI array) : string =
     let sb = System.Text.StringBuilder()
-    
+
     sb.AppendLine() |> ignore
     sb.AppendLine("// ============================================================================") |> ignore
     sb.AppendLine("// MODULE-LEVEL BINDINGS - Direct access without Html. prefix") |> ignore
@@ -449,11 +451,11 @@ let generateModuleLevelBindings (apis: ElementAPI array) : string =
     sb.AppendLine() |> ignore
     sb.AppendLine("[<AutoOpen>]") |> ignore
     sb.AppendLine("module HtmlElements =") |> ignore
-    
+
     for api in apis do
         let methodName = tagToMethodName api.tag
         sb.AppendLine(sprintf "    let %s = Html.%s" methodName methodName) |> ignore
-    
+
     sb.ToString()
 
 // ============================================================================
@@ -476,7 +478,7 @@ let main () =
     let htmlClass = generateFile apis
     let moduleBindings = generateModuleLevelBindings apis
     let content = htmlClass + moduleBindings
-    
+
     File.WriteAllText(outputPath, content)
 
     printfn "✓ Generated %s" outputPath
