@@ -27,4 +27,8 @@
     <ProjectReference Include="../TakinProfit.SolidDevtools.Debugger/TakinProfit.SolidDevtools.Debugger.fsproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
 </Project>
