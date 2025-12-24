@@ -1,103 +1,188 @@
-# TakinProfit.SolidDevtools.Logger
+<a href="https://github.com/thetarnav/solid-devtools/tree/main/packages/logger#readme" target="_blank">
+  <p>
+    <img width="100%" src="https://assets.solidjs.com/banner?type=Devtools&background=tiles&project=Logger" alt="Solid Devtools Logger">
+  </p>
+</a>
 
-Fable bindings for [@solid-devtools/logger](https://github.com/thetarnav/solid-devtools/tree/main/packages/logger) - console debugging utilities for SolidJS.
+# @solid-devtools/logger
+
+[![pnpm](https://img.shields.io/badge/maintained%20with-pnpm-cc00ff.svg?style=for-the-badge&logo=pnpm)](https://pnpm.io/)
+[![version](https://img.shields.io/npm/v/@solid-devtools/logger?style=for-the-badge)](https://www.npmjs.com/package/@solid-devtools/logger)
+[![npm](https://img.shields.io/npm/dw/@solid-devtools/logger?style=for-the-badge)](https://www.npmjs.com/package/@solid-devtools/logger)
+
+For debugging only the pinpoint places parts of the Solid's reactivity graph you are concerned with, right in the console you use all the time.
+
+Provides a variaty of debugging utilities for logging the state and lifecycle of the nodes of reactivity graph to the browser console.
+
+API:
+
+- [`debugComputation`](#debugComputation)
+- [`debugOwnerComputations`](#debugOwnerComputations)
+- [`debugSignal`](#debugSignal)
+- [`debugSignals`](#debugSignals)
+- [`debugOwnerSignals`](#debugOwnerSignals)
+- [`debugProps`](#debugProps)
 
 ## Installation
 
 ```bash
 dotnet add package TakinProfit.SolidDevtools.Logger
-npm install @solid-devtools/logger
+femto --resolve
 ```
 
-> **Note**: Requires debugger setup to be initialized first. Import `solid-devtools/setup` or use `SolidDevtools.setup()`.
+## Usage guide
 
-## Debug Computations
+This package provides multiple different hooks to be used depending on the situation, and the information that you currently need.
+
+> **Warning**
+> The hooks aren't being designed to be placed and forgotten about. They will actively spam your console. But I guess I cannot stop you.
+
+Most of the hooks don't require any arguments to work and are very easy to use.
+
+### `debugComputation`
+
+Debug the current computation owner by logging it's lifecycle state to the browser console.
+
+Accepts following arguments:
+
+- `owner` - The owner to debug. If not provided, the current owner will be used.
+- `options` - Options for the debug. _(optional)_
+
+Following information will be tracked and displayed in the console:
+
+- The computation's initial state. (value, name, dependencies, execution time, etc.)
+- The computation's state after each rerun. (value, previous value, dependencies, sources that have caused the rerun, execution time, etc.)
+- The computation disposal.
 
 ```fsharp
-open TakinProfit.SolidDevtools.Logger
+open SolidDevtools.Logger
 
-// Debug the current computation (call inside effect/memo)
-createEffect (fun () ->
-    debugComputation()
-    // ... effect logic
-)
-
-// Debug with options
-createEffect (fun () ->
-    debugComputationWith DebugComputationOptions.skipInitialRun
-    // ... effect logic
-)
+createEffect (fun () -> {
+  debugComputation()
+  // ...
+})
 ```
 
-### DebugComputationOptions
+### `debugOwnerComputations`
+
+Debug the computations owned by the provided owner by logging their lifecycle state to the browser console.
+
+Accepts following arguments:
+
+- `owner` - The owner to debug. If not provided, the current owner will be used.
+- `options` - Options for the debug. _(optional)_
+
+Following information will be tracked and displayed in the console:
+
+- The computations initial state. (value, name, dependencies, execution time, etc.)
+- The computations state after each rerun. (value, previous value, dependencies, sources that have caused the rerun, execution time, etc.)
+- The computations disposal.
 
 ```fsharp
-DebugComputationOptions.empty           // Default (log initial run)
-DebugComputationOptions.skipInitialRun  // Skip logging initial run
+open SolidDevtools.Logger
 
-// Custom
-DebugComputationOptions.withInitialRun false
+let Button = props -> {
+	debugOwnerComputations()
+	createEffect (fun () -> {...})
+	return <button {...props} />
+}
 ```
 
-## Debug Signals
+### `debugSignal`
+
+Debug the provided source by logging its lifecycle state to the browser console.
+
+Accepts following arguments:
+
+- `source` - The signal to debug. _(a function that will be executed to get the signal node)_
+- `options` - Options for the debug. _(optional)_
+
+Following information will be tracked and displayed in the console:
+
+- The signal's initial state. (value, name, observers, etc.)
+- The signal's state after each value update. (value, previous value, observers, caused reruns, etc.)
 
 ```fsharp
-let count, setCount = createSignal 0
+open SolidDevtools.Logger
 
-// Debug a single signal
-debugSignal count
-
-// Debug with options
-debugSignalWith count DebugSignalOptions.skipObservers
-
-// Debug multiple signals
-let a, _ = createSignal 1
-let b, _ = createSignal 2
-debugSignals [| a; b |]
+let count, setCount = createSignal(0)
+debugSignal(count)
 ```
 
-### DebugSignalOptions
+### `debugSignals`
+
+Same as [`debugSignal`](#debugsignal) but for multiple signals.
+
+The `source` argument can be an array of signals or a function that calls multiple signals. _(Similar to Solid's `on` helper)_
 
 ```fsharp
-DebugSignalOptions.empty             // Default
-DebugSignalOptions.skipObservers     // Don't track observers
-DebugSignalOptions.skipInitialValue  // Don't log initial value
+open SolidDevtools.Logger
 
-// Chain options
-DebugSignalOptions.empty
-|> DebugSignalOptions.withObservers false
-|> DebugSignalOptions.withInitialValue false
+let count, setCount = createSignal(0)
+let double = createMemo (fun () -> count() * 2)
+debugSignals([| | | count, double | | |])
+// or
+debugSignals((fun () -> {
+  count()
+  double()
+})
 ```
 
-## Debug Owner
+### `debugOwnerSignals`
+
+Debug the signals created under given reactive owner by logging their lifecycle state to the browser console.
+
+Accepts following arguments:
+
+- `owner` - owner to get the signals from.
+- `options` - Options for the debug. _(optional)_
+
+Following information will be tracked and displayed in the console:
+
+- The signals initial state. (value, name, observers, etc.)
+- The signals state after each value update. (value, previous value, observers, caused reruns, etc.)
 
 ```fsharp
-// Debug all signals in current component
-let MyComponent props =
-    debugOwnerSignals()
-    // ... component logic
+open SolidDevtools.Logger
 
-// Debug all computations in current component
-let MyComponent props =
-    debugOwnerComputations()
-    // ... component logic
+let Button = props -> {
+  let count, setCount = createSignal(0)
+  const double = createMemo (fun () -> count() * 2)
+  debugOwnerSignals()
+  return <button onClick={() -> setCount(p -> ++p)}>{count}</button>
+}
 ```
 
-## Debug Props
+### `debugProps`
+
+Debug the provided props object by logging their state to the console.
+
+Accepts following arguments:
+
+- `props` - The component's props object to debug. _(optional)_
 
 ```fsharp
-let MyComponent props =
-    debugProps props  // Logs all prop values and changes
+open SolidDevtools.Logger
 
-    Html.div [
-        text props.title
-    ]
+let Button = props -> {
+  debugProps(props)
+  let count, setCount = createSignal(0)
+  return <button onClick={() -> setCount(p -> ++p)}>{count()}</button>
+}
 ```
 
-## Console Output
+## Demo video
 
-When debugging, the console will show:
-- **Initial state**: Value, name, dependencies, execution time
-- **Updates**: New value, previous value, sources that triggered update
-- **Disposal**: When computation/owner is cleaned up
-- **Observer changes**: When signal observers change
+https://user-images.githubusercontent.com/24491503/176549151-c06a1d14-2d99-4211-9f9e-74392be8890a.mp4
+
+## More hook ideas
+
+There is still a lot of places this package
+could be extended or improved.
+
+If you have any ideas or needs for features that
+might be helpful, let me know! :)
+
+## Changelog
+
+See [CHANGELOG.md](./CHANGELOG.md).
