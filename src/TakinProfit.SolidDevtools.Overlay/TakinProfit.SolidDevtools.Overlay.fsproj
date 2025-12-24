@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools.Overlay</PackageId>
     <Description>Fable bindings for @solid-devtools/overlay - in-page devtools overlay</Description>
-    <PackageTags>fsharp;fable;solid-js;devtools;overlay</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools;overlay</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -26,6 +26,14 @@
     <FableOutputDir>fable_output</FableOutputDir>
     <FableExtension>.jsx</FableExtension>
     <FableLang>jsx</FableLang>
+
+    <!-- Fable Package SDK settings -->
+    <FablePackageType>binding</FablePackageType>
+  </PropertyGroup>
+
+  <!-- Base package tags applied to all projects - can be extended in individual fsproj -->
+  <PropertyGroup>
+    <PackageTags>$(PackageTags);fable;fable-javascript;fsharp;solidjs</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

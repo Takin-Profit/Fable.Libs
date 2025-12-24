@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Share</PackageId>
     <Description>Solid.js sharing primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;share;social;webshare</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;share;social;webshare</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

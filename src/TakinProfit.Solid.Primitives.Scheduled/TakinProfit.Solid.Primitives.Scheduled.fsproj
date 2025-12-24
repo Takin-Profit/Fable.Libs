@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Scheduled</PackageId>
     <Description>Solid.js scheduled primitives (debounce, throttle) for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;debounce;throttle;scheduled;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;debounce;throttle;scheduled;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Refs</PackageId>
     <Description>Solid.js refs primitives for F# Fable applications - manage element references</Description>
-    <PackageTags>fsharp;fable;solid-js;refs;elements;children</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;refs;elements;children</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

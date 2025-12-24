@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.VitePluginPwa</PackageId>
     <Description>Fable bindings for vite-plugin-pwa/solid - PWA service worker registration for SolidJS</Description>
-    <PackageTags>fsharp;fable;solid-js;pwa;vite;service-worker</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;pwa;vite;service-worker</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,8 +3,9 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Ionic</PackageId>
     <Description>F# bindings for Ionic Framework using Fable and Solid.js with Computation Expressions</Description>
-    <PackageTags>fsharp;fable;ionic;solid;solidjs;mobile;ui;webcomponents;computation-expressions</PackageTags>
-    
+    <PackageTags>fable-javascript;fsharp;fable;ionic;solid;solidjs;mobile;ui;webcomponents;computation-expressions</PackageTags>
+    <FablePackageType>binding</FablePackageType>
+
     <!-- Femto: Native dependencies -->
     <NpmDependencies>
       <NpmPackage Name="@ionic/core" Version="&gt;= 8.4.0 &lt; 9.0.0" ResolutionStrategy="Max" />

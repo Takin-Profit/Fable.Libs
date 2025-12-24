@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Scroll</PackageId>
     <Description>Solid.js scroll position primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;scroll;position;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;scroll;position;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Promise</PackageId>
     <Description>Solid.js promise primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;promise;async;timeout;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;promise;async;timeout;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

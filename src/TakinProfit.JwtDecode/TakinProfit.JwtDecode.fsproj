@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.JwtDecode</PackageId>
     <Description>F# Fable bindings for jwt-decode library. NOTE: This library doesn't validate the token - use server-side validation.</Description>
-    <PackageTags>fsharp;fable;jwt;jwt-decode;token;authentication;bindings</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;jwt;jwt-decode;token;authentication;bindings</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

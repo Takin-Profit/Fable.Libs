@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.MutationObserver</PackageId>
     <Description>Solid.js MutationObserver primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;mutation;observer;dom</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;mutation;observer;dom</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

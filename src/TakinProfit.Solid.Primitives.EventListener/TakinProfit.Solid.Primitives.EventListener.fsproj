@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.EventListener</PackageId>
     <Description>Solid.js event listener primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;events;event-listener;dom;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;events;event-listener;dom;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

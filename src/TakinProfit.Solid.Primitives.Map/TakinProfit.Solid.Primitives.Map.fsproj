@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Map</PackageId>
     <Description>Solid.js reactive Map and WeakMap primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;map;weakmap;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;map;weakmap;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.LogLevel</PackageId>
     <Description>Fable bindings for loglevel - minimal lightweight logging for JavaScript</Description>
-    <PackageTags>fsharp;fable;logging;loglevel;console</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;logging;loglevel;console</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

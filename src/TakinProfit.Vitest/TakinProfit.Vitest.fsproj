@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Vitest</PackageId>
     <Description>F# bindings for Vitest testing framework using Fable</Description>
-    <PackageTags>fsharp;fable;vitest;testing;unit-testing;bindings</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;vitest;testing;unit-testing;bindings</PackageTags>
     
     <!-- Femto: Native dependency -->
     <NpmDependencies>

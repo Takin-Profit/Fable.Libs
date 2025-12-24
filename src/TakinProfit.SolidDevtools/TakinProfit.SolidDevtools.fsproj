@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools</PackageId>
     <Description>Fable bindings for solid-devtools - main devtools entry point</Description>
-    <PackageTags>fsharp;fable;solid-js;devtools</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid</PackageId>
     <Description>F# bindings for Solid.js reactive primitives and control flow components using Fable</Description>
-    <PackageTags>fsharp;fable;solid;solidjs;reactive;bindings;computation-expressions</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid;solidjs;reactive;bindings;computation-expressions</PackageTags>
     
     <!-- Femto: Native dependency -->
     <NpmDependencies>

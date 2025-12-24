@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Keyed</PackageId>
     <Description>Solid.js keyed control flow primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;keyed;control-flow;map;array;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;keyed;control-flow;map;array;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

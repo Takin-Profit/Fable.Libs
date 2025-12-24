@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Permission</PackageId>
     <Description>Solid.js permission primitives for reactive browser permission status in F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;permission;permissions;browser;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;permission;permissions;browser;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

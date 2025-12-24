@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Audio</PackageId>
     <Description>Solid.js audio primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;audio;media;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;audio;media;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

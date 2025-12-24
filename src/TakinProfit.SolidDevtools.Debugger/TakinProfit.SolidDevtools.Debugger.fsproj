@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools.Debugger</PackageId>
     <Description>Fable bindings for @solid-devtools/debugger - core debugger utilities</Description>
-    <PackageTags>fsharp;fable;solid-js;devtools;debugger</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools;debugger</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

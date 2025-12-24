@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Geolocation</PackageId>
     <Description>Solid.js Geolocation API primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;geolocation;gps;location</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;geolocation;gps;location</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Fullscreen</PackageId>
     <Description>Solid.js Fullscreen API primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;fullscreen;api</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;fullscreen;api</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

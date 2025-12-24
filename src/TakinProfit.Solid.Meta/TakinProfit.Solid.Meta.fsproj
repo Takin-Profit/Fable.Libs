@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Meta</PackageId>
     <Description>F# bindings for @solidjs/meta - SEO and document head management for Solid.js applications using Fable</Description>
-    <PackageTags>fsharp;fable;solid;solidjs;meta;seo;head;title;bindings</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid;solidjs;meta;seo;head;title;bindings</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

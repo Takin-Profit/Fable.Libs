@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Memo</PackageId>
     <Description>Solid.js memo primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;memo;signal;reactive;reducer;cache</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;memo;signal;reactive;reducer;cache</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

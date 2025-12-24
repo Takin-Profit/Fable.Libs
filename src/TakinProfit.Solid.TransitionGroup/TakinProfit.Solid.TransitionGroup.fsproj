@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.TransitionGroup</PackageId>
     <Description>Solid.js transition group components for F# Fable applications - enter/leave animations</Description>
-    <PackageTags>fsharp;fable;solid-js;transition;animation;group</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;transition;animation;group</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

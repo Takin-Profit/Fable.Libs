@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Props</PackageId>
     <Description>Solid.js props utilities for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;props;combine;filter;merge</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;props;combine;filter;merge</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

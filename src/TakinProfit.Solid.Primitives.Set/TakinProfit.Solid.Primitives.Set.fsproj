@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Set</PackageId>
     <Description>Solid.js reactive Set and WeakSet primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;set;weakset;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;set;weakset;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

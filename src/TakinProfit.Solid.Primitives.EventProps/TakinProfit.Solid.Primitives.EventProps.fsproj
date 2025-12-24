@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.EventProps</PackageId>
     <Description>Solid.js event props primitives for F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;event;props;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;event;props;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>

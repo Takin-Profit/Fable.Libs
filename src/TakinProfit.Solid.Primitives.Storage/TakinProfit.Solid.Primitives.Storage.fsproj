@@ -3,7 +3,7 @@
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Storage</PackageId>
     <Description>Solid.js storage primitives for persistent reactive state in F# Fable applications</Description>
-    <PackageTags>fsharp;fable;solid-js;storage;localStorage;sessionStorage;cookies;persistence;primitives;reactive</PackageTags>
+    <PackageTags>fable-javascript;fsharp;fable;solid-js;storage;localStorage;sessionStorage;cookies;persistence;primitives;reactive</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>
