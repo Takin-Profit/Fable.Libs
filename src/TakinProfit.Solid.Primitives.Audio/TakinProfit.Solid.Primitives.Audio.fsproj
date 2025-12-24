@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Audio</PackageId>
+    <Version>1.3.0</Version>
     <Description>Solid.js audio primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;audio;media;primitives;reactive</PackageTags>
 

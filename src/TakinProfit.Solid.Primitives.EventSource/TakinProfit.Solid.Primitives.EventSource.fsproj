@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.EventSource</PackageId>
+    <Version>1.0.0</Version>
     <Description>Server-Sent Events (SSE) primitives for reactive streaming in F# Fable SolidJS applications</Description>
     <PackageTags>fsharp;fable;fable-javascript;solid-js;sse;server-sent-events;eventsource;streaming;primitives;reactive</PackageTags>
     <FablePackageType>library</FablePackageType>

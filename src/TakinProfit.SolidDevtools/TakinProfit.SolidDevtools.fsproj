@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools</PackageId>
+    <Version>0.34.0</Version>
     <Description>Fable bindings for solid-devtools - main devtools entry point</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools</PackageTags>
 

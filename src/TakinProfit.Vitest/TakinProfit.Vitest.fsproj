@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Vitest</PackageId>
+    <Version>3.0.0</Version>
     <Description>F# bindings for Vitest testing framework using Fable</Description>
     <PackageTags>fable-javascript;fsharp;fable;vitest;testing;unit-testing;bindings</PackageTags>
     

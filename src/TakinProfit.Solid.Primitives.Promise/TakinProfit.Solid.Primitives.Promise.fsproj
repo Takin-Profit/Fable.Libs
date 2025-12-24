@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Promise</PackageId>
+    <Version>1.0.0</Version>
     <Description>Solid.js promise primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;promise;async;timeout;reactive</PackageTags>
 

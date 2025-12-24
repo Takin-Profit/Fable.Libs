@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Meta</PackageId>
+    <Version>0.29.0</Version>
     <Description>F# bindings for @solidjs/meta - SEO and document head management for Solid.js applications using Fable</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid;solidjs;meta;seo;head;title;bindings</PackageTags>
 

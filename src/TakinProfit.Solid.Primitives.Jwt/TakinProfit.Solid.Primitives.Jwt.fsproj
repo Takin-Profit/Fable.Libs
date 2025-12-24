@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Jwt</PackageId>
+    <Version>1.0.0</Version>
     <Description>Solid.js JWT primitives for reactive token management in F# Fable applications</Description>
     <PackageTags>fsharp;fable;fable-javascript;solid-js;jwt;authentication;primitives;reactive</PackageTags>
     <FablePackageType>library</FablePackageType>

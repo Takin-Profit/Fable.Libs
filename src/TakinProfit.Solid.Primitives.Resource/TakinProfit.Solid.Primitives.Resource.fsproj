@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Resource</PackageId>
+    <Version>0.3.0</Version>
     <Description>Solid.js resource primitives (caching, retrying, aborting) for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;resource;caching;fetch;primitives;reactive</PackageTags>
 

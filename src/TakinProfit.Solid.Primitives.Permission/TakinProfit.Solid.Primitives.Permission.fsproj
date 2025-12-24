@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Permission</PackageId>
+    <Version>1.0.0</Version>
     <Description>Solid.js permission primitives for reactive browser permission status in F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;permission;permissions;browser;primitives;reactive</PackageTags>
 

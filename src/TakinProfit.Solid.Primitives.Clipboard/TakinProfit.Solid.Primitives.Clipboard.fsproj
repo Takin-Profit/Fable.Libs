@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Clipboard</PackageId>
+    <Version>1.5.0</Version>
     <Description>Solid.js clipboard primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;clipboard;copy;paste;primitives;reactive</PackageTags>
 

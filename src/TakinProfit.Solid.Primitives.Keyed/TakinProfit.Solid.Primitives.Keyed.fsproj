@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Keyed</PackageId>
+    <Version>1.4.0</Version>
     <Description>Solid.js keyed control flow primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;keyed;control-flow;map;array;reactive</PackageTags>
 

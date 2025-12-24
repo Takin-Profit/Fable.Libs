@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.ActiveElement</PackageId>
+    <Version>2.0.0</Version>
     <Description>Solid.js active element primitives (focus tracking) for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;active-element;focus;primitives;reactive</PackageTags>
 

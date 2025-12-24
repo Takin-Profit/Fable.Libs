@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Storage</PackageId>
+    <Version>4.0.0</Version>
     <Description>Solid.js storage primitives for persistent reactive state in F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;storage;localStorage;sessionStorage;cookies;persistence;primitives;reactive</PackageTags>
 

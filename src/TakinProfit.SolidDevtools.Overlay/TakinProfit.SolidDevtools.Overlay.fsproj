@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools.Overlay</PackageId>
+    <Version>0.33.0</Version>
     <Description>Fable bindings for @solid-devtools/overlay - in-page devtools overlay</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools;overlay</PackageTags>
 

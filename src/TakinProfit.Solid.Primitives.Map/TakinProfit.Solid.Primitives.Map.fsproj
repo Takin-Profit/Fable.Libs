@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Map</PackageId>
+    <Version>0.5.0</Version>
     <Description>Solid.js reactive Map and WeakMap primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;map;weakmap;reactive</PackageTags>
 

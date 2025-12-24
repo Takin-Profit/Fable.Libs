@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Ionic</PackageId>
+    <Version>8.4.0</Version>
     <Description>F# bindings for Ionic Framework using Fable and Solid.js with Computation Expressions</Description>
     <PackageTags>fable-javascript;fsharp;fable;ionic;solid;solidjs;mobile;ui;webcomponents;computation-expressions</PackageTags>
     <FablePackageType>binding</FablePackageType>

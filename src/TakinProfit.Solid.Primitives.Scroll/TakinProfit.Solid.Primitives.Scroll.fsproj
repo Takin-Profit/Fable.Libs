@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Scroll</PackageId>
+    <Version>2.0.0</Version>
     <Description>Solid.js scroll position primitives for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;scroll;position;primitives;reactive</PackageTags>
 

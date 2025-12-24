@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools.Logger</PackageId>
+    <Version>0.9.0</Version>
     <Description>Fable bindings for @solid-devtools/logger - console debugging utilities</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools;logger;debug</PackageTags>
 

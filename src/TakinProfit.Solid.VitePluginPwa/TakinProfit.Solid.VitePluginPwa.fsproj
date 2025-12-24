@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.VitePluginPwa</PackageId>
+    <Version>0.14.0</Version>
     <Description>Fable bindings for vite-plugin-pwa/solid - PWA service worker registration for SolidJS</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;pwa;vite;service-worker</PackageTags>
 

@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.LogLevel</PackageId>
+    <Version>1.9.0</Version>
     <Description>Fable bindings for loglevel - minimal lightweight logging for JavaScript</Description>
     <PackageTags>fable-javascript;fsharp;fable;logging;loglevel;console</PackageTags>
 

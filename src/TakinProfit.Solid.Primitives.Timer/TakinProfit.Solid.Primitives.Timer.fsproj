@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid.Primitives.Timer</PackageId>
+    <Version>1.0.0</Version>
     <Description>Solid.js timer primitives (setTimeout, setInterval) for F# Fable applications</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;timer;interval;timeout;primitives;reactive</PackageTags>
 

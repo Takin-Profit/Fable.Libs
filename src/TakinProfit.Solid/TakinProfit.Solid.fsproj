@@ -2,6 +2,7 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Solid</PackageId>
+    <Version>1.9.0</Version>
     <Description>F# bindings for Solid.js reactive primitives and control flow components using Fable</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid;solidjs;reactive;bindings;computation-expressions</PackageTags>
     
