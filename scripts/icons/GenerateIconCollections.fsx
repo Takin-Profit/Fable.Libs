@@ -110,6 +110,8 @@ let toValidIdentifier (iconName: string) =
 // ============================================================================
 
 let generateFsproj (collectionName: string) (collectionPascal: string) (iconCount: int) =
+    // Note: Authors, License, RepositoryUrl, PackageReadmeFile, Fable.Core, and README.md
+    // are already defined in Directory.Build.props and inherited by all projects
     let sb = StringBuilder()
     sb.AppendLine("<Project Sdk=\"Microsoft.NET.Sdk\">") |> ignore
     sb.AppendLine() |> ignore
@@ -117,15 +119,6 @@ let generateFsproj (collectionName: string) (collectionPascal: string) (iconCoun
     sb.AppendLine($"    <PackageId>TakinProfit.UnpluginIcons.{collectionPascal}</PackageId>") |> ignore
     sb.AppendLine("    <Version>0.1.0</Version>") |> ignore
     sb.AppendLine($"    <Description>Fable bindings for {collectionPascal} icons ({iconCount} icons) via unplugin-icons</Description>") |> ignore
-    sb.AppendLine("    <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>") |> ignore
-    sb.AppendLine() |> ignore
-    sb.AppendLine("    <!-- NuGet metadata -->") |> ignore
-    sb.AppendLine("    <Authors>TakinProfit</Authors>") |> ignore
-    sb.AppendLine("    <PackageLicenseExpression>MIT</PackageLicenseExpression>") |> ignore
-    sb.AppendLine("    <RepositoryUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</RepositoryUrl>") |> ignore
-    sb.AppendLine("    <RepositoryType>git</RepositoryType>") |> ignore
-    sb.AppendLine("    <PackageProjectUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</PackageProjectUrl>") |> ignore
-    sb.AppendLine("    <PackageReadmeFile>README.md</PackageReadmeFile>") |> ignore
     sb.AppendLine() |> ignore
     sb.AppendLine("    <!-- Femto: Native dependency (dev-only, used by unplugin-icons at build time) -->") |> ignore
     sb.AppendLine("    <NpmDependencies>") |> ignore
@@ -137,16 +130,12 @@ let generateFsproj (collectionName: string) (collectionPascal: string) (iconCoun
     sb.AppendLine($"    <Compile Include=\"{collectionPascal}.g.fs\" />") |> ignore
     sb.AppendLine("  </ItemGroup>") |> ignore
     sb.AppendLine() |> ignore
+    sb.AppendLine("  <!-- Fable.Package.SDK is needed for Fable package publishing -->") |> ignore
     sb.AppendLine("  <ItemGroup>") |> ignore
-    sb.AppendLine("    <PackageReference Include=\"Fable.Core\" Version=\"4.*\" />") |> ignore
     sb.AppendLine("    <PackageReference Include=\"Fable.Package.SDK\" Version=\"1.*\">") |> ignore
     sb.AppendLine("      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>") |> ignore
     sb.AppendLine("      <PrivateAssets>all</PrivateAssets>") |> ignore
     sb.AppendLine("    </PackageReference>") |> ignore
-    sb.AppendLine("  </ItemGroup>") |> ignore
-    sb.AppendLine() |> ignore
-    sb.AppendLine("  <ItemGroup>") |> ignore
-    sb.AppendLine("    <None Include=\"README.md\" Pack=\"true\" PackagePath=\"\\\" />") |> ignore
     sb.AppendLine("  </ItemGroup>") |> ignore
     sb.AppendLine() |> ignore
     sb.AppendLine("</Project>") |> ignore
