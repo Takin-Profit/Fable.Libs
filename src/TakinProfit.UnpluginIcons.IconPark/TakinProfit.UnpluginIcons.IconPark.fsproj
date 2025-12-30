@@ -6,9 +6,9 @@
     <Description>Fable bindings for IconPark icons (2658 icons) via unplugin-icons</Description>
     <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>
 
-    <!-- Femto: Native dependency -->
+    <!-- Femto: Native dependency (dev-only, used by unplugin-icons at build time) -->
     <NpmDependencies>
-      <NpmPackage Name="unplugin-icons" Version="&gt;= 0.20.0 &lt; 1.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="@iconify-json/icon-park" Version="gte 1.0.0" ResolutionStrategy="Max" DevDependency="true" />
     </NpmDependencies>
   </PropertyGroup>
 

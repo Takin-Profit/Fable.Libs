@@ -109,7 +109,7 @@ let toValidIdentifier (iconName: string) =
 // CODE GENERATION
 // ============================================================================
 
-let generateFsproj (collectionPascal: string) (iconCount: int) =
+let generateFsproj (collectionName: string) (collectionPascal: string) (iconCount: int) =
     let sb = StringBuilder()
     sb.AppendLine("<Project Sdk=\"Microsoft.NET.Sdk\">") |> ignore
     sb.AppendLine() |> ignore
@@ -119,9 +119,9 @@ let generateFsproj (collectionPascal: string) (iconCount: int) =
     sb.AppendLine($"    <Description>Fable bindings for {collectionPascal} icons ({iconCount} icons) via unplugin-icons</Description>") |> ignore
     sb.AppendLine("    <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>") |> ignore
     sb.AppendLine() |> ignore
-    sb.AppendLine("    <!-- Femto: Native dependency -->") |> ignore
+    sb.AppendLine("    <!-- Femto: Native dependency (dev-only, used by unplugin-icons at build time) -->") |> ignore
     sb.AppendLine("    <NpmDependencies>") |> ignore
-    sb.AppendLine("      <NpmPackage Name=\"unplugin-icons\" Version=\"&gt;= 0.20.0 &lt; 1.0.0\" ResolutionStrategy=\"Max\" />") |> ignore
+    sb.AppendLine($"      <NpmPackage Name=\"@iconify-json/{collectionName}\" Version=\"gte 1.0.0\" ResolutionStrategy=\"Max\" DevDependency=\"true\" />") |> ignore
     sb.AppendLine("    </NpmDependencies>") |> ignore
     sb.AppendLine("  </PropertyGroup>") |> ignore
     sb.AppendLine() |> ignore
@@ -254,7 +254,7 @@ for collection in collections do
             Directory.CreateDirectory(projectDir) |> ignore
 
             // Generate fsproj
-            let fsprojContent = generateFsproj pascalName icons.Length
+            let fsprojContent = generateFsproj collection pascalName icons.Length
             File.WriteAllText(Path.Combine(projectDir, $"TakinProfit.UnpluginIcons.{pascalName}.fsproj"), fsprojContent)
 
             // Generate icon file
