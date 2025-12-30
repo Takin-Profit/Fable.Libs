@@ -85,6 +85,8 @@
     <Compile Include="unit/VitePluginPwa.test.fs" />
     <!-- EventSource Tests -->
     <Compile Include="unit/EventSource.test.fs" />
+    <!-- UnpluginIcons Tests -->
+    <Compile Include="unit/UnpluginIcons.test.fs" />
   </ItemGroup>
 
   <ItemGroup>
@@ -162,6 +164,10 @@
     <ProjectReference Include="../src/TakinProfit.Solid.VitePluginPwa/TakinProfit.Solid.VitePluginPwa.fsproj" />
     <!-- Reference EventSource primitives -->
     <ProjectReference Include="../src/TakinProfit.Solid.Primitives.EventSource/TakinProfit.Solid.Primitives.EventSource.fsproj" />
+    <!-- Reference UnpluginIcons (core + small collections for testing) -->
+    <ProjectReference Include="../src/TakinProfit.UnpluginIcons/TakinProfit.UnpluginIcons.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.UnpluginIcons.CircleFlags/TakinProfit.UnpluginIcons.CircleFlags.fsproj" />
+    <ProjectReference Include="../src/TakinProfit.UnpluginIcons.FaBrands/TakinProfit.UnpluginIcons.FaBrands.fsproj" />
   </ItemGroup>
 
 </Project>

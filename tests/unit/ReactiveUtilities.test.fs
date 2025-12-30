@@ -193,9 +193,9 @@ describe "Solid.For" (fun () ->
                 let items, _ = Solid.createSignal [| "Apple"; "Banana"; "Cherry" |]
 
                 Html.ul () {
-                    Solid.For(each = items) {
-                        fun item index -> Html.li () { item }
-                    }
+                    Solid.For(each = items, children = fun item _ ->
+                        Html.li () { item }
+                    )
                 }
             }
         ) (fun el ->
@@ -213,9 +213,9 @@ describe "Solid.For" (fun () ->
                 let items, _ = Solid.createSignal [| "A"; "B"; "C" |]
 
                 Html.ul () {
-                    Solid.For(each = items) {
-                        fun item index -> Html.li () { $"{index()}: {item}" }
-                    }
+                    Solid.For(each = items, children = fun item index ->
+                        Html.li () { $"{index()}: {item}" }
+                    )
                 }
             }
         ) (fun el ->

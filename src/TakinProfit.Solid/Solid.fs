@@ -94,6 +94,11 @@ module private SolidImports =
     [<Import("SuspenseList", "solid-js")>]
     let solidSuspenseList: obj = jsNative
 
+    /// Uncurry a 2-argument F# curried function to a tupled JS function
+    /// F# function: a -> b -> c  becomes  JS function: (a, b) => c
+    let inline uncurry2 (f: 'a -> 'b -> 'c) : obj =
+        emitJsExpr f "(a, b) => $0(a)(b)"
+
     [<Import("Portal", "solid-js/web")>]
     let solidPortal: obj = jsNative
 
@@ -485,7 +490,9 @@ type Solid =
     ///   // Fallback for empty list
     ///   For(each = items, fallback = div () { "No items" }, children = fun item _ -> li () { item })
     static member For<'T> (each: Accessor<'T[]>, children: 'T -> Accessor<int> -> JSX.Element, ?fallback: JSX.Element) : JSX.Element =
-        emitJsExpr (solidFor, each, children, fallback)
+        // Uncurry the F# function before passing to JSX
+        let jsChildren = uncurry2 children
+        emitJsExpr (solidFor, each, jsChildren, fallback)
             """<$0 each={$1()} {...($3 !== undefined ? {fallback: $3} : {})}>{$2}</$0>"""
 
     /// Iterate over an array with automatic keying by reference (ElementBuilder variant).
@@ -498,7 +505,9 @@ type Solid =
     ///   }
     static member For<'T> (each: Accessor<'T[]>, ?fallback: JSX.Element) : ForBuilder<'T> =
         ForBuilder<'T>(fun renderFn ->
-            emitJsExpr (solidFor, each, renderFn, fallback)
+            // Uncurry the F# function before passing to JSX
+            let jsChildren = uncurry2 renderFn
+            emitJsExpr (solidFor, each, jsChildren, fallback)
                 """<$0 each={$1()} {...($3 !== undefined ? {fallback: $3} : {})}>{$2}</$0>"""
         )
 
@@ -513,7 +522,9 @@ type Solid =
     ///   // Fallback for empty list:
     ///   Index(each = items, fallback = div () { "No items" }, children = fun getItem _ -> li () { getItem() })
     static member Index<'T> (each: Accessor<'T[]>, children: Accessor<'T> -> int -> JSX.Element, ?fallback: JSX.Element) : JSX.Element =
-        emitJsExpr (solidIndex, each, children, fallback)
+        // Uncurry the F# function before passing to JSX
+        let jsChildren = uncurry2 children
+        emitJsExpr (solidIndex, each, jsChildren, fallback)
             """<$0 each={$1()} {...($3 !== undefined ? {fallback: $3} : {})}>{$2}</$0>"""
 
     /// Iterate over an array with automatic keying by index (ElementBuilder variant).
@@ -526,7 +537,9 @@ type Solid =
     ///   }
     static member Index<'T> (each: Accessor<'T[]>, ?fallback: JSX.Element) : IndexBuilder<'T> =
         IndexBuilder<'T>(fun renderFn ->
-            emitJsExpr (solidIndex, each, renderFn, fallback)
+            // Uncurry the F# function before passing to JSX
+            let jsChildren = uncurry2 renderFn
+            emitJsExpr (solidIndex, each, jsChildren, fallback)
                 """<$0 each={$1()} {...($3 !== undefined ? {fallback: $3} : {})}>{$2}</$0>"""
         )
 

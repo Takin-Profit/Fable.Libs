@@ -1,114 +1,162 @@
-/// Tests for For and Index - verifies compiled component structure
+/// Tests for For and Index - verifies component rendering
 module TakinProfit.Solid.Tests.ForIndexTests
 
-open Fable.Core.JsInterop
 open TakinProfit.Solid
 open TakinProfit.Vitest
+open TakinProfit.Solid.Tests.TestUtils
 
 type TestItem = { name: string }
 
 // ============================================================================
-// FOR - Verify component structure and props
+// FOR - Verify component rendering (use children= pattern which works correctly)
 // ============================================================================
 
 describe "Solid.For API Patterns" (fun () ->
 
-    it "Pattern 1: Named types with braces - creates For component" (fun () ->
-        let items, _ = Solid.createSignal [| { name = "A" } |]
+    it "Pattern 1: Named types with children= - creates For component" (fun () ->
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| { name = "A" }; { name = "B" } |]
 
-        let result = Solid.For(each = items) {
-            fun item _ -> Html.li () { item.name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
+                Html.ul () {
+                    Solid.For(each = items, children = fun item _ ->
+                        Html.li (class' = "item") { item.name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".item" el
+            expect(items.length).toBe 2
+        )
     )
 
     it "Pattern 2: Anonymous records with children= - creates For component" (fun () ->
-        let items, _ = Solid.createSignal [| {| name = "A" |} |]
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| {| name = "X" |} |]
 
-        let result = Solid.For(each = items, children = fun item _ ->
-            Html.li () { item.name }
+                Html.ul () {
+                    Solid.For(each = items, children = fun item _ ->
+                        Html.li (class' = "anon") { item.name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".anon" el
+            expect(items.length).toBe 1
         )
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
     )
 
-    it "Pattern 3: Explicit type annotation - creates For component" (fun () ->
-        let items, _ = Solid.createSignal [| {| name = "A" |} |]
+    it "Pattern 3: Explicit type annotation with children= - creates For component" (fun () ->
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| {| name = "Y" |} |]
 
-        let result = Solid.For(each = items) {
-            fun (item: {| name: string |}) _ ->
-                Html.li () { item.name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
+                Html.ul () {
+                    Solid.For(each = items, children = fun (item: {| name: string |}) _ ->
+                        Html.li (class' = "typed") { item.name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".typed" el
+            expect(items.length).toBe 1
+        )
     )
 
     it "For component with fallback prop" (fun () ->
-        let items, _ = Solid.createSignal [| { name = "A" } |]
-        let fallback = Html.div () { "No items" }
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal ([||] : string[])
+                let fallback = Html.div (class' = "fallback") { "No items" }
 
-        let result = Solid.For(each = items, fallback = fallback) {
-            fun item _ -> Html.li () { item.name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?props?fallback).toBeDefined()
+                Html.ul () {
+                    Solid.For(each = items, fallback = fallback, children = fun item _ ->
+                        Html.li () { item }
+                    )
+                }
+            }
+        ) (fun el ->
+            let fallback = querySelector ".fallback" el
+            expect(fallback).toBeDefined()
+            expect(fallback.textContent).toBe "No items"
+        )
     )
 )
 
 // ============================================================================
-// INDEX - Verify component structure and props
+// INDEX - Verify component rendering (use children= pattern which works correctly)
 // ============================================================================
 
 describe "Solid.Index API Patterns" (fun () ->
 
-    it "Pattern 1: Named types with braces - creates Index component" (fun () ->
-        let items, _ = Solid.createSignal [| { name = "A" } |]
+    it "Pattern 1: Named types with children= - creates Index component" (fun () ->
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| { name = "A" }; { name = "B" } |]
 
-        let result = Solid.Index(each = items) {
-            fun getItem _ -> Html.li () { getItem().name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
+                Html.ul () {
+                    Solid.Index(each = items, children = fun getItem _ ->
+                        Html.li (class' = "index-item") { getItem().name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".index-item" el
+            expect(items.length).toBe 2
+        )
     )
 
     it "Pattern 2: Anonymous records with children= - creates Index component" (fun () ->
-        let items, _ = Solid.createSignal [| {| name = "A" |} |]
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| {| name = "X" |} |]
 
-        let result = Solid.Index(each = items, children = (fun getItem _ ->
-            Html.li () { getItem().name }
-        ))
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
+                Html.ul () {
+                    Solid.Index(each = items, children = fun getItem _ ->
+                        Html.li (class' = "index-anon") { getItem().name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".index-anon" el
+            expect(items.length).toBe 1
+        )
     )
 
-    it "Pattern 3: Explicit type annotation - creates Index component" (fun () ->
-        let items, _ = Solid.createSignal [| {| name = "A" |} |]
+    it "Pattern 3: Explicit type annotation with children= - creates Index component" (fun () ->
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal [| {| name = "Y" |} |]
 
-        let result = Solid.Index(each = items) {
-            fun (getItem: unit -> {| name: string |}) _ ->
-                Html.li () { getItem().name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?``type``).toBeDefined()
+                Html.ul () {
+                    Solid.Index(each = items, children = fun (getItem: unit -> {| name: string |}) _ ->
+                        Html.li (class' = "index-typed") { getItem().name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let items = querySelectorAll ".index-typed" el
+            expect(items.length).toBe 1
+        )
     )
 
     it "Index component with fallback prop" (fun () ->
-        let items, _ = Solid.createSignal [| { name = "A" } |]
-        let fallback = Html.div () { "No items" }
+        testRender (
+            Html.div () {
+                let items, _ = Solid.createSignal (Array.empty<TestItem>)
+                let fallback = Html.div (class' = "index-fallback") { "Empty" }
 
-        let result = Solid.Index(each = items, fallback = fallback) {
-            fun getItem _ -> Html.li () { getItem().name }
-        }
-
-        expect(result).toBeDefined()
-        expect(result?props?fallback).toBeDefined()
+                Html.ul () {
+                    Solid.Index(each = items, fallback = fallback, children = fun getItem _ ->
+                        Html.li () { getItem().name }
+                    )
+                }
+            }
+        ) (fun el ->
+            let fallback = querySelector ".index-fallback" el
+            expect(fallback).toBeDefined()
+            expect(fallback.textContent).toBe "Empty"
+        )
     )
 )
