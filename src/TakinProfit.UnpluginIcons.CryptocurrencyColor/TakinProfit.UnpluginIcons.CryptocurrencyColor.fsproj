@@ -6,6 +6,14 @@
     <Description>Fable bindings for CryptocurrencyColor icons (483 icons) via unplugin-icons</Description>
     <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>
 
+    <!-- NuGet metadata -->
+    <Authors>TakinProfit</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+
     <!-- Femto: Native dependency (dev-only, used by unplugin-icons at build time) -->
     <NpmDependencies>
       <NpmPackage Name="@iconify-json/cryptocurrency-color" Version="gte 1.0.0" ResolutionStrategy="Max" DevDependency="true" />
@@ -22,6 +30,10 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 
 </Project>

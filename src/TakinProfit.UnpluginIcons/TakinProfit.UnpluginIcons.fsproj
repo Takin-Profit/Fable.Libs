@@ -6,9 +6,17 @@
     <Description>Core Fable bindings for unplugin-icons - dynamic icon loading and custom loaders</Description>
     <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>
 
-    <!-- Femto: Native dependency -->
+    <!-- NuGet metadata -->
+    <Authors>TakinProfit</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+
+    <!-- Femto: Native dependency (dev-only, used at build time by vite) -->
     <NpmDependencies>
-      <NpmPackage Name="unplugin-icons" Version=">= 0.20.0 &lt; 1.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="unplugin-icons" Version="gte 0.20.0 lt 1.0.0" ResolutionStrategy="Max" DevDependency="true" />
     </NpmDependencies>
   </PropertyGroup>
 
@@ -30,3 +38,4 @@
   </ItemGroup>
 
 </Project>
+

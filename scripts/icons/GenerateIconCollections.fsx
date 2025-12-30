@@ -119,6 +119,14 @@ let generateFsproj (collectionName: string) (collectionPascal: string) (iconCoun
     sb.AppendLine($"    <Description>Fable bindings for {collectionPascal} icons ({iconCount} icons) via unplugin-icons</Description>") |> ignore
     sb.AppendLine("    <PackageTags>fable-javascript;fsharp;fable;icons;iconify;unplugin</PackageTags>") |> ignore
     sb.AppendLine() |> ignore
+    sb.AppendLine("    <!-- NuGet metadata -->") |> ignore
+    sb.AppendLine("    <Authors>TakinProfit</Authors>") |> ignore
+    sb.AppendLine("    <PackageLicenseExpression>MIT</PackageLicenseExpression>") |> ignore
+    sb.AppendLine("    <RepositoryUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</RepositoryUrl>") |> ignore
+    sb.AppendLine("    <RepositoryType>git</RepositoryType>") |> ignore
+    sb.AppendLine("    <PackageProjectUrl>https://github.com/ArdalisRating/Fable.Solid.Ionic</PackageProjectUrl>") |> ignore
+    sb.AppendLine("    <PackageReadmeFile>README.md</PackageReadmeFile>") |> ignore
+    sb.AppendLine() |> ignore
     sb.AppendLine("    <!-- Femto: Native dependency (dev-only, used by unplugin-icons at build time) -->") |> ignore
     sb.AppendLine("    <NpmDependencies>") |> ignore
     sb.AppendLine($"      <NpmPackage Name=\"@iconify-json/{collectionName}\" Version=\"gte 1.0.0\" ResolutionStrategy=\"Max\" DevDependency=\"true\" />") |> ignore
@@ -137,7 +145,61 @@ let generateFsproj (collectionName: string) (collectionPascal: string) (iconCoun
     sb.AppendLine("    </PackageReference>") |> ignore
     sb.AppendLine("  </ItemGroup>") |> ignore
     sb.AppendLine() |> ignore
+    sb.AppendLine("  <ItemGroup>") |> ignore
+    sb.AppendLine("    <None Include=\"README.md\" Pack=\"true\" PackagePath=\"\\\" />") |> ignore
+    sb.AppendLine("  </ItemGroup>") |> ignore
+    sb.AppendLine() |> ignore
     sb.AppendLine("</Project>") |> ignore
+    sb.ToString()
+
+let generateReadme (collectionName: string) (collectionPascal: string) (iconCount: int) (sampleIcons: string array) =
+    let sb = StringBuilder()
+    sb.AppendLine($"# TakinProfit.UnpluginIcons.{collectionPascal}") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine($"Fable bindings for [{collectionPascal}](https://icon-sets.iconify.design/{collectionName}/) icons ({iconCount} icons) via [unplugin-icons](https://github.com/unplugin/unplugin-icons).") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("## Installation") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("```bash") |> ignore
+    sb.AppendLine($"dotnet add package TakinProfit.UnpluginIcons.{collectionPascal}") |> ignore
+    sb.AppendLine("```") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("## Vite Configuration") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("Ensure unplugin-icons is configured in your `vite.config.ts`:") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("```typescript") |> ignore
+    sb.AppendLine("import Icons from 'unplugin-icons/vite'") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("export default {") |> ignore
+    sb.AppendLine("  plugins: [") |> ignore
+    sb.AppendLine("    Icons({") |> ignore
+    sb.AppendLine("      compiler: 'solid', // or 'react', 'vue3', etc.") |> ignore
+    sb.AppendLine("      autoInstall: true") |> ignore
+    sb.AppendLine("    })") |> ignore
+    sb.AppendLine("  ]") |> ignore
+    sb.AppendLine("}") |> ignore
+    sb.AppendLine("```") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("## Usage") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("```fsharp") |> ignore
+    sb.AppendLine($"open TakinProfit.UnpluginIcons.{collectionPascal}") |> ignore
+    sb.AppendLine() |> ignore
+    // Show 2-3 sample icons
+    let samples = sampleIcons |> Array.truncate 3
+    for icon in samples do
+        let identifier = toValidIdentifier icon
+        sb.AppendLine($"// {icon}") |> ignore
+        sb.AppendLine($"{collectionPascal}.{identifier}()") |> ignore
+        sb.AppendLine($"{collectionPascal}.{identifier}(width = \"2em\", color = \"blue\")") |> ignore
+        sb.AppendLine() |> ignore
+    sb.AppendLine("```") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine("## Available Icons") |> ignore
+    sb.AppendLine() |> ignore
+    sb.AppendLine($"This package includes {iconCount} icons. Browse all icons at:") |> ignore
+    sb.AppendLine($"https://icon-sets.iconify.design/{collectionName}/") |> ignore
     sb.ToString()
 
 let generateIconFile (collectionName: string) (collectionPascal: string) (icons: string array) =
@@ -260,6 +322,10 @@ for collection in collections do
             // Generate icon file
             let iconContent = generateIconFile collection pascalName icons
             File.WriteAllText(Path.Combine(projectDir, $"{pascalName}.g.fs"), iconContent)
+
+            // Generate README
+            let readmeContent = generateReadme collection pascalName icons.Length icons
+            File.WriteAllText(Path.Combine(projectDir, "README.md"), readmeContent)
 
             printfn "  Found %d icons" icons.Length
             printfn "  Created TakinProfit.UnpluginIcons.%s/" pascalName
