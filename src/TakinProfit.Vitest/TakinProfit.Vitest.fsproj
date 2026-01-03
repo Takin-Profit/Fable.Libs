@@ -2,13 +2,13 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.Vitest</PackageId>
-    <Version>3.0.0</Version>
+    <Version>3.1.0</Version>
     <Description>F# bindings for Vitest testing framework using Fable</Description>
     <PackageTags>fable-javascript;fsharp;fable;vitest;testing;unit-testing;bindings</PackageTags>
-    
+
     <!-- Femto: Native dependency -->
     <NpmDependencies>
-      <NpmPackage Name="vitest" Version=">= 3.0.0 &lt; 4.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="vitest" Version=">= 3.0.0 &lt; 4.0.0" ResolutionStrategy="Max" DevDependency="true" />
     </NpmDependencies>
   </PropertyGroup>
 

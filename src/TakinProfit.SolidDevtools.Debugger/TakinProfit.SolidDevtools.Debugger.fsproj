@@ -2,13 +2,13 @@
 
   <PropertyGroup>
     <PackageId>TakinProfit.SolidDevtools.Debugger</PackageId>
-    <Version>0.28.0</Version>
+    <Version>0.29.0</Version>
     <Description>Fable bindings for @solid-devtools/debugger - core debugger utilities</Description>
     <PackageTags>fable-javascript;fsharp;fable;solid-js;devtools;debugger</PackageTags>
 
     <!-- Femto: Native dependency -->
     <NpmDependencies>
-      <NpmPackage Name="@solid-devtools/debugger" Version=">= 0.28.0 &lt; 1.0.0" ResolutionStrategy="Max" />
+      <NpmPackage Name="@solid-devtools/debugger" Version=">= 0.28.0 &lt; 1.0.0" ResolutionStrategy="Max" DevDependency="true" />
     </NpmDependencies>
   </PropertyGroup>
 
